@@ -13359,11 +13359,11 @@
    "method": "The miles fit the turn for Brockley on Chelvey Road."
   },
   "condition": {
-   "grade": "good",
+   "grade": "damaged",
    "codes": [
-    "A"
+    "F"
    ],
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering, but the end of the Nailsea and Clevedon arm has broken off, taking the miles with it. Marcus Osmond says the post was put back up on 23 September."
   },
   "arms": [
    {
@@ -17724,6 +17724,195 @@
       "text": "KEYNSHAM",
       "miles": 3,
       "place": "Keynsham",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0273",
+  "name": "The Street, A368, West Harptree",
+  "area": "West Harptree",
+  "location": {
+   "lat": 51.30905,
+   "lon": -2.63075,
+   "radius_m": 200,
+   "confidence": "medium",
+   "method": "The caption gives the A368 at West Harptree. The arms fit the two junctions along The Street, where the B3114 meets the A368, and we do not know which of them it is."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. The lowest arm points towards the camera and cannot be read from this side. Bishop Sutton reads 2 and a fraction, and Bath reads 15 and a fraction."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHEW VALLEY LAKE",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COMPTON MARTIN",
+      "miles": 1,
+      "place": "Compton Martin",
+      "legible": true
+     },
+     {
+      "text": "WESTON-S-MARE",
+      "miles": 17,
+      "place": "Weston-super-Mare",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BISHOP SUTTON",
+      "miles": null,
+      "place": "Bishop Sutton",
+      "legible": false
+     },
+     {
+      "text": "BATH",
+      "miles": null,
+      "place": "Bath",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0274",
+  "name": "Lower Peasedown, near New Buildings",
+  "area": "Peasedown St John",
+  "location": {
+   "lat": 51.31404,
+   "lon": -2.43592,
+   "radius_m": 600,
+   "confidence": "low",
+   "method": "No place was given, but a group member says it is at Lower Peasedown. The arms fit the lanes around New Buildings and Whitebrook Lane, and this junction is our best guess."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "C",
+    "D",
+    "F"
+   ],
+   "notes": "The cap is missing, ivy is climbing the column and there is some rust on the arms. The lettering is clear."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NEW BUILDINGS",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CAMERTON",
+      "miles": null,
+      "place": "Camerton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CARLINGCOTT",
+      "miles": null,
+      "place": "Carlingcott",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0275",
+  "name": "Wick Lane and Whitebrook Lane, Camerton",
+  "area": "Camerton",
+  "location": {
+   "lat": 51.320884,
+   "lon": -2.447094,
+   "radius_m": 20,
+   "confidence": "exact",
+   "method": "The photographer gave the coordinates."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B"
+   ],
+   "notes": "The paint is sound but dirty, with some algae. The photo shows the blank backs of two arms, so their names are not known, and the miles to Camerton are too small to read. The cap is out of the picture."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CAMERTON",
+      "miles": null,
+      "place": "Camerton",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "…",
+      "miles": null,
+      "place": null,
       "legible": false
      }
     ]
