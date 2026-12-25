@@ -1,0 +1,1017 @@
+{
+ "Laverton": {
+  "lat": 51.27691,
+  "lon": -2.32082,
+  "source": "gazetteer.org.uk"
+ },
+ "Buckland Dinham": {
+  "lat": 51.259,
+  "lon": -2.3575,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Vobster": {
+  "lat": 51.2399,
+  "lon": -2.4247,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Hemington": {
+  "lat": 51.2777,
+  "lon": -2.3906,
+  "source": "Wikipedia grid reference"
+ },
+ "Mells": {
+  "lat": 51.2391,
+  "lon": -2.3889,
+  "source": "Wikipedia grid reference"
+ },
+ "Coleford": {
+  "lat": 51.23828,
+  "lon": -2.451,
+  "source": "OpenStreetMap"
+ },
+ "Winford": {
+  "lat": 51.3835,
+  "lon": -2.6617,
+  "source": "Wikipedia grid reference"
+ },
+ "Nempnett Thrubwell": {
+  "lat": 51.3385,
+  "lon": -2.6811,
+  "source": "Wikipedia grid reference"
+ },
+ "Ubley": {
+  "lat": 51.3214,
+  "lon": -2.6766,
+  "source": "Wikipedia grid reference"
+ },
+ "Butcombe": {
+  "lat": 51.351,
+  "lon": -2.6971,
+  "source": "Wikipedia grid reference"
+ },
+ "Radstock": {
+  "lat": 51.292,
+  "lon": -2.445,
+  "source": "GeoNames"
+ },
+ "Norton St Philip": {
+  "lat": 51.3022,
+  "lon": -2.3247,
+  "source": "GeoNames"
+ },
+ "Wellow": {
+  "lat": 51.3244,
+  "lon": -2.3742,
+  "source": "GeoNames"
+ },
+ "Chew Magna": {
+  "lat": 51.3661,
+  "lon": -2.6103,
+  "source": "GeoNames"
+ },
+ "Chew Stoke": {
+  "lat": 51.3537,
+  "lon": -2.6327,
+  "source": "GeoNames"
+ },
+ "Wrington": {
+  "lat": 51.3617,
+  "lon": -2.7632,
+  "source": "GeoNames"
+ },
+ "Congresbury": {
+  "lat": 51.3714,
+  "lon": -2.8102,
+  "source": "GeoNames"
+ },
+ "Blagdon": {
+  "lat": 51.3269,
+  "lon": -2.7173,
+  "source": "GeoNames"
+ },
+ "Bristol": {
+  "lat": 51.45523,
+  "lon": -2.59665,
+  "source": "GeoNames"
+ },
+ "Bath": {
+  "lat": 51.3751,
+  "lon": -2.36172,
+  "source": "GeoNames"
+ },
+ "Faulkland": {
+  "lat": 51.2895,
+  "lon": -2.3779,
+  "source": "OpenStreetMap"
+ },
+ "Woolverton": {
+  "lat": 51.2845,
+  "lon": -2.2983,
+  "source": "OpenStreetMap"
+ },
+ "Regil": {
+  "lat": 51.3599,
+  "lon": -2.6643,
+  "source": "OpenStreetMap"
+ },
+ "Dommett": {
+  "lat": 50.92856,
+  "lon": -3.02942,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Feltham": {
+  "lat": 50.95229,
+  "lon": -3.08974,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Heale": {
+  "lat": 50.97483,
+  "lon": -3.08315,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Orchard Portman": {
+  "lat": 50.98659,
+  "lon": -3.0763,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Shepton Mallet": {
+  "lat": 51.18972,
+  "lon": -2.54722,
+  "source": "GeoNames"
+ },
+ "Evercreech": {
+  "lat": 51.14806,
+  "lon": -2.50556,
+  "source": "GeoNames"
+ },
+ "Burrington": {
+  "lat": 51.32884,
+  "lon": -2.74868,
+  "source": "GeoNames"
+ },
+ "Bridgwater": {
+  "lat": 51.12837,
+  "lon": -3.00356,
+  "source": "GeoNames"
+ },
+ "Frome": {
+  "lat": 51.22834,
+  "lon": -2.32211,
+  "source": "GeoNames"
+ },
+ "Wells": {
+  "lat": 51.20794,
+  "lon": -2.64896,
+  "source": "GeoNames"
+ },
+ "Chard": {
+  "lat": 50.8727,
+  "lon": -2.96597,
+  "source": "GeoNames"
+ },
+ "Taunton": {
+  "lat": 51.01494,
+  "lon": -3.10293,
+  "source": "GeoNames"
+ },
+ "Ilminster": {
+  "lat": 50.92684,
+  "lon": -2.91009,
+  "source": "GeoNames"
+ },
+ "Glastonbury": {
+  "lat": 51.14745,
+  "lon": -2.72075,
+  "source": "GeoNames"
+ },
+ "Shapwick": {
+  "lat": 51.14018,
+  "lon": -2.83263,
+  "source": "GeoNames"
+ },
+ "Wedmore": {
+  "lat": 51.22727,
+  "lon": -2.81152,
+  "source": "GeoNames"
+ },
+ "Highbridge": {
+  "lat": 51.21667,
+  "lon": -2.98333,
+  "source": "GeoNames"
+ },
+ "East Harptree": {
+  "lat": 51.30111,
+  "lon": -2.62167,
+  "source": "GeoNames"
+ },
+ "Doulting": {
+  "lat": 51.18713,
+  "lon": -2.50613,
+  "source": "OpenStreetMap"
+ },
+ "Chesterblade": {
+  "lat": 51.16975,
+  "lon": -2.48542,
+  "source": "OpenStreetMap"
+ },
+ "Cranmore": {
+  "lat": 51.18812,
+  "lon": -2.475,
+  "source": "OpenStreetMap"
+ },
+ "Leigh-on-Mendip": {
+  "lat": 51.22538,
+  "lon": -2.44389,
+  "source": "OpenStreetMap"
+ },
+ "Combe St Nicholas": {
+  "lat": 50.89469,
+  "lon": -2.99455,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Wellington": {
+  "lat": 50.97837,
+  "lon": -3.22755,
+  "source": "OpenStreetMap"
+ },
+ "Staple Fitzpaine": {
+  "lat": 50.95967,
+  "lon": -3.04928,
+  "source": "OpenStreetMap"
+ },
+ "Clayhanger": {
+  "lat": 50.896,
+  "lon": -2.9742,
+  "source": "OpenStreetMap"
+ },
+ "Sparkford": {
+  "lat": 51.03421,
+  "lon": -2.5672,
+  "source": "OpenStreetMap"
+ },
+ "Burtle": {
+  "lat": 51.18393,
+  "lon": -2.85695,
+  "source": "OpenStreetMap"
+ },
+ "Westhay": {
+  "lat": 51.17836,
+  "lon": -2.80851,
+  "source": "OpenStreetMap"
+ },
+ "Meare": {
+  "lat": 51.172,
+  "lon": -2.78312,
+  "source": "OpenStreetMap"
+ },
+ "Redhill": {
+  "lat": 51.36592,
+  "lon": -2.72353,
+  "source": "OpenStreetMap"
+ },
+ "Ham (near Wellington)": {
+  "lat": 50.98805,
+  "lon": -3.20314,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Nynehead": {
+  "lat": 50.9986,
+  "lon": -3.22621,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Sticklepath": {
+  "lat": 50.90996,
+  "lon": -2.9963,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Langford (near Taunton)": {
+  "lat": 51.0328,
+  "lon": -3.13441,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Stockland": {
+  "lat": 50.83643,
+  "lon": -3.07426,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Membury": {
+  "lat": 50.82339,
+  "lon": -3.02427,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Monkton Combe": {
+  "lat": 51.35706,
+  "lon": -2.32954,
+  "source": "Wikipedia grid reference"
+ },
+ "Ash Priors": {
+  "lat": 51.059,
+  "lon": -3.21211,
+  "source": "britishplacenames.uk grid reference"
+ },
+ "Milverton": {
+  "lat": 51.02333,
+  "lon": -3.25222,
+  "source": "GeoNames"
+ },
+ "Honiton": {
+  "lat": 50.7996,
+  "lon": -3.18899,
+  "source": "GeoNames"
+ },
+ "Axminster": {
+  "lat": 50.78259,
+  "lon": -2.99787,
+  "source": "GeoNames"
+ },
+ "Wiveliscombe": {
+  "lat": 51.04139,
+  "lon": -3.31278,
+  "source": "GeoNames"
+ },
+ "Bishops Lydeard": {
+  "lat": 51.05917,
+  "lon": -3.18778,
+  "source": "GeoNames"
+ },
+ "Creech St Michael": {
+  "lat": 51.02333,
+  "lon": -3.03833,
+  "source": "GeoNames"
+ },
+ "North Petherton": {
+  "lat": 51.09243,
+  "lon": -3.01549,
+  "source": "GeoNames"
+ },
+ "North Curry": {
+  "lat": 51.0225,
+  "lon": -2.97167,
+  "source": "GeoNames"
+ },
+ "Watchet": {
+  "lat": 51.18189,
+  "lon": -3.33079,
+  "source": "GeoNames"
+ },
+ "Williton": {
+  "lat": 51.16236,
+  "lon": -3.32208,
+  "source": "GeoNames"
+ },
+ "Minehead": {
+  "lat": 51.20452,
+  "lon": -3.48284,
+  "source": "GeoNames"
+ },
+ "Street": {
+  "lat": 51.12472,
+  "lon": -2.74,
+  "source": "GeoNames"
+ },
+ "Langport": {
+  "lat": 51.03778,
+  "lon": -2.82806,
+  "source": "GeoNames"
+ },
+ "Ilchester": {
+  "lat": 51.00587,
+  "lon": -2.67981,
+  "source": "GeoNames"
+ },
+ "Yeovil": {
+  "lat": 50.94159,
+  "lon": -2.63211,
+  "source": "GeoNames"
+ },
+ "Midsomer Norton": {
+  "lat": 51.28567,
+  "lon": -2.48591,
+  "source": "GeoNames"
+ },
+ "Peasedown St John": {
+  "lat": 51.31667,
+  "lon": -2.42417,
+  "source": "GeoNames"
+ },
+ "Marshfield": {
+  "lat": 51.53389,
+  "lon": -3.07306,
+  "source": "GeoNames"
+ },
+ "Colerne": {
+  "lat": 51.43833,
+  "lon": -2.2628,
+  "source": "GeoNames"
+ },
+ "West Coker": {
+  "lat": 50.91912,
+  "lon": -2.68707,
+  "source": "GeoNames"
+ },
+ "Odcombe": {
+  "lat": 50.93396,
+  "lon": -2.70229,
+  "source": "GeoNames"
+ },
+ "Cheddar": {
+  "lat": 51.27537,
+  "lon": -2.77662,
+  "source": "GeoNames"
+ },
+ "Dulverton": {
+  "lat": 51.04007,
+  "lon": -3.55035,
+  "source": "GeoNames"
+ },
+ "Trowbridge": {
+  "lat": 51.31889,
+  "lon": -2.20861,
+  "source": "GeoNames"
+ },
+ "Warminster": {
+  "lat": 51.20434,
+  "lon": -2.17873,
+  "source": "GeoNames"
+ },
+ "Bruton": {
+  "lat": 51.1125,
+  "lon": -2.45278,
+  "source": "GeoNames"
+ },
+ "Weston-super-Mare": {
+  "lat": 51.34603,
+  "lon": -2.97665,
+  "source": "GeoNames"
+ },
+ "Banwell": {
+  "lat": 51.32894,
+  "lon": -2.86914,
+  "source": "GeoNames"
+ },
+ "Churchill": {
+  "lat": 51.34291,
+  "lon": -2.78338,
+  "source": "GeoNames"
+ },
+ "Axbridge": {
+  "lat": 51.28466,
+  "lon": -2.82078,
+  "source": "GeoNames"
+ },
+ "Hemyock": {
+  "lat": 50.91212,
+  "lon": -3.23043,
+  "source": "OpenStreetMap"
+ },
+ "Lynton": {
+  "lat": 51.22968,
+  "lon": -3.84131,
+  "source": "GeoNames"
+ },
+ "Nether Stowey": {
+  "lat": 51.15101,
+  "lon": -3.15676,
+  "source": "GeoNames"
+ },
+ "Beetham": {
+  "lat": 50.89884,
+  "lon": -3.02385,
+  "source": "OpenStreetMap"
+ },
+ "Clandown": {
+  "lat": 51.30192,
+  "lon": -2.45651,
+  "source": "OpenStreetMap"
+ },
+ "Bathealton": {
+  "lat": 51.00829,
+  "lon": -3.31371,
+  "source": "OpenStreetMap"
+ },
+ "Stawley": {
+  "lat": 50.99614,
+  "lon": -3.33827,
+  "source": "OpenStreetMap"
+ },
+ "Greenham": {
+  "lat": 50.97394,
+  "lon": -3.3137,
+  "source": "OpenStreetMap"
+ },
+ "Thornfalcon": {
+  "lat": 51.00904,
+  "lon": -3.02496,
+  "source": "OpenStreetMap"
+ },
+ "Ham (near Creech St Michael)": {
+  "lat": 51.02118,
+  "lon": -3.019,
+  "source": "OpenStreetMap"
+ },
+ "Halse": {
+  "lat": 51.0444,
+  "lon": -3.22752,
+  "source": "OpenStreetMap"
+ },
+ "Waterrow": {
+  "lat": 51.01992,
+  "lon": -3.35407,
+  "source": "OpenStreetMap"
+ },
+ "Venn Cross": {
+  "lat": 51.0128,
+  "lon": -3.37536,
+  "source": "OpenStreetMap"
+ },
+ "Chipstable": {
+  "lat": 51.03558,
+  "lon": -3.36617,
+  "source": "OpenStreetMap"
+ },
+ "Ashbrittle": {
+  "lat": 50.98456,
+  "lon": -3.35063,
+  "source": "OpenStreetMap"
+ },
+ "Kittisford": {
+  "lat": 50.99289,
+  "lon": -3.31584,
+  "source": "OpenStreetMap"
+ },
+ "Langford Budville": {
+  "lat": 50.99856,
+  "lon": -3.26751,
+  "source": "OpenStreetMap"
+ },
+ "Roadwater": {
+  "lat": 51.13578,
+  "lon": -3.38484,
+  "source": "OpenStreetMap"
+ },
+ "Washford": {
+  "lat": 51.16064,
+  "lon": -3.36202,
+  "source": "OpenStreetMap"
+ },
+ "Treborough": {
+  "lat": 51.11779,
+  "lon": -3.41419,
+  "source": "OpenStreetMap"
+ },
+ "Churchinford": {
+  "lat": 50.90772,
+  "lon": -3.12056,
+  "source": "OpenStreetMap"
+ },
+ "Blagdon Hill": {
+  "lat": 50.95683,
+  "lon": -3.12441,
+  "source": "OpenStreetMap"
+ },
+ "East Compton": {
+  "lat": 51.17145,
+  "lon": -2.55294,
+  "source": "OpenStreetMap"
+ },
+ "Broomfield": {
+  "lat": 51.08209,
+  "lon": -3.10975,
+  "source": "OpenStreetMap"
+ },
+ "Oakhill": {
+  "lat": 51.22497,
+  "lon": -2.52491,
+  "source": "OpenStreetMap"
+ },
+ "Gurney Slade": {
+  "lat": 51.24251,
+  "lon": -2.5411,
+  "source": "OpenStreetMap"
+ },
+ "Ashwick": {
+  "lat": 51.23343,
+  "lon": -2.52083,
+  "source": "OpenStreetMap"
+ },
+ "Neighbourne": {
+  "lat": 51.23286,
+  "lon": -2.51235,
+  "source": "OpenStreetMap"
+ },
+ "Benter": {
+  "lat": 51.23958,
+  "lon": -2.50887,
+  "source": "OpenStreetMap"
+ },
+ "Yarde": {
+  "lat": 51.1438,
+  "lon": -3.34428,
+  "source": "OpenStreetMap"
+ },
+ "Hardington Mandeville": {
+  "lat": 50.90422,
+  "lon": -2.69729,
+  "source": "OpenStreetMap"
+ },
+ "Chiselborough": {
+  "lat": 50.93,
+  "lon": -2.75669,
+  "source": "OpenStreetMap"
+ },
+ "Middle Chinnock": {
+  "lat": 50.91684,
+  "lon": -2.75154,
+  "source": "OpenStreetMap"
+ },
+ "Trudoxhill": {
+  "lat": 51.19178,
+  "lon": -2.36058,
+  "source": "OpenStreetMap"
+ },
+ "Witham Friary": {
+  "lat": 51.16858,
+  "lon": -2.36717,
+  "source": "OpenStreetMap"
+ },
+ "Horningsham": {
+  "lat": 51.17237,
+  "lon": -2.27125,
+  "source": "OpenStreetMap"
+ },
+ "Maiden Bradley": {
+  "lat": 51.14751,
+  "lon": -2.28256,
+  "source": "OpenStreetMap"
+ },
+ "Upton Noble": {
+  "lat": 51.15296,
+  "lon": -2.41177,
+  "source": "OpenStreetMap"
+ },
+ "Batcombe": {
+  "lat": 51.15018,
+  "lon": -2.44496,
+  "source": "OpenStreetMap"
+ },
+ "Wanstrow": {
+  "lat": 51.17373,
+  "lon": -2.41401,
+  "source": "OpenStreetMap"
+ },
+ "West Buckland": {
+  "lat": 50.97701,
+  "lon": -3.17686,
+  "source": "OpenStreetMap"
+ },
+ "Ford Street": {
+  "lat": 50.96316,
+  "lon": -3.20845,
+  "source": "OpenStreetMap"
+ },
+ "Clayhidon": {
+  "lat": 50.93374,
+  "lon": -3.19403,
+  "source": "OpenStreetMap"
+ },
+ "Blackmoor": {
+  "lat": 50.9602,
+  "lon": -3.18999,
+  "source": "OpenStreetMap"
+ },
+ "Crowcombe": {
+  "lat": 51.12243,
+  "lon": -3.22969,
+  "source": "OpenStreetMap"
+ },
+ "Camerton": {
+  "lat": 51.31787,
+  "lon": -2.45726,
+  "source": "OpenStreetMap"
+ },
+ "Stoughton": {
+  "lat": 51.2362,
+  "lon": -2.84017,
+  "source": "OpenStreetMap"
+ },
+ "Badgworth": {
+  "lat": 51.26903,
+  "lon": -2.86758,
+  "source": "OpenStreetMap"
+ },
+ "Weare": {
+  "lat": 51.27062,
+  "lon": -2.84269,
+  "source": "OpenStreetMap"
+ },
+ "Mark": {
+  "lat": 51.22673,
+  "lon": -2.8928,
+  "source": "OpenStreetMap"
+ },
+ "Blackford (near Wedmore)": {
+  "lat": 51.22585,
+  "lon": -2.84688,
+  "source": "OpenStreetMap"
+ },
+ "Dodington": {
+  "lat": 51.15825,
+  "lon": -3.18435,
+  "source": "OpenStreetMap"
+ },
+ "Stringston": {
+  "lat": 51.17383,
+  "lon": -3.17809,
+  "source": "OpenStreetMap"
+ },
+ "Kilmersdon": {
+  "lat": 51.26945,
+  "lon": -2.43649,
+  "source": "OpenStreetMap"
+ },
+ "Holcombe": {
+  "lat": 51.24638,
+  "lon": -2.47253,
+  "source": "OpenStreetMap"
+ },
+ "Combe Down": {
+  "lat": 51.36027,
+  "lon": -2.34765,
+  "source": "OpenStreetMap"
+ },
+ "Hinton Charterhouse": {
+  "lat": 51.32249,
+  "lon": -2.32911,
+  "source": "OpenStreetMap"
+ },
+ "Wambrook": {
+  "lat": 50.86238,
+  "lon": -3.00462,
+  "source": "OpenStreetMap"
+ },
+ "Northay": {
+  "lat": 50.89573,
+  "lon": -3.0223,
+  "source": "OpenStreetMap"
+ },
+ "Whitestaunton": {
+  "lat": 50.88946,
+  "lon": -3.02249,
+  "source": "OpenStreetMap"
+ },
+ "Wadeford": {
+  "lat": 50.89094,
+  "lon": -2.98318,
+  "source": "OpenStreetMap"
+ },
+ "Cricket St Thomas": {
+  "lat": 50.87283,
+  "lon": -2.89936,
+  "source": "OpenStreetMap"
+ },
+ "Wraxall (near Ditcheat)": {
+  "lat": 51.12489,
+  "lon": -2.56657,
+  "source": "OpenStreetMap"
+ },
+ "West Bradley": {
+  "lat": 51.12997,
+  "lon": -2.62796,
+  "source": "OpenStreetMap"
+ },
+ "Pylle": {
+  "lat": 51.14253,
+  "lon": -2.56259,
+  "source": "OpenStreetMap"
+ },
+ "Ditcheat": {
+  "lat": 51.12423,
+  "lon": -2.53503,
+  "source": "OpenStreetMap"
+ },
+ "East Pennard": {
+  "lat": 51.13725,
+  "lon": -2.57634,
+  "source": "OpenStreetMap"
+ },
+ "Cannards Grave": {
+  "lat": 51.17486,
+  "lon": -2.53585,
+  "source": "OpenStreetMap"
+ },
+ "Dinder": {
+  "lat": 51.19903,
+  "lon": -2.60834,
+  "source": "OpenStreetMap"
+ },
+ "Bradford-on-Tone": {
+  "lat": 50.99967,
+  "lon": -3.18032,
+  "source": "OpenStreetMap"
+ },
+ "Kingston St Mary": {
+  "lat": 51.0603,
+  "lon": -3.1113,
+  "source": "OpenStreetMap"
+ },
+ "Litton": {
+  "lat": 51.29001,
+  "lon": -2.58206,
+  "source": "OpenStreetMap"
+ },
+ "Emborough": {
+  "lat": 51.26074,
+  "lon": -2.55435,
+  "source": "OpenStreetMap"
+ },
+ "Clayhanger (Devon)": {
+  "lat": 50.99799,
+  "lon": -3.39614,
+  "source": "OpenStreetMap"
+ },
+ "Castle Cary": {
+  "lat": 51.09,
+  "lon": -2.51417,
+  "source": "GeoNames"
+ },
+ "North Cadbury": {
+  "lat": 51.04433,
+  "lon": -2.52321,
+  "source": "OpenStreetMap"
+ },
+ "Burnham-on-Sea": {
+  "lat": 51.23862,
+  "lon": -2.9978,
+  "source": "GeoNames"
+ },
+ "Bicknoller": {
+  "lat": 51.14735,
+  "lon": -3.27237,
+  "source": "OpenStreetMap"
+ },
+ "Vellow": {
+  "lat": 51.14132,
+  "lon": -3.29347,
+  "source": "OpenStreetMap"
+ },
+ "Castle Cary station": {
+  "lat": 51.09986,
+  "lon": -2.52242,
+  "source": "OpenStreetMap"
+ },
+ "Wookey": {
+  "lat": 51.20927,
+  "lon": -2.69107,
+  "source": "OpenStreetMap"
+ },
+ "Keinton Mandeville": {
+  "lat": 51.0763,
+  "lon": -2.64497,
+  "source": "OpenStreetMap"
+ },
+ "North Barrow": {
+  "lat": 51.0628,
+  "lon": -2.56051,
+  "source": "OpenStreetMap"
+ },
+ "Babcary": {
+  "lat": 51.05622,
+  "lon": -2.62518,
+  "source": "OpenStreetMap"
+ },
+ "Capton": {
+  "lat": 51.14659,
+  "lon": -3.31588,
+  "source": "OpenStreetMap"
+ },
+ "Monksilver": {
+  "lat": 51.12851,
+  "lon": -3.32536,
+  "source": "OpenStreetMap"
+ },
+ "Yarley": {
+  "lat": 51.20383,
+  "lon": -2.7139,
+  "source": "OpenStreetMap"
+ },
+ "Bleadney": {
+  "lat": 51.20345,
+  "lon": -2.73785,
+  "source": "OpenStreetMap"
+ },
+ "Wrantage": {
+  "lat": 50.99604,
+  "lon": -2.99011,
+  "source": "OpenStreetMap"
+ },
+ "Knapp": {
+  "lat": 51.02362,
+  "lon": -2.99754,
+  "source": "OpenStreetMap"
+ },
+ "Carlingcott": {
+  "lat": 51.32142,
+  "lon": -2.43611,
+  "source": "OpenStreetMap"
+ },
+ "Corfe": {
+  "lat": 50.96938,
+  "lon": -3.09525,
+  "source": "OpenStreetMap"
+ },
+ "Muchelney": {
+  "lat": 51.02095,
+  "lon": -2.81533,
+  "source": "OpenStreetMap"
+ },
+ "Martock": {
+  "lat": 50.97107,
+  "lon": -2.76654,
+  "source": "OpenStreetMap"
+ },
+ "South Petherton": {
+  "lat": 50.94879,
+  "lon": -2.80915,
+  "source": "OpenStreetMap"
+ },
+ "East Lambrook": {
+  "lat": 50.96731,
+  "lon": -2.81109,
+  "source": "OpenStreetMap"
+ },
+ "Curload": {
+  "lat": 51.04974,
+  "lon": -2.94102,
+  "source": "OpenStreetMap"
+ },
+ "West Lyng": {
+  "lat": 51.04727,
+  "lon": -2.97675,
+  "source": "OpenStreetMap"
+ },
+ "Burrowbridge": {
+  "lat": 51.06992,
+  "lon": -2.91827,
+  "source": "OpenStreetMap"
+ },
+ "Stembridge": {
+  "lat": 50.97966,
+  "lon": -2.82064,
+  "source": "OpenStreetMap"
+ },
+ "Tucking Mill": {
+  "lat": 51.3531,
+  "lon": -2.34058,
+  "source": "OpenStreetMap"
+ },
+ "Midford": {
+  "lat": 51.3448,
+  "lon": -2.3461,
+  "source": "OpenStreetMap"
+ },
+ "West Harptree": {
+  "lat": 51.3094,
+  "lon": -2.63633,
+  "source": "OpenStreetMap"
+ },
+ "Somerton": {
+  "lat": 51.05371,
+  "lon": -2.73155,
+  "source": "OpenStreetMap"
+ },
+ "Bampton": {
+  "lat": 50.99084,
+  "lon": -3.48651,
+  "source": "OpenStreetMap"
+ },
+ "North Brewham": {
+  "lat": 51.13196,
+  "lon": -2.39891,
+  "source": "OpenStreetMap"
+ },
+ "Wheddon Cross": {
+  "lat": 51.13855,
+  "lon": -3.53908,
+  "source": "OpenStreetMap"
+ },
+ "Chilton Cantelo": {
+  "lat": 50.99708,
+  "lon": -2.61204,
+  "source": "OS Open Names"
+ },
+ "Marston Magna": {
+  "lat": 50.99941,
+  "lon": -2.57905,
+  "source": "OS Open Names"
+ },
+ "Mudford": {
+  "lat": 50.97289,
+  "lon": -2.60771,
+  "source": "OS Open Names"
+ },
+ "Exford": {
+  "lat": 51.13366,
+  "lon": -3.6402,
+  "source": "OS Open Names"
+ }
+}

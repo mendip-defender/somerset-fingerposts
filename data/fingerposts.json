@@ -1,0 +1,5704 @@
+[
+ {
+  "id": "SOM-0001",
+  "name": "Laverton crossroads",
+  "area": "Laverton",
+  "location": {
+   "lat": 51.27958,
+   "lon": -2.31762,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "A Laverton village sign stands beside the post. The crossroads just north of the village has four roads that match the four arms, so the pin is there. Not yet confirmed on the ground."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint, crisp black lettering and all four arms in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BUCKLAND DENHAM",
+      "miles": 2.5,
+      "place": "Buckland Dinham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FAULKLAND",
+      "miles": 3,
+      "place": "Faulkland",
+      "legible": true
+     },
+     {
+      "text": "WELLOW",
+      "miles": 4.5,
+      "place": "Wellow",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NORTON ST PHILIP",
+      "miles": 2,
+      "place": "Norton St Philip",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WOOLVERTON",
+      "miles": 1,
+      "place": "Woolverton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0002",
+  "name": "Green Lane crossroads, west of Regil",
+  "area": "Nempnett Thrubwell or Winford",
+  "location": {
+   "lat": 51.36808,
+   "lon": -2.69189,
+   "radius_m": 700,
+   "confidence": "medium",
+   "method": "The arm distances point to the lanes west of Winford. The Green Lane and Thrubwell Lane crossroads best matches the directions of the four arms. The Kingdown Road crossroads, about 550 m north, is the other candidate."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Paint is dirty and wearing, with some rust at the collars. Two arms are fading and the Nempnett and Ubley arm is barely readable. All four arms in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WINFORD",
+      "miles": 1.5,
+      "place": "Winford",
+      "legible": true
+     },
+     {
+      "text": "CHEW MAGNA",
+      "miles": 4.5,
+      "place": "Chew Magna",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BRISTOL",
+      "miles": 9,
+      "place": "Bristol",
+      "legible": true
+     },
+     {
+      "text": "WRINGTON",
+      "miles": 3.5,
+      "place": "Wrington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "RIDGEHILL",
+      "miles": 2,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "CHEW STOKE",
+      "miles": 5,
+      "place": "Chew Stoke",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NEMPNETT",
+      "miles": null,
+      "place": "Nempnett Thrubwell",
+      "legible": false
+     },
+     {
+      "text": "UBLEY",
+      "miles": null,
+      "place": "Ubley",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0003",
+  "name": "Bristol Road crossroads, north of Butcombe",
+  "area": "Butcombe",
+  "location": {
+   "lat": 51.36893,
+   "lon": -2.70122,
+   "radius_m": 300,
+   "confidence": "medium",
+   "method": "Seven arm distances agree on this spot, and the crossroads has roads leading the right way for all four arms. Not yet confirmed on the ground."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint looks recent and all four arms are in place. The photo is a little blurred, so small defects would not show."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "REDGHILL",
+      "miles": 2,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "CHEW STOKE",
+      "miles": 4,
+      "place": "Chew Stoke",
+      "legible": true
+     },
+     {
+      "text": "CHEW MAGNA",
+      "miles": 5,
+      "place": "Chew Magna",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WRINGTON",
+      "miles": 3.5,
+      "place": "Wrington",
+      "legible": true
+     },
+     {
+      "text": "CONGRESBURY",
+      "miles": 5,
+      "place": "Congresbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BUTCOMBE",
+      "miles": 1.5,
+      "place": "Butcombe",
+      "legible": true
+     },
+     {
+      "text": "BLAGDON",
+      "miles": 3.5,
+      "place": "Blagdon",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BRISTOL",
+      "miles": 9,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0004",
+  "name": "Marshalls works, near Mells",
+  "area": "Mells",
+  "location": {
+   "lat": 51.25987,
+   "lon": -2.41575,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "Seven arm distances point to within about 200 m of this junction, which has a works beside it. The Marshalls Mells sign behind the post supports it, as that works' postcode is about 250 m away."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Heavy rust on the post and finial, paint flaking off the shaft, and lettering wearing on the Coleford and Mells arm. All four arms in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "HEMINGTON",
+      "miles": 2,
+      "place": "Hemington",
+      "legible": true
+     },
+     {
+      "text": "BUCKLAND DENHAM",
+      "miles": 3,
+      "place": "Buckland Dinham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "RADSTOCK",
+      "miles": 3,
+      "place": "Radstock",
+      "legible": true
+     },
+     {
+      "text": "BATH",
+      "miles": 13,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "VOBSTER",
+      "miles": 1.5,
+      "place": "Vobster",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COLEFORD",
+      "miles": 3,
+      "place": "Coleford",
+      "legible": true
+     },
+     {
+      "text": "MELLS",
+      "miles": 2.5,
+      "place": "Mells",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0005",
+  "name": "Farm Road, south of Doulting",
+  "area": "Doulting",
+  "location": {
+   "lat": 51.1825,
+   "lon": -2.5075,
+   "radius_m": 250,
+   "confidence": "high",
+   "method": "The distances fit the Farm Road junction by the old railway bridge."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Rust on the cap and shaft, flaking paint, and the lettering is wearing."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "S MALLET",
+      "miles": 2.0,
+      "place": "Shepton Mallet",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DOULTING",
+      "miles": 0.5,
+      "place": "Doulting",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EVERCREECH",
+      "miles": 3.0,
+      "place": "Evercreech",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0006",
+  "name": "Chesterblade turn, south of Doulting",
+  "area": "Doulting",
+  "location": {
+   "lat": 51.1822,
+   "lon": -2.5078,
+   "radius_m": 350,
+   "confidence": "medium",
+   "method": "The distances fit the junction just south of the old railway bridge, close to the Farm Road post."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "The cap is missing, the post leans and the Evercreech arm is badly rusted."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHESTERBLADE",
+      "miles": 1.5,
+      "place": "Chesterblade",
+      "legible": true
+     },
+     {
+      "text": "CRANMORE",
+      "miles": 2.5,
+      "place": "Cranmore",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DOULTING",
+      "miles": 0.5,
+      "place": "Doulting",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EVERCREECH",
+      "miles": 3.0,
+      "place": "Evercreech",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0007",
+  "name": "West of Chew Valley Lake",
+  "area": "Chew Stoke",
+  "location": {
+   "lat": 51.33596,
+   "lon": -2.65097,
+   "radius_m": 900,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Paint is dirty with some rust. The lettering is clear."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHEW STOKE",
+      "miles": 2.0,
+      "place": "Chew Stoke",
+      "legible": true
+     },
+     {
+      "text": "CHEW MAGNA",
+      "miles": 3.0,
+      "place": "Chew Magna",
+      "legible": true
+     },
+     {
+      "text": "UBLEY",
+      "miles": 2.0,
+      "place": "Ubley",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NEMPNETT",
+      "miles": 1.5,
+      "place": "Nempnett Thrubwell",
+      "legible": true
+     },
+     {
+      "text": "BUTCOMBE",
+      "miles": 2.75,
+      "place": "Butcombe",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0008",
+  "name": "South of Wrington",
+  "area": "Wrington",
+  "location": {
+   "lat": 51.355,
+   "lon": -2.757,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms. They point to the junction by Mill Lane, south-east of the village."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering on all arms."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WRINGTON",
+      "miles": 0.5,
+      "place": "Wrington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BURRINGTON",
+      "miles": 2.5,
+      "place": "Burrington",
+      "legible": true
+     },
+     {
+      "text": "BRIDGWATER",
+      "miles": 22.5,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "REDHILL",
+      "miles": 2.5,
+      "place": "Redhill",
+      "legible": true
+     },
+     {
+      "text": "BUTCOMBE",
+      "miles": 3.5,
+      "place": "Butcombe",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0009",
+  "name": "Mells village",
+  "area": "Mells",
+  "location": {
+   "lat": 51.2388,
+   "lon": -2.398,
+   "radius_m": 400,
+   "confidence": "medium",
+   "method": "The five distances fit the west side of Mells, whose name shows as “…LLS” on the hidden arm."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Some lichen and light rust. The lettering is clear."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FROME",
+      "miles": 3.5,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "VOBSTER",
+      "miles": 1.5,
+      "place": "Vobster",
+      "legible": true
+     },
+     {
+      "text": "RADSTOCK",
+      "miles": 5.25,
+      "place": "Radstock",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LEIGH-ON-MENDIP",
+      "miles": 2.5,
+      "place": "Leigh-on-Mendip",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": 12.5,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "…LLS",
+      "miles": null,
+      "place": "Mells",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0010",
+  "name": "Feltham",
+  "area": "Blackdown Hills",
+  "location": {
+   "lat": 50.951,
+   "lon": -3.09,
+   "radius_m": 2500,
+   "confidence": "low",
+   "method": "Only Feltham is named, with no distance. This is the Feltham south of Taunton. There is another near Frome."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint looks sound. The photo is blurred."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FELTHAM",
+      "miles": null,
+      "place": "Feltham",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0011",
+  "name": "North of Combe St Nicholas",
+  "area": "Buckland St Mary",
+  "location": {
+   "lat": 50.9245,
+   "lon": -3.032,
+   "radius_m": 800,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms. The right-hand arms are cut off in the photo."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The Dommett arm is discoloured and hard to read."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "DOMMETT",
+      "miles": 1.5,
+      "place": "Dommett",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": null,
+      "place": "Taunton",
+      "legible": false
+     },
+     {
+      "text": "WELLINGTON",
+      "miles": null,
+      "place": "Wellington",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COMBE ST NICHOLAS",
+      "miles": 3.0,
+      "place": "Combe St Nicholas",
+      "legible": true
+     },
+     {
+      "text": "CHARD",
+      "miles": 4.5,
+      "place": "Chard",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0012",
+  "name": "Castlemain, south of Staple Fitzpaine",
+  "area": "Staple Fitzpaine",
+  "location": {
+   "lat": 50.9405,
+   "lon": -3.0375,
+   "radius_m": 300,
+   "confidence": "high",
+   "method": "The six distances fit the fork where Staple Fitzpaine Road leaves the main road."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering look sound."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHARD",
+      "miles": 6.0,
+      "place": "Chard",
+      "legible": true
+     },
+     {
+      "text": "ILMINSTER",
+      "miles": 7.0,
+      "place": "Ilminster",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": 8.5,
+      "place": "Taunton",
+      "legible": true
+     },
+     {
+      "text": "WELLINGTON",
+      "miles": 9.0,
+      "place": "Wellington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STAPLE FITZPAINE",
+      "miles": 1.75,
+      "place": "Staple Fitzpaine",
+      "legible": true
+     },
+     {
+      "text": "ORCHARD PORTMAN",
+      "miles": 5.0,
+      "place": "Orchard Portman",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0013",
+  "name": "Heale turn, near Orchard Portman",
+  "area": "Corfe",
+  "location": {
+   "lat": 50.981,
+   "lon": -3.083,
+   "radius_m": 900,
+   "confidence": "low",
+   "method": "Heale and Orchard Portman are named, but only one distance is given."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "The cap and shaft are heavily rusted and the arm has lichen on it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "HEALE",
+      "miles": null,
+      "place": "Heale",
+      "legible": true
+     },
+     {
+      "text": "ORCHARD PORTMAN",
+      "miles": 1.0,
+      "place": "Orchard Portman",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0014",
+  "name": "Clayhanger turn",
+  "area": "Combe St Nicholas",
+  "location": {
+   "lat": 50.896,
+   "lon": -2.9742,
+   "radius_m": 900,
+   "confidence": "low",
+   "method": "Only Clayhanger is named, with no distance."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Looks freshly painted. The photo is blurred."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CLAYHANGER",
+      "miles": null,
+      "place": "Clayhanger",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0015",
+  "name": "Chew Lane, Chew Magna",
+  "area": "Chew Magna",
+  "location": {
+   "lat": 51.366,
+   "lon": -2.614,
+   "radius_m": 400,
+   "confidence": "high",
+   "method": "A Chew Lane street sign stands behind the post and the arm carries the B3114."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The arms are grubby and one is hard to read. Decorated for Christmas in the photo."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHEW STOKE",
+      "miles": 1.5,
+      "place": "Chew Stoke",
+      "legible": true
+     },
+     {
+      "text": "HARPTREES",
+      "miles": 4.5,
+      "place": "East Harptree",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHEW VALLEY LAKE",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "B3130 ARM",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0016",
+  "name": "Byway near Sparkford",
+  "area": "Sparkford",
+  "location": {
+   "lat": 51.0342,
+   "lon": -2.5672,
+   "radius_m": 1600,
+   "confidence": "low",
+   "method": "Only Sparkford, one mile, is on the post."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "Rusted through below the cap, with an empty sleeve that looks like it once held an arm. The Sparkford arm is a newer replacement."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SPARKFORD",
+      "miles": 1.0,
+      "place": "Sparkford",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0017",
+  "name": "Burtle turn, south-west of Westhay",
+  "area": "Westhay",
+  "location": {
+   "lat": 51.174,
+   "lon": -2.817,
+   "radius_m": 300,
+   "confidence": "high",
+   "method": "The eight distances fit the junction where the Burtle road leaves Shapwick Road."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering are sound, with a little rust at the collars."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "H BRIDGE",
+      "miles": 9.0,
+      "place": "Highbridge",
+      "legible": true
+     },
+     {
+      "text": "BURTLE",
+      "miles": 2.0,
+      "place": "Burtle",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WESTHAY",
+      "miles": 0.5,
+      "place": "Westhay",
+      "legible": true
+     },
+     {
+      "text": "WEDMORE",
+      "miles": 4.5,
+      "place": "Wedmore",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MEARE",
+      "miles": 1.5,
+      "place": "Meare",
+      "legible": true
+     },
+     {
+      "text": "GLASTONBURY",
+      "miles": 5.0,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SHAPWICK",
+      "miles": 2.5,
+      "place": "Shapwick",
+      "legible": true
+     },
+     {
+      "text": "BRIDGWATER",
+      "miles": 11.0,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0018",
+  "name": "Beetham turn",
+  "area": "Whitestaunton",
+  "location": {
+   "lat": 50.90886,
+   "lon": -3.02719,
+   "radius_m": 1300,
+   "confidence": "low",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Fresh paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BEETHAM",
+      "miles": 0.75,
+      "place": "Beetham",
+      "legible": true
+     },
+     {
+      "text": "NORTHAY",
+      "miles": 1.25,
+      "place": "Northay",
+      "legible": true
+     },
+     {
+      "text": "WHITESTAUNTON",
+      "miles": 1.75,
+      "place": "Whitestaunton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0019",
+  "name": "Combe St Nicholas village",
+  "area": "Combe St Nicholas",
+  "location": {
+   "lat": 50.8972,
+   "lon": -2.995,
+   "radius_m": 350,
+   "confidence": "high",
+   "method": "The distances fit the village and the photo shows a village junction."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": 10.5,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WADEFORD",
+      "miles": 0.75,
+      "place": "Wadeford",
+      "legible": true
+     },
+     {
+      "text": "CHARD",
+      "miles": 2.5,
+      "place": "Chard",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0020",
+  "name": "Sticklepath turn, north of Combe St Nicholas",
+  "area": "Combe St Nicholas",
+  "location": {
+   "lat": 50.90442,
+   "lon": -3.00267,
+   "radius_m": 600,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The post leans slightly and the cap is rusting. The lettering is clear."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "COMBE ST NICHOLAS",
+      "miles": 0.75,
+      "place": "Combe St Nicholas",
+      "legible": false
+     },
+     {
+      "text": "WADEFORD",
+      "miles": 1.5,
+      "place": "Wadeford",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": 10.0,
+      "place": "Taunton",
+      "legible": true
+     },
+     {
+      "text": "WELLINGTON",
+      "miles": 13.0,
+      "place": "Wellington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STICKLEPATH",
+      "miles": 1.0,
+      "place": "Sticklepath",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHARD",
+      "miles": 3.5,
+      "place": "Chard",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0021",
+  "name": "Cricket St Thomas entrance",
+  "area": "Cricket St Thomas",
+  "location": {
+   "lat": 50.877,
+   "lon": -2.9,
+   "radius_m": 700,
+   "confidence": "medium",
+   "method": "The arm names a private road, so the pin is where the estate meets the A30."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Rust at the collar and the paint is discoloured."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CRICKET ST THOMAS",
+      "miles": null,
+      "place": "Cricket St Thomas",
+      "legible": true
+     },
+     {
+      "text": "(PRIVATE ROAD)",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0022",
+  "name": "East Pennard",
+  "area": "East Pennard",
+  "location": {
+   "lat": 51.1365,
+   "lon": -2.5765,
+   "radius_m": 900,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint is a little dull but all arms are clear."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WRAXALL",
+      "miles": 1.0,
+      "place": "Wraxall (near Ditcheat)",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEST BRADLEY",
+      "miles": 3.0,
+      "place": "West Bradley",
+      "legible": true
+     },
+     {
+      "text": "GLASTONBURY",
+      "miles": 7.5,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PYLLE",
+      "miles": 1.25,
+      "place": "Pylle",
+      "legible": true
+     },
+     {
+      "text": "SHEPTON MALLET",
+      "miles": 5.5,
+      "place": "Shepton Mallet",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0023",
+  "name": "Between East Pennard and Ditcheat",
+  "area": "East Pennard",
+  "location": {
+   "lat": 51.13029,
+   "lon": -2.56721,
+   "radius_m": 1000,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms. Only two places are named."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "A blank collar near the bottom shows where an arm is missing. Paint and lettering on the other two are sound."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "DITCHEAT",
+      "miles": 1.75,
+      "place": "Ditcheat",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EAST PENNARD",
+      "miles": 0.75,
+      "place": "East Pennard",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0024",
+  "name": "A367 at Radstock",
+  "area": "Radstock",
+  "location": {
+   "lat": 51.29212,
+   "lon": -2.44803,
+   "radius_m": 900,
+   "confidence": "medium",
+   "method": "The five distances and the A367 number fit Radstock."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Weathered arms, with ivy climbing the shaft."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BATH",
+      "miles": 8.75,
+      "place": "Bath",
+      "legible": true
+     },
+     {
+      "text": "PEASEDOWN-ST. JOHN",
+      "miles": 2.75,
+      "place": "Peasedown St John",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MIDSOMER NORTON",
+      "miles": 1.5,
+      "place": "Midsomer Norton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SHEPTON MALLET",
+      "miles": 8.5,
+      "place": "Shepton Mallet",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": 11.0,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0025",
+  "name": "Compton Lane, south of Shepton Mallet",
+  "area": "Shepton Mallet",
+  "location": {
+   "lat": 51.1772,
+   "lon": -2.54981,
+   "radius_m": 350,
+   "confidence": "high",
+   "method": "The distances land on a crossroads where Compton Lane heads south, as the arm says."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Black paint is coming off the lettering on two arms."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "EAST COMPTON",
+      "miles": 0.5,
+      "place": "East Compton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CANNARDS GRAVE",
+      "miles": 0.75,
+      "place": "Cannards Grave",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COMPTON LANE ONLY",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DINDER",
+      "miles": null,
+      "place": "Dinder",
+      "legible": false
+     },
+     {
+      "text": "WELLS",
+      "miles": null,
+      "place": "Wells",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0026",
+  "name": "Nynehead turn, Wellington",
+  "area": "Wellington",
+  "location": {
+   "lat": 50.98588,
+   "lon": -3.21776,
+   "radius_m": 450,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Black has gone from much of the lettering, with rust at the collars."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WELLINGTON",
+      "miles": 0.75,
+      "place": "Wellington",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 6.25,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NYNEHEAD",
+      "miles": 1.0,
+      "place": "Nynehead",
+      "legible": true
+     },
+     {
+      "text": "MILVERTON",
+      "miles": 4.5,
+      "place": "Milverton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HAM",
+      "miles": 0.75,
+      "place": "Ham (near Wellington)",
+      "legible": true
+     },
+     {
+      "text": "BRADFORD",
+      "miles": 2.25,
+      "place": "Bradford-on-Tone",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0027",
+  "name": "Langford turn, near Norton Fitzwarren",
+  "area": "Norton Fitzwarren",
+  "location": {
+   "lat": 51.0351,
+   "lon": -3.14397,
+   "radius_m": 600,
+   "confidence": "medium",
+   "method": "The arm names Langford and Kingston St Mary with no miles. The pin is where Langford Lane meets the main road."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering are sound, with light rust on the arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LANGFORD",
+      "miles": null,
+      "place": "Langford (near Taunton)",
+      "legible": true
+     },
+     {
+      "text": "KINGSTON ST MARY",
+      "miles": null,
+      "place": "Kingston St Mary",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0028",
+  "name": "Chewton Mendip, A39 and B3114",
+  "area": "Chewton Mendip",
+  "location": {
+   "lat": 51.27657,
+   "lon": -2.57766,
+   "radius_m": 250,
+   "confidence": "high",
+   "method": "Seven distances and both road numbers fit this junction."
+  },
+  "condition": {
+   "grade": "unknown",
+   "notes": "An old black and white photo. It does not show whether the post still stands."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LITTON",
+      "miles": 1.0,
+      "place": "Litton",
+      "legible": false
+     },
+     {
+      "text": "WEST HARPTREE",
+      "miles": 4.0,
+      "place": "West Harptree",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHEDDAR",
+      "miles": 9.75,
+      "place": "Cheddar",
+      "legible": true
+     },
+     {
+      "text": "BURRINGTON",
+      "miles": 9.5,
+      "place": "Burrington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BATH",
+      "miles": null,
+      "place": "Bath",
+      "legible": false
+     },
+     {
+      "text": "BRISTOL",
+      "miles": null,
+      "place": "Bristol",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EMBOROUGH",
+      "miles": 1.75,
+      "place": "Emborough",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WELLS",
+      "miles": 5.5,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "historic",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0029",
+  "name": "Broad Street, Somerton",
+  "area": "Somerton",
+  "location": {
+   "lat": 51.05462,
+   "lon": -2.72758,
+   "radius_m": 250,
+   "confidence": "high",
+   "method": "The distances and the B3153 fit Somerton, and the photos show the town centre."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean stripes and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "STREET",
+      "miles": 5.75,
+      "place": "Street",
+      "legible": true
+     },
+     {
+      "text": "GLASTONBURY",
+      "miles": 7.25,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ILCHESTER",
+      "miles": 4.5,
+      "place": "Ilchester",
+      "legible": true
+     },
+     {
+      "text": "YEOVIL",
+      "miles": 9.25,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LANGPORT",
+      "miles": 4.5,
+      "place": "Langport",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 18.0,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0030",
+  "name": "Kingston Cross",
+  "area": "Broomfield",
+  "location": {
+   "lat": 51.07721,
+   "lon": -3.10827,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The name plate reads Kingston Cross, and OpenStreetMap has a signpost of that name here."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Algae and rust on the arms, and paint is peeling from the shaft."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BROOMFIELD",
+      "miles": 0.5,
+      "place": "Broomfield",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NORTH PETHERTON",
+      "miles": 4.75,
+      "place": "North Petherton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KINGSTON ST MARY",
+      "miles": 1.0,
+      "place": "Kingston St Mary",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0031",
+  "name": "West of Bathealton",
+  "area": "Bathealton",
+  "location": {
+   "lat": 51.01191,
+   "lon": -3.32684,
+   "radius_m": 1500,
+   "confidence": "low",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The cap is rusting and the shaft is worn. The Waterrow arm is a newer replacement."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BATHEALTON",
+      "miles": 0.75,
+      "place": "Bathealton",
+      "legible": false
+     },
+     {
+      "text": "STAWLEY",
+      "miles": 1.5,
+      "place": "Stawley",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WIVELISCOMBE",
+      "miles": 2.75,
+      "place": "Wiveliscombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WATERROW",
+      "miles": null,
+      "place": "Waterrow",
+      "legible": true
+     },
+     {
+      "text": "VENN CROSS",
+      "miles": null,
+      "place": "Venn Cross",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0032",
+  "name": "East of Waterrow",
+  "area": "Bathealton",
+  "location": {
+   "lat": 51.01922,
+   "lon": -3.34027,
+   "radius_m": 1200,
+   "confidence": "low",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Both arms and the cap are heavily rusted."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "STAWLEY",
+      "miles": 1.75,
+      "place": "Stawley",
+      "legible": false
+     },
+     {
+      "text": "BATHEALTON",
+      "miles": 1.75,
+      "place": "Bathealton",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WATERROW",
+      "miles": 0.75,
+      "place": "Waterrow",
+      "legible": false
+     },
+     {
+      "text": "CHIPSTABLE",
+      "miles": 1.75,
+      "place": "Chipstable",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0033",
+  "name": "The Cottage Beyond",
+  "area": "Kittisford",
+  "location": {
+   "lat": 50.9929,
+   "lon": -3.3158,
+   "radius_m": 1500,
+   "confidence": "low",
+   "method": "The Cottage Beyond is a holiday let near Kittisford. The pin is the village, not the house."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "In very good order."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "THE COTTAGE BEYOND",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "private",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0034",
+  "name": "West of Ashbrittle",
+  "area": "Ashbrittle",
+  "location": {
+   "lat": 50.97886,
+   "lon": -3.36198,
+   "radius_m": 1500,
+   "confidence": "low",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering look sound."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CLAYHANGER",
+      "miles": 2.5,
+      "place": "Clayhanger (Devon)",
+      "legible": true
+     },
+     {
+      "text": "BAMPTON",
+      "miles": 5.5,
+      "place": "Bampton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ASHBRITTLE",
+      "miles": 0.75,
+      "place": "Ashbrittle",
+      "legible": true
+     },
+     {
+      "text": "GREENHAM",
+      "miles": 2.75,
+      "place": "Greenham",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0035",
+  "name": "South of Bathealton",
+  "area": "Bathealton",
+  "location": {
+   "lat": 51.00404,
+   "lon": -3.32125,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Algae on the arms and brambles around the shaft. The lettering is clear."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "STAWLEY",
+      "miles": 1.0,
+      "place": "Stawley",
+      "legible": true
+     },
+     {
+      "text": "ASHBRITTLE",
+      "miles": 2.25,
+      "place": "Ashbrittle",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BATHEALTON",
+      "miles": 0.5,
+      "place": "Bathealton",
+      "legible": true
+     },
+     {
+      "text": "WIVELISCOMBE",
+      "miles": 3.75,
+      "place": "Wiveliscombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KITTISFORD",
+      "miles": 1.0,
+      "place": "Kittisford",
+      "legible": true
+     },
+     {
+      "text": "LANGFORD BUDVILLE",
+      "miles": 2.75,
+      "place": "Langford Budville",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0036",
+  "name": "Worth Farm, Wookey",
+  "area": "Wookey",
+  "location": {
+   "lat": 51.20486,
+   "lon": -2.7056,
+   "radius_m": 800,
+   "confidence": "medium",
+   "method": "There is a Worth Farm at Worth, near Wookey. The pin is the hamlet, not the farm."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "In very good order."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WORTH FARM",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "private",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0037",
+  "name": "Treborough Cross",
+  "area": "Treborough",
+  "location": {
+   "lat": 51.11785,
+   "lon": -3.41303,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The arms match the Exmoor historic record for this post, which gives a grid reference."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The post leans, with rust on the cap and collars."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TREBOROUGH",
+      "miles": null,
+      "place": "Treborough",
+      "legible": true
+     },
+     {
+      "text": "NO THROUGH ROAD",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ROADWATER",
+      "miles": 2.0,
+      "place": "Roadwater",
+      "legible": true
+     },
+     {
+      "text": "WASHFORD",
+      "miles": 4.0,
+      "place": "Washford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SMINHAYS",
+      "miles": 1.0,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "BRENDON HILL",
+      "miles": 2.0,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": "https://www.exmoorher.co.uk/Monument/MEM23443",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0038",
+  "name": "Holman Clavel crossroads",
+  "area": "Otterford",
+  "location": {
+   "lat": 50.93823,
+   "lon": -3.12648,
+   "radius_m": 800,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Paint is worn and two arms are hard to read in the photo."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WELLINGTON",
+      "miles": 6.0,
+      "place": "Wellington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHARD",
+      "miles": 9.5,
+      "place": "Chard",
+      "legible": true
+     },
+     {
+      "text": "HONITON",
+      "miles": 12.0,
+      "place": "Honiton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BLAGDON",
+      "miles": null,
+      "place": "Blagdon Hill",
+      "legible": false
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 6.0,
+      "place": "Taunton",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHURCHINFORD",
+      "miles": null,
+      "place": "Churchinford",
+      "legible": false
+     },
+     {
+      "text": "HONITON",
+      "miles": null,
+      "place": "Honiton",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0039",
+  "name": "Market House, Ilminster",
+  "area": "Ilminster",
+  "location": {
+   "lat": 50.92675,
+   "lon": -2.91,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The post stands beside a stone market house and the distances fit Ilminster."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHARD",
+      "miles": 5.0,
+      "place": "Chard",
+      "legible": true
+     },
+     {
+      "text": "AXMINSTER",
+      "miles": 12.0,
+      "place": "Axminster",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LANGPORT",
+      "miles": 10.0,
+      "place": "Langport",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 12.0,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0040",
+  "name": "South of Creech St Michael",
+  "area": "Creech St Michael",
+  "location": {
+   "lat": 51.0227,
+   "lon": -3.03755,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "THORNFALCON",
+      "miles": null,
+      "place": "Thornfalcon",
+      "legible": false
+     },
+     {
+      "text": "NORTH CURRY",
+      "miles": null,
+      "place": "North Curry",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HAM",
+      "miles": null,
+      "place": "Ham (near Creech St Michael)",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": 3.0,
+      "place": "Taunton",
+      "legible": true
+     },
+     {
+      "text": "CHARD",
+      "miles": 13.5,
+      "place": "Chard",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CREECH ST. MICHAEL",
+      "miles": 0.25,
+      "place": "Creech St Michael",
+      "legible": true
+     },
+     {
+      "text": "BRIDGWATER",
+      "miles": 8.0,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0041",
+  "name": "Ash Priors Common",
+  "area": "Ash Priors",
+  "location": {
+   "lat": 51.05394,
+   "lon": -3.20678,
+   "radius_m": 400,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The arms are in good order. Paint is peeling low on the shaft."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ASH PRIORS",
+      "miles": 0.5,
+      "place": "Ash Priors",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HALSE",
+      "miles": 1.25,
+      "place": "Halse",
+      "legible": true
+     },
+     {
+      "text": "MILVERTON",
+      "miles": 3.25,
+      "place": "Milverton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BISHOPS LYDEARD",
+      "miles": 1.0,
+      "place": "Bishops Lydeard",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 6.0,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0042",
+  "name": "Batheaston High Street",
+  "area": "Batheaston",
+  "location": {
+   "lat": 51.4053,
+   "lon": -2.3167,
+   "radius_m": 800,
+   "confidence": "medium",
+   "method": "The A4, Colerne and Marshfield fit Batheaston. The exact corner is a guess."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Heavy rust on the arms and collars, with a hedge covering part of it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LONDON",
+      "miles": 102.0,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COLERNE",
+      "miles": null,
+      "place": "Colerne",
+      "legible": true
+     },
+     {
+      "text": "MARSHFIELD",
+      "miles": null,
+      "place": "Marshfield",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SIDE ARM",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0043",
+  "name": "West of West Coker",
+  "area": "West Coker",
+  "location": {
+   "lat": 50.91961,
+   "lon": -2.7064,
+   "radius_m": 700,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Heavy rust, flaking paint, and part of one arm has lost its lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "…OUGH",
+      "miles": 2.25,
+      "place": "Chiselborough",
+      "legible": false
+     },
+     {
+      "text": "…OCK",
+      "miles": 2.75,
+      "place": "Middle Chinnock",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ODCOMBE",
+      "miles": 1.25,
+      "place": "Odcombe",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEST COKER",
+      "miles": null,
+      "place": "West Coker",
+      "legible": true
+     },
+     {
+      "text": "HARDINGTON",
+      "miles": null,
+      "place": "Hardington Mandeville",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0044",
+  "name": "Spire Cross",
+  "area": "Winsford",
+  "location": {
+   "lat": 51.09042,
+   "lon": -3.58879,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The name plate reads Spire Cross, which is a mapped crossroads and is in the Exmoor historic record."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering. The date of the photo is not known."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "EXFORD",
+      "miles": 7.0,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "WITHYPOOL",
+      "miles": 6.0,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SIMONSBATH",
+      "miles": 9.0,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "LYNTON",
+      "miles": 19.0,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DULVERTON",
+      "miles": 5.0,
+      "place": "Dulverton",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KNAPLOCK",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WINSFORD",
+      "miles": 1.75,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TARR STEPS",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": "https://www.exmoorher.co.uk/Monument/MEM23407",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0045",
+  "name": "B3092 at West Woodlands",
+  "area": "Selwood",
+  "location": {
+   "lat": 51.19393,
+   "lon": -2.32014,
+   "radius_m": 800,
+   "confidence": "medium",
+   "method": "The five distances and the B3092 fit West Woodlands."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering look sound."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TRUDOXHILL",
+      "miles": 3.0,
+      "place": "Trudoxhill",
+      "legible": false
+     },
+     {
+      "text": "WITHAM FRIARY",
+      "miles": 3.5,
+      "place": "Witham Friary",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HORNINGSHAM",
+      "miles": 3.5,
+      "place": "Horningsham",
+      "legible": false
+     },
+     {
+      "text": "MAIDEN BRADLEY",
+      "miles": 3.5,
+      "place": "Maiden Bradley",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FROME",
+      "miles": 3.0,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0046",
+  "name": "Ashwick, north of Oakhill",
+  "area": "Ashwick",
+  "location": {
+   "lat": 51.2288,
+   "lon": -2.52565,
+   "radius_m": 350,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The post leans a long way and has algae on the arms."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "GURNEY SLADE",
+      "miles": 1.25,
+      "place": "Gurney Slade",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WELLS",
+      "miles": 6.0,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ASHWICK CHURCH",
+      "miles": 0.5,
+      "place": "Ashwick",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NEIGHBOURNE",
+      "miles": 1.0,
+      "place": "Neighbourne",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "OAKHILL",
+      "miles": 0.5,
+      "place": "Oakhill",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0047",
+  "name": "Pound Lane, Oakhill",
+  "area": "Ashwick",
+  "location": {
+   "lat": 51.228,
+   "lon": -2.533,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "The distances fit, and a Pound Lane street sign is across the road."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The post leans and has algae on the arms and shaft."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BENTER",
+      "miles": 1.5,
+      "place": "Benter",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "OAKHILL",
+      "miles": 0.5,
+      "place": "Oakhill",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NEIGHBOURNE",
+      "miles": 1.0,
+      "place": "Neighbourne",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WELLS",
+      "miles": 5.5,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0048",
+  "name": "Nempnett Thrubwell",
+  "area": "Nempnett Thrubwell",
+  "location": {
+   "lat": 51.3373,
+   "lon": -2.671,
+   "radius_m": 400,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint. One arm is a newer replacement."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "UBLEY",
+      "miles": 1.25,
+      "place": "Ubley",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BREACH HILL",
+      "miles": 0.5,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "CHEW STOKE",
+      "miles": 2.0,
+      "place": "Chew Stoke",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NEMPNETT CHURCH",
+      "miles": 0.33,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "VILLAGE HALL",
+      "miles": 0.75,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NEMPNETT",
+      "miles": 0.75,
+      "place": "Nempnett Thrubwell",
+      "legible": true
+     },
+     {
+      "text": "BUTCOMBE",
+      "miles": 2.0,
+      "place": "Butcombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "RIDGE HILL",
+      "miles": 1.75,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "WINFORD",
+      "miles": 3.25,
+      "place": "Winford",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0049",
+  "name": "Fair Cross",
+  "area": "Nettlecombe",
+  "location": {
+   "lat": 51.14769,
+   "lon": -3.35318,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The arms match the Exmoor historic record for this post, which gives a grid reference."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Rust at the collars and low on the shaft. The photo was taken in summer."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "YARDE",
+      "miles": 0.5,
+      "place": "Yarde",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COMBE SYDENHAM",
+      "miles": 2.5,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WASHFORD",
+      "miles": 1.25,
+      "place": "Washford",
+      "legible": true
+     },
+     {
+      "text": "MINEHEAD",
+      "miles": 7.75,
+      "place": "Minehead",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WILLITON",
+      "miles": 2.25,
+      "place": "Williton",
+      "legible": true
+     },
+     {
+      "text": "WATCHET",
+      "miles": 2.75,
+      "place": "Watchet",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MONKSILVER",
+      "miles": 2.0,
+      "place": "Monksilver",
+      "legible": true
+     },
+     {
+      "text": "WIVELISCOMBE",
+      "miles": 9.0,
+      "place": "Wiveliscombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "RALEGHS CROSS",
+      "miles": 3.5,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "BAMPTON",
+      "miles": 15.0,
+      "place": "Bampton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BRIDGWATER",
+      "miles": 19.5,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": "https://hbsmrweb-exmoor.esdm.co.uk/Monument/MEM24443",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0050",
+  "name": "A359 at Upton Noble",
+  "area": "Upton Noble",
+  "location": {
+   "lat": 51.15457,
+   "lon": -2.41729,
+   "radius_m": 250,
+   "confidence": "high",
+   "method": "The six distances and the A359 fit this crossroads."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WANSTROW",
+      "miles": 1.5,
+      "place": "Wanstrow",
+      "legible": true
+     },
+     {
+      "text": "FROME",
+      "miles": 7.5,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BRUTON",
+      "miles": 3.25,
+      "place": "Bruton",
+      "legible": true
+     },
+     {
+      "text": "YEOVIL",
+      "miles": 18.0,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BATCOMBE",
+      "miles": 1.25,
+      "place": "Batcombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "UPTON NOBLE",
+      "miles": 0.5,
+      "place": "Upton Noble",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0051",
+  "name": "Hilliers Lane, Churchill",
+  "area": "Churchill",
+  "location": {
+   "lat": 51.33299,
+   "lon": -2.80863,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "A Hilliers Lane street sign stands below the post."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Rust staining on the arms. A hedge hides the shaft."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BANWELL",
+      "miles": 2.0,
+      "place": "Banwell",
+      "legible": false
+     },
+     {
+      "text": "WESTON-SUPER-MARE",
+      "miles": 9.0,
+      "place": "Weston-super-Mare",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHURCHILL",
+      "miles": null,
+      "place": "Churchill",
+      "legible": false
+     },
+     {
+      "text": "BRIDGWATER",
+      "miles": 20.0,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CONGRESBURY",
+      "miles": 2.75,
+      "place": "Congresbury",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0052",
+  "name": "Bincombe, near Nether Stowey",
+  "area": "Over Stowey",
+  "location": {
+   "lat": 51.14614,
+   "lon": -3.16967,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "The distances fit Bincombe. The name plate is there but cannot be read clearly."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "Fire damage. The shaft is blackened, the ground around it is scorched and the post leans."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NETHER STOWEY",
+      "miles": 0.75,
+      "place": "Nether Stowey",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CROWCOMBE",
+      "miles": 3.0,
+      "place": "Crowcombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TWO MORE ARMS",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0053",
+  "name": "Overgrown post in a hedge",
+  "area": "Not known",
+  "location": {
+   "lat": null,
+   "lon": null,
+   "radius_m": null,
+   "confidence": "unknown",
+   "method": "The only visible arm is hidden by branches. Part of it seems to read “SHAM”."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "The cap is rusted and the post is buried in a hedge."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "…SHAM…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0054",
+  "name": "East of Ford Street",
+  "area": "West Buckland",
+  "location": {
+   "lat": 50.96191,
+   "lon": -3.19376,
+   "radius_m": 700,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Algae on one arm and rust on the shaft. Two arms are newer replacements."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WEST BUCKLAND",
+      "miles": 1.75,
+      "place": "West Buckland",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 6.5,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FORD STREET",
+      "miles": 0.75,
+      "place": "Ford Street",
+      "legible": true
+     },
+     {
+      "text": "WELLINGTON",
+      "miles": 2.75,
+      "place": "Wellington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CLAYHIDON",
+      "miles": 3.0,
+      "place": "Clayhidon",
+      "legible": true
+     },
+     {
+      "text": "HEMYOCK",
+      "miles": 5.0,
+      "place": "Hemyock",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0055",
+  "name": "Below the viaduct, probably Midford",
+  "area": "Midford",
+  "location": {
+   "lat": 51.3445,
+   "lon": -2.345,
+   "radius_m": 300,
+   "confidence": "medium",
+   "method": "The brick viaduct looks like the old Somerset and Dorset line at Midford. That is a judgement from the photo."
+  },
+  "condition": {
+   "grade": "unknown",
+   "notes": "An old photo from the days of steam. It does not show whether the post still stands."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "THREE ARMS, TOO SMALL TO READ",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "historic",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0056",
+  "name": "Rusted post with no lettering",
+  "area": "Not known",
+  "location": {
+   "lat": null,
+   "lon": null,
+   "radius_m": null,
+   "confidence": "unknown",
+   "method": "Nothing on the post can be read, so there is no clue to where it is."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Heavily rusted from cap to base. The one arm has no readable lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NO READABLE TEXT",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0057",
+  "name": "Clandown turn, A367",
+  "area": "Radstock",
+  "location": {
+   "lat": 51.30513,
+   "lon": -2.44793,
+   "radius_m": 800,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "The cap is missing and the arms are heavily rusted."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CAMERTON",
+      "miles": 1.5,
+      "place": "Camerton",
+      "legible": false
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 14.0,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "RADSTOCK",
+      "miles": 1.5,
+      "place": "Radstock",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CLANDOWN",
+      "miles": null,
+      "place": "Clandown",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0058",
+  "name": "Near Chapel Allerton",
+  "area": "Chapel Allerton",
+  "location": {
+   "lat": 51.25,
+   "lon": -2.85,
+   "radius_m": 1500,
+   "confidence": "low",
+   "method": "No miles are given. The pin is between the places named."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The paint is good, but there is a crack above the collar and some letters are damaged."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "STOUGHTON",
+      "miles": null,
+      "place": "Stoughton",
+      "legible": true
+     },
+     {
+      "text": "WEDMORE",
+      "miles": null,
+      "place": "Wedmore",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BADGEWORTH",
+      "miles": null,
+      "place": "Badgworth",
+      "legible": true
+     },
+     {
+      "text": "WEARE",
+      "miles": null,
+      "place": "Weare",
+      "legible": true
+     },
+     {
+      "text": "AXBRIDGE",
+      "miles": null,
+      "place": "Axbridge",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "C. ALLERTON",
+      "miles": null,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "MARK",
+      "miles": null,
+      "place": "Mark",
+      "legible": true
+     },
+     {
+      "text": "BLACKFORD",
+      "miles": null,
+      "place": "Blackford (near Wedmore)",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "other",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0059",
+  "name": "Dodington turn",
+  "area": "Holford",
+  "location": {
+   "lat": 51.1587,
+   "lon": -3.193,
+   "radius_m": 1500,
+   "confidence": "low",
+   "method": "Worked out from the places and miles on the arms. Only two places are named."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Fresh paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "DODINGTON",
+      "miles": 0.5,
+      "place": "Dodington",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STRINGSTON",
+      "miles": 1.5,
+      "place": "Stringston",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0060",
+  "name": "Kilmersdon village",
+  "area": "Kilmersdon",
+  "location": {
+   "lat": 51.2695,
+   "lon": -2.4365,
+   "radius_m": 400,
+   "confidence": "medium",
+   "method": "The two distances and the B3139 fit Kilmersdon."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FROME",
+      "miles": 6.75,
+      "place": "Frome",
+      "legible": true
+     },
+     {
+      "text": "TROWBRIDGE",
+      "miles": 11.25,
+      "place": "Trowbridge",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0061",
+  "name": "B3139 at Charlton, near Kilmersdon",
+  "area": "Kilmersdon",
+  "location": {
+   "lat": 51.26722,
+   "lon": -2.45286,
+   "radius_m": 350,
+   "confidence": "medium",
+   "method": "The distances and the B3139 fit the junction with the Holcombe road."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Algae on the arms. The lettering is clear."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "RADSTOCK",
+      "miles": 2.0,
+      "place": "Radstock",
+      "legible": true
+     },
+     {
+      "text": "TROWBRIDGE",
+      "miles": 12.0,
+      "place": "Trowbridge",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HOLECOMBE",
+      "miles": 1.75,
+      "place": "Holcombe",
+      "legible": true
+     },
+     {
+      "text": "COLEFORD",
+      "miles": 2.0,
+      "place": "Coleford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SHEPTON MALLET",
+      "miles": 7.5,
+      "place": "Shepton Mallet",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": 10.0,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0062",
+  "name": "Holcombe turn, Stratton-on-the-Fosse",
+  "area": "Stratton-on-the-Fosse",
+  "location": {
+   "lat": 51.2558,
+   "lon": -2.492,
+   "radius_m": 400,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint is sound, with light rust at the collar."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "HOLCOMBE",
+      "miles": 1.0,
+      "place": "Holcombe",
+      "legible": true
+     },
+     {
+      "text": "COLEFORD",
+      "miles": 2.5,
+      "place": "Coleford",
+      "legible": true
+     },
+     {
+      "text": "FROME",
+      "miles": 9.0,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0063",
+  "name": "Brassknocker Hill, Claverton Down",
+  "area": "Claverton Down",
+  "location": {
+   "lat": 51.3672,
+   "lon": -2.3189,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The distances fit, and the photos show the small roundabout here."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering look sound in night photos."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "COMBE DOWN",
+      "miles": 1.25,
+      "place": "Combe Down",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MONKTON COMBE",
+      "miles": 1.0,
+      "place": "Monkton Combe",
+      "legible": true
+     },
+     {
+      "text": "WARMINSTER",
+      "miles": 13.5,
+      "place": "Warminster",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BATH",
+      "miles": 2.5,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0064",
+  "name": "Animal sanctuary sign, near Wambrook",
+  "area": "Wambrook",
+  "location": {
+   "lat": 50.85,
+   "lon": -3.03,
+   "radius_m": 2500,
+   "confidence": "low",
+   "method": "No miles are given. It may be just over the border in Devon."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "A plain rusted pole with one badly rusted arm. It has no cap or Somerset lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "MEMBURY",
+      "miles": null,
+      "place": "Membury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHARD",
+      "miles": null,
+      "place": "Chard",
+      "legible": true
+     },
+     {
+      "text": "ANIMAL SANCTUARY",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STOCKLAND",
+      "miles": null,
+      "place": "Stockland",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "other",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0065",
+  "name": "Beyond Wambrook",
+  "area": "Wambrook",
+  "location": {
+   "lat": 50.855,
+   "lon": -3.02,
+   "radius_m": 2000,
+   "confidence": "low",
+   "method": "Worked out from the places and miles on the arms. Both places are on one arm, so the pin is rough."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "The cap is missing and there is algae on the arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WAMBROOK",
+      "miles": 1.5,
+      "place": "Wambrook",
+      "legible": true
+     },
+     {
+      "text": "CHARD",
+      "miles": 3.0,
+      "place": "Chard",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0066",
+  "name": "Red post near Wambrook",
+  "area": "Wambrook",
+  "location": {
+   "lat": 50.8624,
+   "lon": -3.0046,
+   "radius_m": 2500,
+   "confidence": "low",
+   "method": "Wambrook and Chard are named with no miles."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Painted red all over, which looks deliberate. The paint on the arms is worn."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHARD",
+      "miles": null,
+      "place": "Chard",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WAMBROOK",
+      "miles": null,
+      "place": "Wambrook",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SIDE ARM",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0067",
+  "name": "Stockland road, near Wambrook",
+  "area": "Wambrook",
+  "location": {
+   "lat": 50.862,
+   "lon": -3.03,
+   "radius_m": 2500,
+   "confidence": "low",
+   "method": "Worked out from the places and miles on the arms. Only one arm gives miles."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "The post leans, the cap and Stockland arm are heavily rusted, and an empty sleeve suggests a missing arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WAMBROOK",
+      "miles": null,
+      "place": "Wambrook",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STOCKLAND",
+      "miles": 4.25,
+      "place": "Stockland",
+      "legible": true
+     },
+     {
+      "text": "MEMBURY",
+      "miles": 4.25,
+      "place": "Membury",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0068",
+  "name": "Between Ford Street and Blackmoor",
+  "area": "Wellington Without",
+  "location": {
+   "lat": 50.96054,
+   "lon": -3.19956,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Good paint and clear lettering, with algae on one arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WEST BUCKLAND",
+      "miles": 2.0,
+      "place": "West Buckland",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BLACKMOOR",
+      "miles": 0.5,
+      "place": "Blackmoor",
+      "legible": true
+     },
+     {
+      "text": "CLAYHIDON",
+      "miles": 2.75,
+      "place": "Clayhidon",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FORD STREET",
+      "miles": 0.5,
+      "place": "Ford Street",
+      "legible": true
+     },
+     {
+      "text": "WELLINGTON",
+      "miles": 2.5,
+      "place": "Wellington",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0069",
+  "name": "South of Vellow",
+  "area": "Stogumber",
+  "location": {
+   "lat": 51.13749,
+   "lon": -3.29234,
+   "radius_m": 350,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Mostly good paint. The Capton arm is rusting."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BICKNOLLER",
+      "miles": null,
+      "place": "Bicknoller",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SAMPFORD BRETT",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "VELLOW",
+      "miles": 0.25,
+      "place": "Vellow",
+      "legible": true
+     },
+     {
+      "text": "STOGUMBER",
+      "miles": 1.25,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CAPTON",
+      "miles": 1.25,
+      "place": "Capton",
+      "legible": true
+     },
+     {
+      "text": "MONKSILVER",
+      "miles": 1.75,
+      "place": "Monksilver",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0070",
+  "name": "Ham, near Wellington",
+  "area": "Wellington",
+  "location": {
+   "lat": 50.9881,
+   "lon": -3.20522,
+   "radius_m": 600,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Heavy rust, ivy on the shaft and one arm has lost its black lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WEST BUCKLAND",
+      "miles": 1.5,
+      "place": "West Buckland",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 6.0,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EAST NYNEHEAD",
+      "miles": 0.75,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "BRADFORD",
+      "miles": 1.75,
+      "place": "Bradford-on-Tone",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NYNEHEAD",
+      "miles": null,
+      "place": "Nynehead",
+      "legible": false
+     },
+     {
+      "text": "WELLINGTON",
+      "miles": null,
+      "place": "Wellington",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0071",
+  "name": "Between Babcary and North Barrow",
+  "area": "Babcary",
+  "location": {
+   "lat": 51.06468,
+   "lon": -2.59979,
+   "radius_m": 1200,
+   "confidence": "low",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Fresh paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NORTH BARROW",
+      "miles": 2.0,
+      "place": "North Barrow",
+      "legible": true
+     },
+     {
+      "text": "CASTLE CARY",
+      "miles": 5.0,
+      "place": "Castle Cary",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KEINTON MANDEVILLE",
+      "miles": 2.5,
+      "place": "Keinton Mandeville",
+      "legible": true
+     },
+     {
+      "text": "EAST LYDFORD",
+      "miles": 1.5,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BABCARY",
+      "miles": 1.5,
+      "place": "Babcary",
+      "legible": true
+     },
+     {
+      "text": "CHARLTON MACKRELL",
+      "miles": 4.0,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0072",
+  "name": "Borough Post",
+  "area": "North Curry",
+  "location": {
+   "lat": 51.01716,
+   "lon": -2.98266,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The name plate reads Borough Post, which is a named crossroads on the map."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WRANTAGE",
+      "miles": 2.0,
+      "place": "Wrantage",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KNAPP",
+      "miles": null,
+      "place": "Knapp",
+      "legible": false
+     },
+     {
+      "text": "CREECH",
+      "miles": 3.0,
+      "place": "Creech St Michael",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": 6.25,
+      "place": "Taunton",
+      "legible": true
+     },
+     {
+      "text": "ILMINSTER",
+      "miles": 9.25,
+      "place": "Ilminster",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NORTH CURRY",
+      "miles": 0.5,
+      "place": "North Curry",
+      "legible": true
+     },
+     {
+      "text": "STOKE ST. GREGORY",
+      "miles": 3.0,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0073",
+  "name": "Rusted post near the Harptrees",
+  "area": "East Harptree",
+  "location": {
+   "lat": 51.3,
+   "lon": -2.61,
+   "radius_m": 3000,
+   "confidence": "low",
+   "method": "Only the Harptrees can be read, and the miles cannot."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Heavy rust all over. Two of the three arms cannot be read."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "EAST HARPTREE",
+      "miles": null,
+      "place": "East Harptree",
+      "legible": false
+     },
+     {
+      "text": "WEST HARPTREE",
+      "miles": null,
+      "place": "West Harptree",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TWO MORE ARMS",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0074",
+  "name": "Station Road, Castle Cary",
+  "area": "Castle Cary",
+  "location": {
+   "lat": 51.08967,
+   "lon": -2.52106,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean stripes and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NORTH-CADBURY",
+      "miles": 3.75,
+      "place": "North Cadbury",
+      "legible": true
+     },
+     {
+      "text": "SPARKFORD",
+      "miles": 5.0,
+      "place": "Sparkford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NORTH-BARROW",
+      "miles": 3.0,
+      "place": "North Barrow",
+      "legible": true
+     },
+     {
+      "text": "LOVINGTON",
+      "miles": 3.5,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "SOMERTON",
+      "miles": 10.0,
+      "place": "Somerton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CASTLE-CARY STN",
+      "miles": 0.75,
+      "place": "Castle Cary station",
+      "legible": true
+     },
+     {
+      "text": "EVERCREECH",
+      "miles": 4.5,
+      "place": "Evercreech",
+      "legible": true
+     },
+     {
+      "text": "SHEPTON-MALLET",
+      "miles": 7.75,
+      "place": "Shepton Mallet",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0075",
+  "name": "Midford turn, no through road",
+  "area": "Midford",
+  "location": {
+   "lat": 51.3448,
+   "lon": -2.3461,
+   "radius_m": 1200,
+   "confidence": "low",
+   "method": "Midford is on the side arm, but its distance cannot be read."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Freshly repainted. An earlier photo shows it rusted, and the matching setting suggests it is the same post."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NO THROUGH ROAD",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MIDFORD",
+      "miles": null,
+      "place": "Midford",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0076",
+  "name": "Wookey turn, B3139",
+  "area": "Wookey",
+  "location": {
+   "lat": 51.20638,
+   "lon": -2.69517,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "The distances and the B3139 fit the Wookey turn."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering are sound."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WOOKEY",
+      "miles": null,
+      "place": "Wookey",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WELLS",
+      "miles": 2.0,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "YARLEY",
+      "miles": 1.0,
+      "place": "Yarley",
+      "legible": true
+     },
+     {
+      "text": "HENTON",
+      "miles": 1.5,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "BLEADNEY",
+      "miles": 2.0,
+      "place": "Bleadney",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEDMORE",
+      "miles": 6.5,
+      "place": "Wedmore",
+      "legible": true
+     },
+     {
+      "text": "BURNHAM ON SEA",
+      "miles": 14.5,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0077",
+  "name": "West of Laverton",
+  "area": "Laverton",
+  "location": {
+   "lat": 51.27289,
+   "lon": -2.33431,
+   "radius_m": 900,
+   "confidence": "low",
+   "method": "The photo shows a crossroads and this one is half a mile from Laverton, but the miles to Woolverton and Buckland Dinham do not fit it well."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "The cap is missing, the post leans and rust is heavy."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BUCKLAND DINHAM",
+      "miles": 1.0,
+      "place": "Buckland Dinham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FAULKLAND",
+      "miles": 2.0,
+      "place": "Faulkland",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LAVERTON",
+      "miles": 0.5,
+      "place": "Laverton",
+      "legible": true
+     },
+     {
+      "text": "WOOLVERTON",
+      "miles": 1.0,
+      "place": "Woolverton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0078",
+  "name": "A368 at Compton Martin",
+  "area": "Compton Martin",
+  "location": {
+   "lat": 51.31039,
+   "lon": -2.6526,
+   "radius_m": 800,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WELLS",
+      "miles": 8.25,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BATH",
+      "miles": 16.75,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHEDDAR",
+      "miles": null,
+      "place": "Cheddar",
+      "legible": false
+     },
+     {
+      "text": "WESTON-SUPER-MARE",
+      "miles": null,
+      "place": "Weston-super-Mare",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEST HARPTREE",
+      "miles": 1.25,
+      "place": "West Harptree",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 12.0,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0079",
+  "name": "Bath Road, Peasedown St John",
+  "area": "Peasedown St John",
+  "location": {
+   "lat": 51.31683,
+   "lon": -2.42342,
+   "radius_m": 600,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Rust on the cap and arms. The lettering is worn but clear."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WELLOW",
+      "miles": 2.5,
+      "place": "Wellow",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CARLINGCOTT",
+      "miles": null,
+      "place": "Carlingcott",
+      "legible": false
+     },
+     {
+      "text": "NEW BUILDINGS",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BATH",
+      "miles": 6.25,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0080",
+  "name": "South of West Buckland",
+  "area": "West Buckland",
+  "location": {
+   "lat": 50.97264,
+   "lon": -3.18348,
+   "radius_m": 900,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The cap is rusted and ivy is climbing the shaft. The arms are clear."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WEST BUCKLAND",
+      "miles": 0.5,
+      "place": "West Buckland",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 5.25,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BLACKMOOR",
+      "miles": 1.0,
+      "place": "Blackmoor",
+      "legible": true
+     },
+     {
+      "text": "CLAYHIDON",
+      "miles": 4.0,
+      "place": "Clayhidon",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "RUGGIN",
+      "miles": 0.75,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "PITMINSTER",
+      "miles": 3.0,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CORFE",
+      "miles": null,
+      "place": "Corfe",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0081",
+  "name": "Holcombe Old Church turn",
+  "area": "Holcombe",
+  "location": {
+   "lat": 51.255,
+   "lon": -2.47,
+   "radius_m": 1200,
+   "confidence": "low",
+   "method": "The arm points to Holcombe Old Church with no miles."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The arm is in good order but the hedge is growing over it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "HOLCOMBE OLD CHURCH ONLY",
+      "miles": null,
+      "place": "Holcombe",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0082",
+  "name": "Church Lane and Summer Lane, Monkton Combe",
+  "area": "Monkton Combe",
+  "location": {
+   "lat": 51.3563,
+   "lon": -2.329,
+   "radius_m": 250,
+   "confidence": "high",
+   "method": "A street sign beside the post names both lanes."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "MIDFORD",
+      "miles": null,
+      "place": "Midford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MONKTON COMBE",
+      "miles": null,
+      "place": "Monkton Combe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TUCKING MILL",
+      "miles": null,
+      "place": "Tucking Mill",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COMBE DOWN",
+      "miles": null,
+      "place": "Combe Down",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0083",
+  "name": "Beside the Wyndham Arms, Kingsbury Episcopi",
+  "area": "Kingsbury Episcopi",
+  "location": {
+   "lat": 50.98541,
+   "lon": -2.80831,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The Wyndham Arms pub is in the photo. This post stands against its wall."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Looks sound from a distance."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "STEMBRIDGE",
+      "miles": null,
+      "place": "Stembridge",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MUCHELNEY",
+      "miles": 3.0,
+      "place": "Muchelney",
+      "legible": true
+     },
+     {
+      "text": "LANGPORT",
+      "miles": null,
+      "place": "Langport",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0084",
+  "name": "Opposite the Wyndham Arms, Kingsbury Episcopi",
+  "area": "Kingsbury Episcopi",
+  "location": {
+   "lat": 50.98525,
+   "lon": -2.808,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The Wyndham Arms pub is across the road in the photo."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "MARTOCK",
+      "miles": 2.5,
+      "place": "Martock",
+      "legible": true
+     },
+     {
+      "text": "YEOVIL",
+      "miles": 9.0,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SIDE ARM",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0085",
+  "name": "East Lambrook turn, near South Petherton",
+  "area": "South Petherton",
+  "location": {
+   "lat": 50.95615,
+   "lon": -2.79924,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "MARTOCK",
+      "miles": null,
+      "place": "Martock",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SOUTH PETHERTON",
+      "miles": null,
+      "place": "South Petherton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EAST LAMBROOK",
+      "miles": 1.0,
+      "place": "East Lambrook",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0086",
+  "name": "A361 at East Lyng",
+  "area": "East Lyng",
+  "location": {
+   "lat": 51.05897,
+   "lon": -2.94545,
+   "radius_m": 700,
+   "confidence": "medium",
+   "method": "The distances and the A361 fit the Athelney turn."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ATHELNEY",
+      "miles": 0.5,
+      "place": null,
+      "legible": false
+     },
+     {
+      "text": "STOKE ST GREGORY",
+      "miles": 1.5,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CURLOAD",
+      "miles": null,
+      "place": "Curload",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "OTHERY",
+      "miles": 3.5,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "GLASTONBURY",
+      "miles": 14.0,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DURSTON",
+      "miles": 3.0,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 8.0,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0087",
+  "name": "A361 west of West Lyng",
+  "area": "West Lyng",
+  "location": {
+   "lat": 51.0476,
+   "lon": -2.98695,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "The distances and the A361 fit this stretch of road."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WEST LYNG",
+      "miles": 0.5,
+      "place": "West Lyng",
+      "legible": true
+     },
+     {
+      "text": "GLASTONBURY",
+      "miles": 16.0,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DURSTON",
+      "miles": 1.0,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 6.0,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "OTHERY",
+      "miles": 5.5,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "BURROWBRIDGE",
+      "miles": 3.5,
+      "place": "Burrowbridge",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0088",
+  "name": "Sminhays Corner",
+  "area": "Treborough",
+  "location": {
+   "lat": 51.10267,
+   "lon": -3.4075,
+   "radius_m": 100,
+   "confidence": "exact",
+   "method": "The name plate gives its own grid reference, ST 015 346."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Fresh paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ROADWATER",
+      "miles": 2.0,
+      "place": "Roadwater",
+      "legible": true
+     },
+     {
+      "text": "WASHFORD",
+      "miles": 4.0,
+      "place": "Washford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TREBOROUGH",
+      "miles": 1.5,
+      "place": "Treborough",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WHEDDON CROSS",
+      "miles": 6.75,
+      "place": "Wheddon Cross",
+      "legible": true
+     },
+     {
+      "text": "EXFORD",
+      "miles": 12.0,
+      "place": "Exford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "RALEGHS CROSS",
+      "miles": 1.75,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 16.5,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0089",
+  "name": "West Buckland",
+  "area": "West Buckland",
+  "location": {
+   "lat": 50.97762,
+   "lon": -3.17686,
+   "radius_m": 700,
+   "confidence": "medium",
+   "method": "The five distances fit West Buckland, which is not named on the post."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering are sound, with ivy at the base."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BRADFORD",
+      "miles": 1.5,
+      "place": "Bradford-on-Tone",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 4.75,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BLACKMOOR",
+      "miles": 1.5,
+      "place": "Blackmoor",
+      "legible": true
+     },
+     {
+      "text": "CORFE",
+      "miles": 5.0,
+      "place": "Corfe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WELLINGTON",
+      "miles": 2.5,
+      "place": "Wellington",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0090",
+  "name": "Overgrown post near Chilton Cantelo",
+  "area": "Chilton Cantelo",
+  "location": {
+   "lat": 51.003,
+   "lon": -2.612,
+   "radius_m": 2800,
+   "confidence": "low",
+   "method": "Only one arm can be read, so the post could be in any direction from Chilton Cantelo."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "The cap is missing, the post is heavily rusted and a hedge is growing over it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHILTON CANTELO",
+      "miles": 1.5,
+      "place": "Chilton Cantelo",
+      "legible": true
+     },
+     {
+      "text": "MUDFORD",
+      "miles": 3.0,
+      "place": "Mudford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HIDDEN ARM",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0091",
+  "name": "Mudford Road and Lyde Road, Yeovil",
+  "area": "Yeovil",
+  "location": {
+   "lat": 50.95989,
+   "lon": -2.62148,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "The three distances fit this junction, and a sign beside the post points along Lyde Road to Pen Mill Trading Estate."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering are sound."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "YEOVIL",
+      "miles": 1.75,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MUDFORD",
+      "miles": 1.25,
+      "place": "Mudford",
+      "legible": true
+     },
+     {
+      "text": "MARSTON MAGNA",
+      "miles": 3.25,
+      "place": "Marston Magna",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0092",
+  "name": "Upton Noble village",
+  "area": "Upton Noble",
+  "location": {
+   "lat": 51.1536,
+   "lon": -2.40964,
+   "radius_m": 400,
+   "confidence": "medium",
+   "method": "The five distances fit Upton Noble, which is not named on the post."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "The post leans and holly hides one arm. Paint is wearing low on the shaft."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BATCOMBE",
+      "miles": 2.0,
+      "place": "Batcombe",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WITHAM FRIARY",
+      "miles": 2.25,
+      "place": "Witham Friary",
+      "legible": true
+     },
+     {
+      "text": "NORTH BREWHAM",
+      "miles": 3.0,
+      "place": "North Brewham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WANSTROW",
+      "miles": 1.5,
+      "place": "Wanstrow",
+      "legible": true
+     },
+     {
+      "text": "FROME",
+      "miles": 7.0,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "…UTON",
+      "miles": null,
+      "place": "Bruton",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0093",
+  "name": "A368 and Bristol Road, West Harptree",
+  "area": "West Harptree",
+  "location": {
+   "lat": 51.30882,
+   "lon": -2.64386,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The eight distances and the A368 fit this crossroads, half a mile west of the village."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering are sound."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHEW VALLEY LAKE",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHEDDAR",
+      "miles": 6.0,
+      "place": "Cheddar",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHEW STOKE",
+      "miles": 3.0,
+      "place": "Chew Stoke",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 11.0,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BLAGDON",
+      "miles": 3.5,
+      "place": "Blagdon",
+      "legible": true
+     },
+     {
+      "text": "WESTON-S-MARE",
+      "miles": 16.5,
+      "place": "Weston-super-Mare",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEST HARPTREE",
+      "miles": 0.5,
+      "place": "West Harptree",
+      "legible": true
+     },
+     {
+      "text": "BATH",
+      "miles": 14.75,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ }
+]
