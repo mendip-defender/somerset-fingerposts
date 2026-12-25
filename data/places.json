@@ -2057,5 +2057,60 @@
   "lat": 51.29791,
   "lon": -2.40765,
   "source": "Ordnance Survey Open Names"
+ },
+ "Ashington": {
+  "lat": 50.99018,
+  "lon": -2.62623,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Limington": {
+  "lat": 50.99689,
+  "lon": -2.65512,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Queen Camel": {
+  "lat": 51.02365,
+  "lon": -2.57647,
+  "source": "Ordnance Survey Open Names"
+ },
+ "West Camel": {
+  "lat": 51.02033,
+  "lon": -2.60771,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Adber": {
+  "lat": 50.97977,
+  "lon": -2.57374,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Trent": {
+  "lat": 50.96498,
+  "lon": -2.57985,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Hinton (near Mudford)": {
+  "lat": 50.98246,
+  "lon": -2.60822,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Sutton Montis": {
+  "lat": 51.01984,
+  "lon": -2.53666,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Corton Denham": {
+  "lat": 51.00132,
+  "lon": -2.52133,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Wales (near Queen Camel)": {
+  "lat": 51.02019,
+  "lon": -2.59019,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Butleigh": {
+  "lat": 51.09833,
+  "lon": -2.68697,
+  "source": "Ordnance Survey Open Names"
  }
 }
