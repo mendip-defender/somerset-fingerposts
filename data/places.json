@@ -1992,5 +1992,70 @@
   "lat": 51.19265,
   "lon": -2.7052,
   "source": "Ordnance Survey Open Names"
+ },
+ "Easton": {
+  "lat": 51.22697,
+  "lon": -2.69862,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Haybridge": {
+  "lat": 51.20856,
+  "lon": -2.66828,
+  "source": "Ordnance Survey Open Names"
+ },
+ "High Ham": {
+  "lat": 51.07413,
+  "lon": -2.81886,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Curry Rivel": {
+  "lat": 51.02268,
+  "lon": -2.87008,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Long Sutton": {
+  "lat": 51.0267,
+  "lon": -2.76078,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Claverham": {
+  "lat": 51.39129,
+  "lon": -2.79655,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Yatton": {
+  "lat": 51.38654,
+  "lon": -2.81912,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Lulsgate Bottom": {
+  "lat": 51.39114,
+  "lon": -2.71046,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Old Down": {
+  "lat": 51.25928,
+  "lon": -2.53939,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Barton St David": {
+  "lat": 51.08504,
+  "lon": -2.65585,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Baltonsborough": {
+  "lat": 51.1116,
+  "lon": -2.65077,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Southwood": {
+  "lat": 51.09815,
+  "lon": -2.63211,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Foxcote": {
+  "lat": 51.29791,
+  "lon": -2.40765,
+  "source": "Ordnance Survey Open Names"
  }
 }
