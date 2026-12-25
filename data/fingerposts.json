@@ -4407,18 +4407,18 @@
  },
  {
   "id": "SOM-0070",
-  "name": "Ham, near Wellington",
+  "name": "Ham Road, north of Wellington",
   "area": "Wellington",
   "location": {
-   "lat": 50.9881,
-   "lon": -3.20522,
-   "radius_m": 600,
-   "confidence": "medium",
-   "method": "Worked out from the places and miles on the arms."
+   "lat": 50.99053,
+   "lon": -3.2093,
+   "radius_m": 120,
+   "confidence": "high",
+   "method": "A photographer passed it on the way through Ash. The arms and miles fit the junction at the north end of Ham Road, near the railway bridge."
   },
   "condition": {
    "grade": "poor",
-   "notes": "Heavy rust, ivy on the shaft and one arm has lost its black lettering.",
+   "notes": "Heavy rust, ivy on the shaft and one arm has lost its black lettering. Ivy hides a third name above East Nynehead, and Wellington reads 1 and a fraction.",
    "codes": [
     "C",
     "E"
@@ -4444,9 +4444,15 @@
    {
     "destinations": [
      {
+      "text": "…",
+      "miles": 0.25,
+      "place": null,
+      "legible": false
+     },
+     {
       "text": "EAST NYNEHEAD",
       "miles": 0.75,
-      "place": null,
+      "place": "East Nynehead",
       "legible": true
      },
      {
@@ -13776,11 +13782,11 @@
   "name": "Radford, near Timsbury",
   "area": "Camerton",
   "location": {
-   "lat": 51.31747,
-   "lon": -2.47064,
-   "radius_m": 350,
+   "lat": 51.31783,
+   "lon": -2.47237,
+   "radius_m": 200,
    "confidence": "medium",
-   "method": "The caption gives the hamlet of Radford, and the miles fit."
+   "method": "The caption gives the hamlet of Radford. Tunley is a quarter of a mile further than on the post at Radford Hill and Weekesley Lane, so this one is probably at the next junction, on Bath Road."
   },
   "condition": {
    "grade": "poor",
@@ -17189,6 +17195,536 @@
       "miles": 3.5,
       "place": "West Pennard",
       "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0265",
+  "name": "Hornblotton Church turn",
+  "area": "Hornblotton",
+  "location": {
+   "lat": 51.1025,
+   "lon": -2.5895,
+   "radius_m": 700,
+   "confidence": "low",
+   "method": "The only arm reads Hornblotton Church Only, and no place was given. The post must be near the church, but we do not know which turn it marks."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "The arm is clear and sound, with some rust and flaking paint on the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "HORNBLOTTON CHURCH ONLY",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0266",
+  "name": "Bathford Hill and A363, Bathford",
+  "area": "Bathford",
+  "location": {
+   "lat": 51.40111,
+   "lon": -2.30782,
+   "radius_m": 30,
+   "confidence": "exact",
+   "method": "The photographer named the junction in the Facebook post."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. Old straps are left on the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "KINGSDOWN",
+      "miles": 1.5,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "MELKSHAM",
+      "miles": 8.5,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BRADFORD-ON-AVON",
+      "miles": 6,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "TROWBRIDGE",
+      "miles": 8,
+      "place": "Trowbridge",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BATHEASTON",
+      "miles": 0.5,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "BATH",
+      "miles": 3.25,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0267",
+  "name": "Radford Hill and Weekesley Lane, Radford",
+  "area": "Camerton",
+  "location": {
+   "lat": 51.31892,
+   "lon": -2.47049,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The caption gives Radford. The arms and miles fit the junction of Radford Hill and Weekesley Lane."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "E"
+   ],
+   "notes": "The cap and all three arms are badly rusted, and brambles and leaves are growing over them. Farmborough reads 2 and a fraction, and the miles to Timsbury and Clandown are hidden or too worn to read."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PAULTON",
+      "miles": 1.5,
+      "place": "Paulton",
+      "legible": false
+     },
+     {
+      "text": "CLANDOWN",
+      "miles": null,
+      "place": "Clandown",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TUNLEY",
+      "miles": 1.5,
+      "place": "Tunley",
+      "legible": true
+     },
+     {
+      "text": "BATH",
+      "miles": 7.25,
+      "place": "Bath",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TIMSBURY",
+      "miles": null,
+      "place": "Timsbury",
+      "legible": false
+     },
+     {
+      "text": "FARMBOROUGH",
+      "miles": null,
+      "place": "Farmborough",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0268",
+  "name": "Dark Lane and Bindon Lane, Witham Friary",
+  "area": "Witham Friary",
+  "location": {
+   "lat": 51.16468,
+   "lon": -2.36442,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "No place was given. The arms and miles fit the junction of Dark Lane and Bindon Lane, just south of Witham Friary."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "C",
+    "G"
+   ],
+   "notes": "The paint is sound and the lettering is clear, but the post leans a lot. Leaves hide part of the miles to Kilmington, which start with 3."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "UPTON NOBLE",
+      "miles": 2.5,
+      "place": "Upton Noble",
+      "legible": true
+     },
+     {
+      "text": "BRUTON",
+      "miles": 6,
+      "place": "Bruton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KILMINGTON",
+      "miles": null,
+      "place": "Kilmington",
+      "legible": false
+     },
+     {
+      "text": "MAIDEN BRADLEY",
+      "miles": 5.25,
+      "place": "Maiden Bradley",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TRUDOXHILL",
+      "miles": 2.5,
+      "place": "Trudoxhill",
+      "legible": true
+     },
+     {
+      "text": "FROME",
+      "miles": 6.25,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0269",
+  "name": "Lane junction south of Trudoxhill",
+  "area": "Trudoxhill",
+  "location": {
+   "lat": 51.18523,
+   "lon": -2.35773,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "No place was given. The arms and miles fit the fork half a mile south of Trudoxhill."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B"
+   ],
+   "notes": "The paint is sound, but there is algae on the cap and arms. Raised letters on the column read Sheldon Wells, a foundry."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FROME",
+      "miles": 5,
+      "place": "Frome",
+      "legible": true
+     },
+     {
+      "text": "TRUDOXHILL",
+      "miles": 0.5,
+      "place": "Trudoxhill",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WITHAM",
+      "miles": 2,
+      "place": "Witham Friary",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "GARE HILL",
+      "miles": 2.5,
+      "place": "Gare Hill",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0270",
+  "name": "Lane junction between Trudoxhill and Witham Friary",
+  "area": "Witham Friary",
+  "location": {
+   "lat": 51.17676,
+   "lon": -2.35777,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "No place was given. The arms put it a mile from both Trudoxhill and Witham Friary, which fits the junction between them."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "D"
+   ],
+   "notes": "Clear lettering and sound paint, with a little rust at the joints."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "GARE HILL",
+      "miles": 2.5,
+      "place": "Gare Hill",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FROME",
+      "miles": 5.5,
+      "place": "Frome",
+      "legible": true
+     },
+     {
+      "text": "TRUDOXHILL",
+      "miles": 1,
+      "place": "Trudoxhill",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WITHAM FRIARY",
+      "miles": 1,
+      "place": "Witham Friary",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0271",
+  "name": "Peppershells Lane, Compton Dando",
+  "area": "Compton Dando",
+  "location": {
+   "lat": 51.38075,
+   "lon": -2.50831,
+   "radius_m": 250,
+   "confidence": "medium",
+   "method": "The caption gives Compton Dando. The arms match the other post in the village, so the two are close together. The junction north of the bridge is our best guess for this one."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "The lettering is clear, but the paint is worn and there is some rust. The cap is in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHEWTON KEYNSHAM",
+      "miles": 1.5,
+      "place": "Chewton Keynsham",
+      "legible": true
+     },
+     {
+      "text": "KEYNSHAM",
+      "miles": 3,
+      "place": "Keynsham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HUNSTRETE",
+      "miles": 1.5,
+      "place": "Hunstrete",
+      "legible": true
+     },
+     {
+      "text": "WOOLLARD",
+      "miles": 1.5,
+      "place": "Woollard",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0272",
+  "name": "Court Hill and Bathford Hill, Compton Dando",
+  "area": "Compton Dando",
+  "location": {
+   "lat": 51.37923,
+   "lon": -2.50886,
+   "radius_m": 150,
+   "confidence": "medium",
+   "method": "The caption gives Compton Dando. The four arms fit best at the junction of Court Hill and Bathford Hill in the middle of the village."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B"
+   ],
+   "notes": "The lettering is clear, but the arms are dirty and algae and lichen cover the cap. Avon Cycleway signs are fixed to the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BURNETT",
+      "miles": 2,
+      "place": "Burnett",
+      "legible": true
+     },
+     {
+      "text": "STANTON PRIOR",
+      "miles": 3,
+      "place": "Stanton Prior",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MARKSBURY",
+      "miles": 2.5,
+      "place": "Marksbury",
+      "legible": true
+     },
+     {
+      "text": "BATH",
+      "miles": 7.25,
+      "place": "Bath",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": 16.5,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HUNSTRETE",
+      "miles": 1.5,
+      "place": "Hunstrete",
+      "legible": true
+     },
+     {
+      "text": "WOOLLARD",
+      "miles": 1.5,
+      "place": "Woollard",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHEWTON KEYNSHAM",
+      "miles": 1.5,
+      "place": "Chewton Keynsham",
+      "legible": false
+     },
+     {
+      "text": "KEYNSHAM",
+      "miles": 3,
+      "place": "Keynsham",
+      "legible": false
      }
     ]
    }
