@@ -12,7 +12,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint, crisp black lettering and all four arms in place."
+   "notes": "Clean paint, crisp black lettering and all four arms in place.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -80,7 +83,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Paint is dirty and wearing, with some rust at the collars. Two arms are fading and the Nempnett and Ubley arm is barely readable. All four arms in place."
+   "notes": "Paint is dirty and wearing, with some rust at the collars. Two arms are fading and the Nempnett and Ubley arm is barely readable. All four arms in place.",
+   "codes": [
+    "B",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -166,7 +173,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint looks recent and all four arms are in place. The photo is a little blurred, so small defects would not show."
+   "notes": "Paint looks recent and all four arms are in place. The photo is a little blurred, so small defects would not show.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -252,7 +262,11 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "Heavy rust on the post and finial, paint flaking off the shaft, and lettering wearing on the Coleford and Mells arm. All four arms in place."
+   "notes": "Heavy rust on the post and finial, paint flaking off the shaft, and lettering wearing on the Coleford and Mells arm. All four arms in place.",
+   "codes": [
+    "D",
+    "E"
+   ]
   },
   "arms": [
    {
@@ -332,7 +346,10 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "Rust on the cap and shaft, flaking paint, and the lettering is wearing."
+   "notes": "Rust on the cap and shaft, flaking paint, and the lettering is wearing.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -384,7 +401,12 @@
   },
   "condition": {
    "grade": "damaged",
-   "notes": "The cap is missing, the post leans and the Evercreech arm is badly rusted."
+   "notes": "The cap is missing, the post leans and the Evercreech arm is badly rusted.",
+   "codes": [
+    "E",
+    "F",
+    "G"
+   ]
   },
   "arms": [
    {
@@ -442,7 +464,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Paint is dirty with some rust. The lettering is clear."
+   "notes": "Paint is dirty with some rust. The lettering is clear.",
+   "codes": [
+    "B",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -502,7 +528,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering on all arms."
+   "notes": "Clean paint and clear lettering on all arms.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -566,7 +595,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Some lichen and light rust. The lettering is clear."
+   "notes": "Some lichen and light rust. The lettering is clear.",
+   "codes": [
+    "B",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -640,7 +673,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint looks sound. The photo is blurred."
+   "notes": "Paint looks sound. The photo is blurred.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -672,7 +708,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The Dommett arm is discoloured and hard to read."
+   "notes": "The Dommett arm is discoloured and hard to read.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -736,7 +775,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering look sound."
+   "notes": "Paint and lettering look sound.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -806,7 +848,11 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "The cap and shaft are heavily rusted and the arm has lichen on it."
+   "notes": "The cap and shaft are heavily rusted and the arm has lichen on it.",
+   "codes": [
+    "B",
+    "E"
+   ]
   },
   "arms": [
    {
@@ -844,7 +890,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Looks freshly painted. The photo is blurred."
+   "notes": "Looks freshly painted. The photo is blurred.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -876,7 +925,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The arms are grubby and one is hard to read. Decorated for Christmas in the photo."
+   "notes": "The arms are grubby and one is hard to read. Decorated for Christmas in the photo.",
+   "codes": [
+    "B"
+   ]
   },
   "arms": [
    {
@@ -934,7 +986,11 @@
   },
   "condition": {
    "grade": "damaged",
-   "notes": "Rusted through below the cap, with an empty sleeve that looks like it once held an arm. The Sparkford arm is a newer replacement."
+   "notes": "Rusted through below the cap, with an empty sleeve that looks like it once held an arm. The Sparkford arm is a newer replacement.",
+   "codes": [
+    "E",
+    "F"
+   ]
   },
   "arms": [
    {
@@ -966,7 +1022,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering are sound, with a little rust at the collars."
+   "notes": "Paint and lettering are sound, with a little rust at the collars.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -1052,7 +1111,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Fresh paint and clear lettering."
+   "notes": "Fresh paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -1096,7 +1158,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -1144,7 +1209,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The post leans slightly and the cap is rusting. The lettering is clear."
+   "notes": "The post leans slightly and the cap is rusting. The lettering is clear.",
+   "codes": [
+    "D",
+    "G"
+   ]
   },
   "arms": [
    {
@@ -1218,7 +1287,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Rust at the collar and the paint is discoloured."
+   "notes": "Rust at the collar and the paint is discoloured.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -1256,7 +1328,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint is a little dull but all arms are clear."
+   "notes": "Paint is a little dull but all arms are clear.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -1320,7 +1395,11 @@
   },
   "condition": {
    "grade": "damaged",
-   "notes": "A blank collar near the bottom shows where an arm is missing. Paint and lettering on the other two are sound."
+   "notes": "A blank collar near the bottom shows where an arm is missing. Paint and lettering on the other two are sound. A hedge is growing round the shaft.",
+   "codes": [
+    "C",
+    "F"
+   ]
   },
   "arms": [
    {
@@ -1362,7 +1441,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Weathered arms, with ivy climbing the shaft."
+   "notes": "Weathered arms, with ivy climbing the shaft.",
+   "codes": [
+    "C",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -1426,7 +1509,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Black paint is coming off the lettering on two arms."
+   "notes": "Black paint is coming off the lettering on two arms.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -1494,7 +1580,10 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "Black has gone from much of the lettering, with rust at the collars."
+   "notes": "Black has gone from much of the lettering, with rust at the collars.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -1564,7 +1653,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering are sound, with light rust on the arm."
+   "notes": "Paint and lettering are sound, with light rust on the arm.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -1602,7 +1694,8 @@
   },
   "condition": {
    "grade": "unknown",
-   "notes": "An old black and white photo. It does not show whether the post still stands."
+   "notes": "An old black and white photo. It does not show whether the post still stands.",
+   "codes": []
   },
   "arms": [
    {
@@ -1692,7 +1785,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean stripes and clear lettering."
+   "notes": "Clean stripes and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -1762,7 +1858,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Algae and rust on the arms, and paint is peeling from the shaft."
+   "notes": "Algae and rust on the arms, and paint is peeling from the shaft.",
+   "codes": [
+    "B",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -1814,7 +1914,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The cap is rusting and the shaft is worn. The Waterrow arm is a newer replacement."
+   "notes": "The cap is rusting and the shaft is worn. The Waterrow arm is a newer replacement.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -1878,7 +1981,10 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "Both arms and the cap are heavily rusted."
+   "notes": "Both arms and the cap are heavily rusted.",
+   "codes": [
+    "E"
+   ]
   },
   "arms": [
    {
@@ -1932,7 +2038,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "In very good order."
+   "notes": "In very good order.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -1964,7 +2073,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering look sound."
+   "notes": "Paint and lettering look sound.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -2018,7 +2130,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Algae on the arms and brambles around the shaft. The lettering is clear."
+   "notes": "Algae on the arms and brambles around the shaft. The lettering is clear.",
+   "codes": [
+    "B",
+    "C"
+   ]
   },
   "arms": [
    {
@@ -2088,7 +2204,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "In very good order."
+   "notes": "In very good order.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -2120,7 +2239,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The post leans, with rust on the cap and collars."
+   "notes": "The post leans, with rust on the cap and collars.",
+   "codes": [
+    "D",
+    "G"
+   ]
   },
   "arms": [
    {
@@ -2190,7 +2313,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Paint is worn and two arms are hard to read in the photo."
+   "notes": "Paint is worn and two arms are hard to read in the photo.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -2270,7 +2396,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -2324,7 +2453,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -2404,7 +2536,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The arms are in good order. Paint is peeling low on the shaft."
+   "notes": "The arms are in good order. Paint is peeling low on the shaft.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -2468,7 +2603,11 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "Heavy rust on the arms and collars, with a hedge covering part of it."
+   "notes": "Heavy rust on the arms and collars, with a hedge covering part of it.",
+   "codes": [
+    "C",
+    "E"
+   ]
   },
   "arms": [
    {
@@ -2526,7 +2665,11 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "Heavy rust, flaking paint, and part of one arm has lost its lettering."
+   "notes": "Heavy rust, flaking paint, and part of one arm has lost its lettering.",
+   "codes": [
+    "D",
+    "E"
+   ]
   },
   "arms": [
    {
@@ -2590,7 +2733,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering. The date of the photo is not known."
+   "notes": "Clean paint and clear lettering. The date of the photo is not known.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -2684,7 +2830,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering look sound."
+   "notes": "Paint and lettering look sound.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -2748,7 +2897,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The post leans a long way and has algae on the arms."
+   "notes": "The post leans a long way and has algae on the arms.",
+   "codes": [
+    "B",
+    "G"
+   ]
   },
   "arms": [
    {
@@ -2820,7 +2973,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The post leans and has algae on the arms and shaft."
+   "notes": "The post leans and has algae on the arms and shaft.",
+   "codes": [
+    "B",
+    "G"
+   ]
   },
   "arms": [
    {
@@ -2882,7 +3039,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint. One arm is a newer replacement."
+   "notes": "Clean paint. One arm is a newer replacement.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -2978,7 +3138,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Rust at the collars and low on the shaft. The photo was taken in summer."
+   "notes": "Rust at the collars and low on the shaft. The photo was taken in summer.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -3094,7 +3257,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -3168,7 +3334,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Rust staining on the arms. A hedge hides the shaft."
+   "notes": "Rust staining on the arms. A hedge hides the shaft.",
+   "codes": [
+    "C",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -3232,7 +3402,11 @@
   },
   "condition": {
    "grade": "damaged",
-   "notes": "Fire damage. The shaft is blackened, the ground around it is scorched and the post leans."
+   "notes": "Fire damage. The shaft is blackened, the ground around it is scorched and the post leans.",
+   "codes": [
+    "D",
+    "G"
+   ]
   },
   "arms": [
    {
@@ -3294,7 +3468,11 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "The cap is rusted and the post is buried in a hedge."
+   "notes": "The cap is rusted and the post is buried in a hedge.",
+   "codes": [
+    "C",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -3326,7 +3504,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Algae on one arm and rust on the shaft. Two arms are newer replacements."
+   "notes": "Algae on one arm and rust on the shaft. Two arms are newer replacements.",
+   "codes": [
+    "B",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -3396,7 +3578,8 @@
   },
   "condition": {
    "grade": "unknown",
-   "notes": "An old photo from the days of steam. It does not show whether the post still stands."
+   "notes": "An old photo from the days of steam. It does not show whether the post still stands.",
+   "codes": []
   },
   "arms": [
    {
@@ -3428,7 +3611,10 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "Heavily rusted from cap to base. The one arm has no readable lettering."
+   "notes": "Heavily rusted from cap to base. The one arm has no readable lettering.",
+   "codes": [
+    "E"
+   ]
   },
   "arms": [
    {
@@ -3460,7 +3646,11 @@
   },
   "condition": {
    "grade": "damaged",
-   "notes": "The cap is missing and the arms are heavily rusted."
+   "notes": "The cap is missing and the arms are heavily rusted.",
+   "codes": [
+    "E",
+    "F"
+   ]
   },
   "arms": [
    {
@@ -3518,7 +3708,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The paint is good, but there is a crack above the collar and some letters are damaged."
+   "notes": "The paint is good, but there is a crack above the collar and some letters are damaged.",
+   "codes": [
+    "F"
+   ]
   },
   "arms": [
    {
@@ -3600,7 +3793,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Fresh paint and clear lettering."
+   "notes": "Fresh paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -3642,7 +3838,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -3680,7 +3879,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Algae on the arms. The lettering is clear."
+   "notes": "Algae on the arms. The lettering is clear.",
+   "codes": [
+    "B"
+   ]
   },
   "arms": [
    {
@@ -3750,7 +3952,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint is sound, with light rust at the collar."
+   "notes": "Paint is sound, with light rust at the collar.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -3794,7 +3999,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering look sound in night photos."
+   "notes": "Paint and lettering look sound in night photos.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -3852,7 +4060,11 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "A plain rusted pole with one badly rusted arm. It has no cap or Somerset lettering."
+   "notes": "A plain rusted pole with one badly rusted arm. It has no cap or Somerset lettering.",
+   "codes": [
+    "E",
+    "F"
+   ]
   },
   "arms": [
    {
@@ -3910,7 +4122,11 @@
   },
   "condition": {
    "grade": "damaged",
-   "notes": "The cap is missing and there is algae on the arm."
+   "notes": "The cap is missing and there is algae on the arm.",
+   "codes": [
+    "B",
+    "F"
+   ]
   },
   "arms": [
    {
@@ -3948,7 +4164,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Painted red all over, which looks deliberate. The paint on the arms is worn."
+   "notes": "Painted red all over, and worn on the arms. The council's 2017 handbook pictures a red post near Wambrook and says nobody is sure why some posts are red.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -4000,7 +4219,12 @@
   },
   "condition": {
    "grade": "damaged",
-   "notes": "The post leans, the cap and Stockland arm are heavily rusted, and an empty sleeve suggests a missing arm."
+   "notes": "The post leans, the cap and Stockland arm are heavily rusted, and an empty sleeve suggests a missing arm.",
+   "codes": [
+    "E",
+    "F",
+    "G"
+   ]
   },
   "arms": [
    {
@@ -4048,7 +4272,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Good paint and clear lettering, with algae on one arm."
+   "notes": "Good paint and clear lettering, with algae on one arm.",
+   "codes": [
+    "B"
+   ]
   },
   "arms": [
    {
@@ -4112,7 +4339,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Mostly good paint. The Capton arm is rusting."
+   "notes": "Mostly good paint. The Capton arm is rusting.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -4186,7 +4416,11 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "Heavy rust, ivy on the shaft and one arm has lost its black lettering."
+   "notes": "Heavy rust, ivy on the shaft and one arm has lost its black lettering.",
+   "codes": [
+    "C",
+    "E"
+   ]
   },
   "arms": [
    {
@@ -4256,7 +4490,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Fresh paint and clear lettering."
+   "notes": "Fresh paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -4326,7 +4563,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -4343,9 +4583,9 @@
     "destinations": [
      {
       "text": "KNAPP",
-      "miles": null,
+      "miles": 0.75,
       "place": "Knapp",
-      "legible": false
+      "legible": true
      },
      {
       "text": "CREECH",
@@ -4406,7 +4646,10 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "Heavy rust all over. Two of the three arms cannot be read."
+   "notes": "Heavy rust all over. Two of the three arms cannot be read.",
+   "codes": [
+    "E"
+   ]
   },
   "arms": [
    {
@@ -4454,7 +4697,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean stripes and clear lettering."
+   "notes": "Clean stripes and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -4536,7 +4782,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Freshly repainted. An earlier photo shows it rusted, and the matching setting suggests it is the same post."
+   "notes": "Freshly repainted. An earlier photo shows it rusted, and the matching setting suggests it is the same post.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -4578,7 +4827,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering are sound."
+   "notes": "Paint and lettering are sound.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -4658,7 +4910,12 @@
   },
   "condition": {
    "grade": "damaged",
-   "notes": "The cap is missing, the post leans and rust is heavy."
+   "notes": "The cap is missing, the post leans and rust is heavy.",
+   "codes": [
+    "E",
+    "F",
+    "G"
+   ]
   },
   "arms": [
    {
@@ -4716,7 +4973,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -4790,7 +5050,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Rust on the cap and arms. The lettering is worn but clear."
+   "notes": "Rust on the cap and arms. The lettering is worn but clear.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -4848,7 +5111,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The cap is rusted and ivy is climbing the shaft. The arms are clear."
+   "notes": "The cap is rusted and ivy is climbing the shaft. The arms are clear.",
+   "codes": [
+    "C",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -4928,7 +5195,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The arm is in good order but the hedge is growing over it."
+   "notes": "The arm is in good order but the hedge is growing over it.",
+   "codes": [
+    "C"
+   ]
   },
   "arms": [
    {
@@ -4960,7 +5230,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -5022,7 +5295,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Looks sound from a distance."
+   "notes": "Looks sound from a distance.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -5070,7 +5346,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -5118,7 +5397,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -5170,7 +5452,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -5250,7 +5535,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering."
+   "notes": "Clean paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -5320,7 +5608,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Fresh paint and clear lettering."
+   "notes": "Fresh paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -5400,7 +5691,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering are sound, with ivy at the base."
+   "notes": "Paint and lettering are sound, with ivy at the base.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -5464,7 +5758,12 @@
   },
   "condition": {
    "grade": "damaged",
-   "notes": "The cap is missing, the post is heavily rusted and a hedge is growing over it."
+   "notes": "The cap is missing, the post is heavily rusted and a hedge is growing over it.",
+   "codes": [
+    "C",
+    "E",
+    "F"
+   ]
   },
   "arms": [
    {
@@ -5512,7 +5811,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering are sound."
+   "notes": "Paint and lettering are sound.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -5560,7 +5862,12 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The post leans and holly hides one arm. Paint is wearing low on the shaft."
+   "notes": "The post leans and holly hides one arm. Paint is wearing low on the shaft.",
+   "codes": [
+    "C",
+    "D",
+    "G"
+   ]
   },
   "arms": [
    {
@@ -5634,7 +5941,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering are sound."
+   "notes": "Paint and lettering are sound.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -5724,7 +6034,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Algae on the arms and paint wearing off the shaft."
+   "notes": "Algae on the arms and paint wearing off the shaft.",
+   "codes": [
+    "B",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -5762,9 +6076,9 @@
    {
     "destinations": [
      {
-      "text": "…LLAND",
-      "miles": 0.5,
-      "place": null,
+      "text": "TOLLAND",
+      "miles": 1.5,
+      "place": "Tolland",
       "legible": false
      },
      {
@@ -5804,7 +6118,11 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering are sound, with light rust at the collars and ivy on the shaft."
+   "notes": "Paint and lettering are sound, with light rust at the collars and ivy on the shaft.",
+   "codes": [
+    "C",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -5890,7 +6208,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Looks sound, but the photo was taken from a distance."
+   "notes": "Looks sound, but the photo was taken from a distance.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -5986,7 +6307,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering are sound, with a little rust."
+   "notes": "Paint and lettering are sound, with a little rust.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -6072,7 +6396,12 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "The post leans, the cap and arms are rusted, and a hedge is growing over it."
+   "notes": "The post leans, the cap and arms are rusted, and a hedge is growing over it.",
+   "codes": [
+    "C",
+    "D",
+    "G"
+   ]
   },
   "arms": [
    {
@@ -6126,7 +6455,11 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "Dirt and algae on the arms, and a hedge is growing over one of them."
+   "notes": "Dirt and algae on the arms, and a hedge is growing over one of them.",
+   "codes": [
+    "B",
+    "C"
+   ]
   },
   "arms": [
    {
@@ -6204,15 +6537,18 @@
   "name": "Marsh Bridge, near Dulverton",
   "area": "Dulverton",
   "location": {
-   "lat": 51.0494,
-   "lon": -3.5606,
-   "radius_m": 150,
-   "confidence": "high",
-   "method": "The distances fit the junction at Marsh Bridge, a mile from Dulverton."
+   "lat": 51.04992,
+   "lon": -3.56041,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The arms match the Exmoor historic record for this post, which gives a grid reference."
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering are sound."
+   "notes": "Paint and lettering are sound.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -6260,7 +6596,7 @@
   ],
   "kind": "council",
   "era": "current",
-  "reference": null,
+  "reference": "https://www.exmoorher.co.uk/Monument/MEM23462",
   "added": "2026-12-25"
  },
  {
@@ -6276,7 +6612,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "A decorative post pointing to ancient sites. Green paint is flaking off the shaft."
+   "notes": "A decorative post pointing to ancient sites. Green paint is flaking off the shaft.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -6348,7 +6687,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "A modern black town sign. Paint is coming off the collars."
+   "notes": "A modern black town sign. Paint is coming off the collars.",
+   "codes": [
+    "D"
+   ]
   },
   "arms": [
    {
@@ -6434,7 +6776,10 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "The cap, shaft and lower arm are heavily rusted. A wedding sign was tied to it."
+   "notes": "The cap, shaft and lower arm are heavily rusted. A wedding sign was tied to it.",
+   "codes": [
+    "E"
+   ]
   },
   "arms": [
    {
@@ -6482,7 +6827,11 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "Heavy rust on both arms and paint flaking off the cap and shaft."
+   "notes": "Heavy rust on both arms and paint flaking off the cap and shaft.",
+   "codes": [
+    "D",
+    "E"
+   ]
   },
   "arms": [
    {
@@ -6536,7 +6885,8 @@
   },
   "condition": {
    "grade": "unknown",
-   "notes": "Known from an old postcard. It does not show whether the post still stands."
+   "notes": "Known from an old postcard. It does not show whether the post still stands.",
+   "codes": []
   },
   "arms": [
    {
@@ -6628,7 +6978,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering are sound. Brambles hide the shaft."
+   "notes": "Paint and lettering are sound. Brambles hide the shaft.",
+   "codes": [
+    "C"
+   ]
   },
   "arms": [
    {
@@ -6698,7 +7051,11 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "The black has gone from most of the lettering, the collars are rusting and a tree is growing through it."
+   "notes": "The black has gone from most of the lettering, the collars are rusting and a tree is growing through it.",
+   "codes": [
+    "C",
+    "D"
+   ]
   },
   "arms": [
    {
@@ -6766,7 +7123,12 @@
   },
   "condition": {
    "grade": "damaged",
-   "notes": "The cap is missing, there is algae on the arms and brambles have buried the shaft."
+   "notes": "The cap is missing, there is algae on the arms and brambles have buried the shaft.",
+   "codes": [
+    "B",
+    "C",
+    "F"
+   ]
   },
   "arms": [
    {
@@ -6848,7 +7210,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Fresh paint and clear lettering."
+   "notes": "Fresh paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -6928,7 +7293,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Painted deep pink to match its name. A little algae on the arms."
+   "notes": "Painted deep pink or red to match its name, with a little algae on the arms. The council's 2017 handbook pictures a red post near Triscombe.",
+   "codes": [
+    "B"
+   ]
   },
   "arms": [
    {
@@ -6992,7 +7360,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Fresh paint and clear lettering."
+   "notes": "Fresh paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -7056,7 +7427,10 @@
   },
   "condition": {
    "grade": "fair",
-   "notes": "The arms are dull with algae. The top is a cockerel and cross instead of the usual cap."
+   "notes": "The arms are dull with algae. The top is a cockerel and cross instead of the usual cap.",
+   "codes": [
+    "B"
+   ]
   },
   "arms": [
    {
@@ -7126,7 +7500,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Paint and lettering are sound."
+   "notes": "Paint and lettering are sound.",
+   "codes": [
+    "A"
+   ]
   },
   "arms": [
    {
@@ -7196,6 +7573,1144 @@
       "miles": 10.25,
       "place": "Bridport",
       "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0114",
+  "name": "Five Cross Ways, east side",
+  "area": "Dulverton",
+  "location": {
+   "lat": 51.04517,
+   "lon": -3.59906,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The arms match the Exmoor historic record for this post, which gives a grid reference."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Fresh paint and clear lettering.",
+   "codes": [
+    "A"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "EAST ANSTEY",
+      "miles": 2.25,
+      "place": "East Anstey",
+      "legible": true
+     },
+     {
+      "text": "OLDWAYS END",
+      "miles": 3.5,
+      "place": "Oldways End",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DULVERTON",
+      "miles": 2.5,
+      "place": "Dulverton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HAWKRIDGE",
+      "miles": 2.5,
+      "place": "Hawkridge",
+      "legible": true
+     },
+     {
+      "text": "MOLLAND",
+      "miles": 6.0,
+      "place": "Molland",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": "https://www.exmoorher.co.uk/Monument/MEM23465",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0115",
+  "name": "West of Liscombe Farm, near Tarr Steps",
+  "area": "Dulverton",
+  "location": {
+   "lat": 51.08169,
+   "lon": -3.6046,
+   "radius_m": 100,
+   "confidence": "exact",
+   "method": "The arms match the Exmoor historic record for this post, which gives a grid reference."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Algae and worn paint on the white arms. The post has a plain top.",
+   "codes": [
+    "B",
+    "D"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TARR STEPS",
+      "miles": null,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "TARR FARM INN",
+      "miles": 0.5,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WINSFORD",
+      "miles": 2.75,
+      "place": "Winsford",
+      "legible": true
+     },
+     {
+      "text": "DULVERTON",
+      "miles": 6.0,
+      "place": "Dulverton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EXFORD",
+      "miles": 7.0,
+      "place": "Exford",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": "https://www.exmoorher.co.uk/Monument/MEM23458",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0116",
+  "name": "East Harptree turn, B3114",
+  "area": "East Harptree",
+  "location": {
+   "lat": 51.304,
+   "lon": -2.62,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The distances and the B3114 fit the crossroads below East Harptree."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "The cap is missing and two arms are badly rusted.",
+   "codes": [
+    "E",
+    "F"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LITTON",
+      "miles": 2.0,
+      "place": "Litton",
+      "legible": true
+     },
+     {
+      "text": "CHEWTON MENDIP",
+      "miles": 3.0,
+      "place": "Chewton Mendip",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EAST HARPTREE",
+      "miles": null,
+      "place": "East Harptree",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "W. HARPTREE",
+      "miles": 1.0,
+      "place": "West Harptree",
+      "legible": true
+     },
+     {
+      "text": "WESTON-S-MARE",
+      "miles": 18.0,
+      "place": "Weston-super-Mare",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WIDCOMBE",
+      "miles": 1.0,
+      "place": "North Widcombe",
+      "legible": false
+     },
+     {
+      "text": "BISHOP SUTTON",
+      "miles": 3.5,
+      "place": "Bishop Sutton",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0117",
+  "name": "Aldwick Lane and Emley Lane, Aldwick",
+  "area": "Butcombe",
+  "location": {
+   "lat": 51.34583,
+   "lon": -2.72841,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The photographer named the T-junction in the Facebook post, and a sign for Aldwick is behind the post."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "The cap is missing, the only arm left is broken off and the rust is heavy. A hedge hides the lower half of the shaft.",
+   "codes": [
+    "C",
+    "E",
+    "F"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WRI…",
+      "miles": 2.5,
+      "place": "Wrington",
+      "legible": false
+     },
+     {
+      "text": "BR…",
+      "miles": 10.5,
+      "place": "Bristol",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0118",
+  "name": "Staplegrove turn, near Taunton",
+  "area": "Kingston St Mary",
+  "location": {
+   "lat": 51.04178,
+   "lon": -3.12754,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "The three distances fit the junction where a lane leads south to Staplegrove."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering look sound, though the photo is in shadow. A hedge has grown up against the arms.",
+   "codes": [
+    "C"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "KINGSTON",
+      "miles": 1.5,
+      "place": "Kingston St Mary",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LANGFORD",
+      "miles": 1.25,
+      "place": "Langford (near Taunton)",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STAPLEGROVE",
+      "miles": 1.0,
+      "place": "Staplegrove",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0119",
+  "name": "Edgeborough turn, near Taunton",
+  "area": "Kingston St Mary",
+  "location": {
+   "lat": 51.04108,
+   "lon": -3.13372,
+   "radius_m": 250,
+   "confidence": "high",
+   "method": "The distances fit the junction where a lane leads north to Edgeborough."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering are sound, with light rust on one arm.",
+   "codes": [
+    "D"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TANYARD",
+      "miles": null,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "EDGEBOROUGH",
+      "miles": null,
+      "place": "Edgeborough",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LANGFORD",
+      "miles": 1.0,
+      "place": "Langford (near Taunton)",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KINGSTON",
+      "miles": 1.75,
+      "place": "Kingston St Mary",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0120",
+  "name": "South of West Luccombe Farm",
+  "area": "Luccombe",
+  "location": {
+   "lat": 51.20437,
+   "lon": -3.57737,
+   "radius_m": 100,
+   "confidence": "exact",
+   "method": "The arms match the Exmoor historic record for this post, which gives a grid reference. It lists the Stoke Pero arm from a 1947 photo."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering are sound.",
+   "codes": [
+    "A"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PORLOCK",
+      "miles": 1.0,
+      "place": "Porlock",
+      "legible": true
+     },
+     {
+      "text": "MINEHEAD",
+      "miles": 5.5,
+      "place": "Minehead",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STOKE PERO",
+      "miles": 3.5,
+      "place": "Stoke Pero",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HORNER",
+      "miles": 0.5,
+      "place": "Horner",
+      "legible": true
+     },
+     {
+      "text": "LUCCOMBE",
+      "miles": 1.5,
+      "place": "Luccombe",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": "https://www.exmoorher.co.uk/Monument/MEM23422",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0121",
+  "name": "South of Exford Bridge",
+  "area": "Exford",
+  "location": {
+   "lat": 51.13283,
+   "lon": -3.64133,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The arms match the Exmoor historic record for this post, which gives a grid reference."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering are sound, with a little rust at the collars.",
+   "codes": [
+    "D"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WITHYPOOL",
+      "miles": 2.5,
+      "place": "Withypool",
+      "legible": true
+     },
+     {
+      "text": "DULVERTON",
+      "miles": 10.0,
+      "place": "Dulverton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SIMONSBATH",
+      "miles": 5.25,
+      "place": "Simonsbath",
+      "legible": true
+     },
+     {
+      "text": "LYNTON",
+      "miles": 15.25,
+      "place": "Lynton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WHEDDON CROSS",
+      "miles": 5.25,
+      "place": "Wheddon Cross",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 26.75,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WINSFORD",
+      "miles": 4.75,
+      "place": "Winsford",
+      "legible": true
+     },
+     {
+      "text": "MINEHEAD",
+      "miles": 13.75,
+      "place": "Minehead",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": "https://hbsmrweb-exmoor.esdm.co.uk/Monument/MEM23476",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0122",
+  "name": "Wheathill turn, B3153",
+  "area": "Lovington",
+  "location": {
+   "lat": 51.07832,
+   "lon": -2.59728,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The distances and the B3153 fit the lane to Wheathill. The pin shows where the post normally stands."
+  },
+  "condition": {
+   "grade": "damaged",
+   "notes": "The column broke below the bus stop sign. The arms and cap are intact, and some letters are painted red.",
+   "codes": [
+    "F"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CASTLE CARY",
+      "miles": 3.75,
+      "place": "Castle Cary",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SOMERTON",
+      "miles": 7.5,
+      "place": "Somerton",
+      "legible": true
+     },
+     {
+      "text": "LANGPORT",
+      "miles": 11.5,
+      "place": "Langport",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WHEATHILL",
+      "miles": 0.25,
+      "place": "Wheathill",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25",
+  "status": "Away for repair as of 25 December 2026"
+ },
+ {
+  "id": "SOM-0123",
+  "name": "Royal Ordnance Factory turn, Woolavington",
+  "area": "Woolavington",
+  "location": {
+   "lat": 51.1688,
+   "lon": -2.9347,
+   "radius_m": 600,
+   "confidence": "medium",
+   "method": "Worked out from the places and miles on the arms. R.O.F. is the former Royal Ordnance Factory near Puriton."
+  },
+  "condition": {
+   "grade": "unknown",
+   "notes": "The photo is from about July 2004, going by a dated notice on a pole beside it. It showed light rust and sound lettering then.",
+   "codes": []
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "R.O.F.",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PURITON",
+      "miles": 1.75,
+      "place": "Puriton",
+      "legible": true
+     },
+     {
+      "text": "PAWLETT",
+      "miles": 3.5,
+      "place": "Pawlett",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TWO MORE ARMS",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "historic",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0124",
+  "name": "Besom Cross",
+  "area": "Brompton Regis",
+  "location": {
+   "lat": 51.07724,
+   "lon": -3.46454,
+   "radius_m": 100,
+   "confidence": "exact",
+   "method": "The name plate reads Besom Cross, and the Exmoor historic record gives a grid reference."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Rust and damage on the name plate. The arms are clear.",
+   "codes": [
+    "D"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WITHIEL FLOREY",
+      "miles": 2.5,
+      "place": "Withiel Florey",
+      "legible": true
+     },
+     {
+      "text": "WATCHET",
+      "miles": 10.5,
+      "place": "Watchet",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BROMPTON REGIS",
+      "miles": 2.0,
+      "place": "Brompton Regis",
+      "legible": true
+     },
+     {
+      "text": "DULVERTON",
+      "miles": 6.5,
+      "place": "Dulverton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HOLWORTHY FARM ACCOMMODATION",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": "https://www.exmoorher.co.uk/Monument/MEM23450",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0125",
+  "name": "Tolland Elm",
+  "area": "Tolland",
+  "location": {
+   "lat": 51.0861,
+   "lon": -3.2709,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The name plate reads Tolland Elm, which is a named junction on the B3224."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Most of the paint has gone, with rust and lichen on the arm and shaft.",
+   "codes": [
+    "D"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TOLLAND",
+      "miles": 0.75,
+      "place": "Tolland",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0126",
+  "name": "South end of Holywell Lake Road",
+  "area": "Wellington Without",
+  "location": {
+   "lat": 50.96833,
+   "lon": -3.27843,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The caption gives Holywell Lake Road, and the arms agree at its south end, near Beam Bridge."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Paint is worn and stained with algae on every arm, and a collar is rusting. The number for Whiteball cannot be read in full. Thorne St Margaret is misspelt on the sign.",
+   "codes": [
+    "B",
+    "D"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WELLINGTON",
+      "miles": 2.5,
+      "place": "Wellington",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 9.5,
+      "place": "Taunton",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "THORNE ST MARGART",
+      "miles": null,
+      "place": "Thorne St Margaret",
+      "legible": true
+     },
+     {
+      "text": "GREENHAM",
+      "miles": 2.0,
+      "place": "Greenham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HOLYWELL LAKE",
+      "miles": null,
+      "place": "Holywell Lake",
+      "legible": true
+     },
+     {
+      "text": "LANGFORD BUDVILLE",
+      "miles": 2.0,
+      "place": "Langford Budville",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WHITEBALL",
+      "miles": null,
+      "place": null,
+      "legible": false
+     },
+     {
+      "text": "EXETER",
+      "miles": 22.5,
+      "place": "Exeter",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0127",
+  "name": "Beambridge, near Sampford Arundel",
+  "area": "Wellington Without",
+  "location": {
+   "lat": 50.9667,
+   "lon": -3.2727,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The caption gives Beambridge, where Pinksmoor Lane leaves the A38. Pinksmoor Farm is about a quarter of a mile up the lane."
+  },
+  "condition": {
+   "grade": "poor",
+   "notes": "Paint is flaking and stained, with rust on the cap and arm and algae down the shaft.",
+   "codes": [
+    "B",
+    "D"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PINKSMOOR",
+      "miles": 0.25,
+      "place": "Pinksmoor",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0128",
+  "name": "Hill View, Brompton Ralph",
+  "area": "Brompton Ralph",
+  "location": {
+   "lat": 51.08035,
+   "lon": -3.30788,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives Hill View. The arms fit the junction at the south end of the village, a quarter of a mile from the Parks Lane post."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Light rust on the cap, collars and arms. The lettering is clear.",
+   "codes": [
+    "D"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CLATWORTHY",
+      "miles": 2.5,
+      "place": "Clatworthy",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WIVELISCOMBE",
+      "miles": 3.75,
+      "place": "Wiveliscombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ELWORTHY",
+      "miles": 2.5,
+      "place": "Elworthy",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0129",
+  "name": "Parks Lane, Brompton Ralph",
+  "area": "Brompton Ralph",
+  "location": {
+   "lat": 51.08268,
+   "lon": -3.30731,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The caption gives Parks Lane, and OpenStreetMap marks a guide post at this junction in the village."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "Paint is worn on the shaft and there is light rust on the arms. A broken Village Hall sign lies beside it.",
+   "codes": [
+    "D"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CLATWORTHY",
+      "miles": 2.75,
+      "place": "Clatworthy",
+      "legible": false
+     },
+     {
+      "text": "WIVELISCOMBE",
+      "miles": 4.0,
+      "place": "Wiveliscombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ELWORTHY",
+      "miles": 2.25,
+      "place": "Elworthy",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0130",
+  "name": "Old School House, near Brompton Ralph",
+  "area": "Brompton Ralph",
+  "location": {
+   "lat": 51.0838,
+   "lon": -3.29445,
+   "radius_m": 80,
+   "confidence": "exact",
+   "method": "The caption gives Old School House, which stands where Parks Lane meets the B3188."
+  },
+  "condition": {
+   "grade": "fair",
+   "notes": "A hedge hides the shaft and most of the lettering. Paint is peeling from a collar.",
+   "codes": [
+    "C",
+    "D"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FORD",
+      "miles": null,
+      "place": "Ford (near Wiveliscombe)",
+      "legible": false
+     },
+     {
+      "text": "WIVELISCOMBE",
+      "miles": null,
+      "place": "Wiveliscombe",
+      "legible": false
+     },
+     {
+      "text": "TAUNTON",
+      "miles": null,
+      "place": "Taunton",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ELWORTHY",
+      "miles": null,
+      "place": "Elworthy",
+      "legible": false
+     },
+     {
+      "text": "WATCHET",
+      "miles": null,
+      "place": "Watchet",
+      "legible": false
+     },
+     {
+      "text": "MINEHEAD",
+      "miles": null,
+      "place": "Minehead",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0131",
+  "name": "Gandstone Cross",
+  "area": "Brompton Ralph",
+  "location": {
+   "lat": 51.0722,
+   "lon": -3.29023,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The caption gives Upper Pitsford Hill. The arms fit Gandstone Cross on the B3188, where OpenStreetMap marks a guide post."
+  },
+  "condition": {
+   "grade": "good",
+   "notes": "Paint and lettering look sound, but brambles are growing over the arms and hide the shaft.",
+   "codes": [
+    "C"
+   ]
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BROMPTON RALPH",
+      "miles": null,
+      "place": "Brompton Ralph",
+      "legible": false
+     },
+     {
+      "text": "CLATWORTHY",
+      "miles": 3.0,
+      "place": "Clatworthy",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FORD",
+      "miles": 1.5,
+      "place": "Ford (near Wiveliscombe)",
+      "legible": true
+     },
+     {
+      "text": "WIVELISCOMBE",
+      "miles": 2.5,
+      "place": "Wiveliscombe",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ELWORTHY",
+      "miles": 2.0,
+      "place": "Elworthy",
+      "legible": false
+     },
+     {
+      "text": "WATCHET",
+      "miles": 9.0,
+      "place": "Watchet",
+      "legible": true
+     },
+     {
+      "text": "MINEHEAD",
+      "miles": 14.0,
+      "place": "Minehead",
+      "legible": true
      }
     ]
    }
