@@ -2277,5 +2277,70 @@
   "lat": 51.21562,
   "lon": -2.739,
   "source": "OpenStreetMap"
+ },
+ "Publow": {
+  "lat": 51.37666,
+  "lon": -2.54191,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stanton Drew": {
+  "lat": 51.36215,
+  "lon": -2.5783,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stanton Wick": {
+  "lat": 51.35506,
+  "lon": -2.55605,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Nunney": {
+  "lat": 51.2092,
+  "lon": -2.37847,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Cleeve": {
+  "lat": 51.38883,
+  "lon": -2.78766,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Lower Langford": {
+  "lat": 51.34256,
+  "lon": -2.77245,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Bourton (Dorset)": {
+  "lat": 51.07595,
+  "lon": -2.32149,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Wincanton": {
+  "lat": 51.05609,
+  "lon": -2.41132,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Buckhorn Weston": {
+  "lat": 51.02026,
+  "lon": -2.34903,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Kingsdon": {
+  "lat": 51.03297,
+  "lon": -2.69126,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Priston": {
+  "lat": 51.34313,
+  "lon": -2.44097,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Englishcombe": {
+  "lat": 51.36365,
+  "lon": -2.40573,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Tarr Steps": {
+  "lat": 51.07728,
+  "lon": -3.61775,
+  "source": "OpenStreetMap"
  }
 }

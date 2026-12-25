@@ -1693,24 +1693,27 @@
    "method": "Seven distances and both road numbers fit this junction."
   },
   "condition": {
-   "grade": "unknown",
-   "notes": "An old black and white photo. It does not show whether the post still stands.",
-   "codes": []
+   "grade": "fair",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "Rust and worn paint on the cap and arms, and a hedge has grown up round the two lowest arms. The lettering is clear."
   },
   "arms": [
    {
     "destinations": [
      {
       "text": "LITTON",
-      "miles": 1.0,
+      "miles": 1.5,
       "place": "Litton",
-      "legible": false
+      "legible": true
      },
      {
       "text": "WEST HARPTREE",
       "miles": 4.0,
       "place": "West Harptree",
-      "legible": false
+      "legible": true
      }
     ]
    },
@@ -1734,15 +1737,15 @@
     "destinations": [
      {
       "text": "BATH",
-      "miles": null,
+      "miles": 15,
       "place": "Bath",
-      "legible": false
+      "legible": true
      },
      {
       "text": "BRISTOL",
-      "miles": null,
+      "miles": 15,
       "place": "Bristol",
-      "legible": false
+      "legible": true
      }
     ]
    },
@@ -1760,7 +1763,7 @@
     "destinations": [
      {
       "text": "WELLS",
-      "miles": 5.5,
+      "miles": 5.25,
       "place": "Wells",
       "legible": true
      }
@@ -1768,7 +1771,7 @@
    }
   ],
   "kind": "council",
-  "era": "historic",
+  "era": "current",
   "reference": null,
   "added": "2026-12-25"
  },
@@ -19083,6 +19086,645 @@
       "miles": 2,
       "place": "Knowle Moor",
       "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0295",
+  "name": "A37 and High Street, Pensford",
+  "area": "Pensford",
+  "location": {
+   "lat": 51.37149,
+   "lon": -2.54821,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "No place was given, but group members mention Pensford. The A37 arms and the miles fit the junction by the bridge there."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PUBLOW",
+      "miles": 1,
+      "place": "Publow",
+      "legible": true
+     },
+     {
+      "text": "WOOLLARD",
+      "miles": 2,
+      "place": "Woollard",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WHITCHURCH",
+      "miles": 2.5,
+      "place": "Whitchurch",
+      "legible": false
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 6.5,
+      "place": "Bristol",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STANTON DREW",
+      "miles": 3,
+      "place": "Stanton Drew",
+      "legible": true
+     },
+     {
+      "text": "STANTON WICK",
+      "miles": 2,
+      "place": "Stanton Wick",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SHEPTON MALLET",
+      "miles": 14,
+      "place": "Shepton Mallet",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": 15,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0296",
+  "name": "Cheese Hill, south-east of Trudoxhill",
+  "area": "Trudoxhill",
+  "location": {
+   "lat": 51.18106,
+   "lon": -2.34283,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "No place was given. The arms and miles fit best at the junction by Cheese Hill, where the Trudoxhill road meets the lane to Frome."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "B"
+   ],
+   "notes": "Sound paint and clear lettering, with a little dirt on the Frome arm. The miles to Trudoxhill are hidden."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WITHAM FRIARY",
+      "miles": 1.75,
+      "place": "Witham Friary",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FROME",
+      "miles": 4.5,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TRUDOXHILL",
+      "miles": null,
+      "place": "Trudoxhill",
+      "legible": false
+     },
+     {
+      "text": "NUNNEY",
+      "miles": 3,
+      "place": "Nunney",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0297",
+  "name": "A370 and Smallway, Congresbury",
+  "area": "Congresbury",
+  "location": {
+   "lat": 51.37312,
+   "lon": -2.8089,
+   "radius_m": 120,
+   "confidence": "high",
+   "method": "No place was given. The A370 arm, the miles and the modern signs for Yatton, Cadbury House and the garden centre fit the turn for the B3133."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "B",
+    "C",
+    "D"
+   ],
+   "notes": "Dirty, rusty and almost hidden by bushes and modern road signs. The cap is in place. A group member says at least two arms are missing, but the photo does not settle that."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CLEEVE",
+      "miles": 2,
+      "place": "Cleeve",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 12,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LANGFORD",
+      "miles": null,
+      "place": "Lower Langford",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0298",
+  "name": "Lane junction east of Cucklington",
+  "area": "Cucklington",
+  "location": {
+   "lat": 51.03988,
+   "lon": -2.33554,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The caption says it is just before the Dorset border. The arms and miles fit the junction on the county boundary east of Cucklington."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "D"
+   ],
+   "notes": "The raised lettering has lost its black paint, and there is rust on the cap and arms. The post leans slightly."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BOURTON",
+      "miles": 2.5,
+      "place": "Bourton (Dorset)",
+      "legible": true
+     },
+     {
+      "text": "WINCANTON",
+      "miles": 5,
+      "place": "Wincanton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BUCKHORN WESTON",
+      "miles": 1.5,
+      "place": "Buckhorn Weston",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0299",
+  "name": "B3223, Tarr Steps turn",
+  "area": "Dulverton",
+  "location": {
+   "lat": 51.07857,
+   "lon": -3.58308,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The arms match the Exmoor historic record for this post, which gives a grid reference."
+  },
+  "condition": {
+   "grade": "unknown",
+   "codes": [],
+   "notes": "Known here from a photo that looks many years old, so we have not judged the condition. The picture is not shown because we do not know who took it. The Exmoor record says the post was visited in October 2015 and had an extra arm for Tarr Farm Inn."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SIMONSBATH",
+      "miles": 10,
+      "place": "Simonsbath",
+      "legible": true
+     },
+     {
+      "text": "LYNTON",
+      "miles": 20,
+      "place": "Lynton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EXFORD",
+      "miles": 6,
+      "place": "Exford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DULVERTON",
+      "miles": 4,
+      "place": "Dulverton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LISCOMBE",
+      "miles": 1,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TARR STEPS",
+      "miles": null,
+      "place": "Tarr Steps",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": "https://www.exmoorher.co.uk/Monument/MEM23460",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0300",
+  "name": "Rocky Hill and Kingsdon Hill, Kingsdon",
+  "area": "Kingsdon",
+  "location": {
+   "lat": 51.03762,
+   "lon": -2.69852,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "The caption gives the junction of Rocky Hill and Kingsdon Hill."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "C",
+    "D",
+    "F"
+   ],
+   "notes": "The cap is missing, paint is flaking off the column and plants are growing round the base. The lettering is clear."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "KINGSDON",
+      "miles": 0.5,
+      "place": "Kingsdon",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0301",
+  "name": "Wheddon Cross",
+  "area": "Wheddon Cross",
+  "location": {
+   "lat": 51.13833,
+   "lon": -3.53895,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The caption gives Wheddon Cross, and the arms match the Exmoor historic record for the post by the crossroads, which gives a grid reference."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Sound paint and clear lettering, but a hedge hides most of the Minehead arm. Two arms have unusual serif lettering. A fourth arm is edge-on and cannot be read. The Exmoor record gives Minehead as 9 miles and Dunster as 6½."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "EXFORD",
+      "miles": 5.25,
+      "place": "Exford",
+      "legible": true
+     },
+     {
+      "text": "SIMONSBATH",
+      "miles": 10,
+      "place": "Simonsbath",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DULVERTON",
+      "miles": 9.75,
+      "place": "Dulverton",
+      "legible": true
+     },
+     {
+      "text": "BAMPTON",
+      "miles": 13.5,
+      "place": "Bampton",
+      "legible": true
+     },
+     {
+      "text": "TIVERTON",
+      "miles": 20,
+      "place": "Tiverton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MINEHEAD",
+      "miles": null,
+      "place": "Minehead",
+      "legible": false
+     },
+     {
+      "text": "DUNSTER",
+      "miles": null,
+      "place": "Dunster",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": "https://hbsmrweb-exmoor.esdm.co.uk/Monument/MEM23431",
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0302",
+  "name": "Buckland Dinham turn, Mells",
+  "area": "Mells",
+  "location": {
+   "lat": 51.23958,
+   "lon": -2.38747,
+   "radius_m": 150,
+   "confidence": "medium",
+   "method": "The caption says it is around Mells. The junction at the foot of Park Hill, on the way to Buckland Dinham, is our best guess."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "G"
+   ],
+   "notes": "Clean paint and clear lettering, but the post leans a lot. The arm is a later replacement. Raised letters on the column look like Sheldon Wells, a foundry."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BUCKLAND DINHAM",
+      "miles": 2.75,
+      "place": "Buckland Dinham",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0303",
+  "name": "Leigh and Coleford arms, Mells",
+  "area": "Mells",
+  "location": {
+   "lat": 51.2408,
+   "lon": -2.38929,
+   "radius_m": 200,
+   "confidence": "medium",
+   "method": "The caption says it is around Mells. Leigh and Wells are half a mile further than on the post south-west of the village, which fits the junction of Selwood Street and Fairview."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "Paint is peeling off the column in sheets, there is rust on the arms and a hedge is growing over the cap."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LEIGH ON MENDIP",
+      "miles": 2.75,
+      "place": "Leigh upon Mendip",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": 12.75,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COLEFORD",
+      "miles": 2.25,
+      "place": "Coleford",
+      "legible": false
+     },
+     {
+      "text": "RADSTOCK",
+      "miles": 5.75,
+      "place": "Radstock",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0304",
+  "name": "Mill Lane, Priston",
+  "area": "Priston",
+  "location": {
+   "lat": 51.34434,
+   "lon": -2.44266,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption says it is on the edge of Priston. The arms and miles fit the junction with Mill Lane, which leads to Priston Mill."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Sound paint and clear lettering, with the cap in place, but a hedge has grown up to the lowest arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PRISTON",
+      "miles": null,
+      "place": "Priston",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MARKSBURY",
+      "miles": 2.5,
+      "place": "Marksbury",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 11,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ENGLISHCOMBE",
+      "miles": 2.5,
+      "place": "Englishcombe",
+      "legible": true
+     },
+     {
+      "text": "BATH",
+      "miles": 5.75,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PRISTON MILL",
+      "miles": 0.5,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FARMBOROUGH",
+      "miles": 2,
+      "place": "Farmborough",
+      "legible": false
      }
     ]
    }
