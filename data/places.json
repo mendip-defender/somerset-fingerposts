@@ -1872,5 +1872,125 @@
   "lat": 51.42367,
   "lon": -2.4591,
   "source": "OpenStreetMap"
+ },
+ "Withyditch": {
+  "lat": 51.33266,
+  "lon": -2.42746,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Nettlebridge": {
+  "lat": 51.23561,
+  "lon": -2.50427,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stoke St Michael": {
+  "lat": 51.22005,
+  "lon": -2.48213,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Brean": {
+  "lat": 51.29245,
+  "lon": -3.01022,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Brent Knoll": {
+  "lat": 51.25878,
+  "lon": -2.96384,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Priddy": {
+  "lat": 51.256,
+  "lon": -2.68027,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Isle Brewers": {
+  "lat": 50.98634,
+  "lon": -2.90459,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Fivehead": {
+  "lat": 51.00313,
+  "lon": -2.92576,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Curry Mallet": {
+  "lat": 50.98764,
+  "lon": -2.96106,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Beercrocombe": {
+  "lat": 50.97901,
+  "lon": -2.96541,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Hatch Beauchamp": {
+  "lat": 50.97812,
+  "lon": -2.99774,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Screedy": {
+  "lat": 51.02215,
+  "lon": -3.29581,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Barrow Gurney": {
+  "lat": 51.40965,
+  "lon": -2.67847,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Long Ashton": {
+  "lat": 51.4296,
+  "lon": -2.6624,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Muchelney Ham": {
+  "lat": 51.01155,
+  "lon": -2.80276,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Long Load": {
+  "lat": 51.00557,
+  "lon": -2.76319,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Churchstanton": {
+  "lat": 50.92467,
+  "lon": -3.14745,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Allerford (near Taunton)": {
+  "lat": 51.01957,
+  "lon": -3.17164,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Barton": {
+  "lat": 51.30676,
+  "lon": -2.86916,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Loxton": {
+  "lat": 51.29794,
+  "lon": -2.89798,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Winscombe": {
+  "lat": 51.3146,
+  "lon": -2.83284,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Polsham": {
+  "lat": 51.18202,
+  "lon": -2.69478,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Godney": {
+  "lat": 51.1823,
+  "lon": -2.72893,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Fenny Castle": {
+  "lat": 51.19265,
+  "lon": -2.7052,
+  "source": "Ordnance Survey Open Names"
  }
 }
