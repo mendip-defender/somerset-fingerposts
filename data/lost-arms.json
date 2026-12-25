@@ -12,6 +12,18 @@
   "origin": "Villes Lane and Parks View are both streets in Porlock, so it must have stood near there."
  },
  {
+  "id": "LOST-0004",
+  "text": "White Ball ¼",
+  "notes": "This fingerpost now stands at Didcot Railway Centre in Oxfordshire, where Viv Smith photographed it in September 2026. It has been repainted and its cap is in place.",
+  "origin": "White Ball is on the Devon border, south-west of Wellington, so the post once stood within a quarter of a mile of it. We do not know which junction it came from."
+ },
+ {
+  "id": "LOST-0005",
+  "text": "G.W. Railway Station, Burlescombe, Nempnett Thrubwell and Ubley",
+  "notes": "This fingerpost is also at Didcot Railway Centre. It has been repainted, and one arm ends in a pointing hand.",
+  "origin": "Burlescombe is in Devon near White Ball, but Nempnett Thrubwell and Ubley are nearly 40 miles away, south of Bristol. The arms must come from at least two different posts."
+ },
+ {
   "id": "LOST-0003",
   "old": true,
   "text": "Bristol and Wells, both A369",

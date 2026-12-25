@@ -77,7 +77,7 @@ def miles(m):
     if m is None:
         return ""
     whole, part = int(m), round(m % 1, 2)
-    return (str(whole) if whole else "") + {0: "", .25: "¼", .33: "⅓", .5: "½", .75: "¾"}[part]
+    return (str(whole) if whole else "") + {0: "", .25: "¼", .33: "⅓", .38: "⅜", .5: "½", .75: "¾"}[part]
 
 
 def arm(a):

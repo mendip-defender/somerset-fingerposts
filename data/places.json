@@ -2342,5 +2342,135 @@
   "lat": 51.07728,
   "lon": -3.61775,
   "source": "OpenStreetMap"
+ },
+ "East Lydford": {
+  "lat": 51.08081,
+  "lon": -2.60891,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Sutton Mallet": {
+  "lat": 51.12835,
+  "lon": -2.897,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stawell": {
+  "lat": 51.14027,
+  "lon": -2.90503,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Moorlinch": {
+  "lat": 51.12606,
+  "lon": -2.85896,
+  "source": "Ordnance Survey Open Names"
+ },
+ "South Cary": {
+  "lat": 51.08318,
+  "lon": -2.52017,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Dimmer": {
+  "lat": 51.08394,
+  "lon": -2.54133,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Perry Street": {
+  "lat": 50.84303,
+  "lon": -2.94681,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Upper Milton": {
+  "lat": 51.22557,
+  "lon": -2.65057,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Hare": {
+  "lat": 50.93344,
+  "lon": -3.00952,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Bishopswood": {
+  "lat": 50.90912,
+  "lon": -3.0548,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Upottery": {
+  "lat": 50.86341,
+  "lon": -3.13533,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Ash Cross": {
+  "lat": 51.00221,
+  "lon": -3.0243,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Oareford": {
+  "lat": 51.20414,
+  "lon": -3.69992,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Malmsmead": {
+  "lat": 51.21606,
+  "lon": -3.73182,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Brendon": {
+  "lat": 51.22065,
+  "lon": -3.76321,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Lynmouth": {
+  "lat": 51.22954,
+  "lon": -3.82921,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stone Allerton": {
+  "lat": 51.25809,
+  "lon": -2.85558,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Dinnington": {
+  "lat": 50.91192,
+  "lon": -2.85044,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Chillington": {
+  "lat": 50.89594,
+  "lon": -2.87,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Knole": {
+  "lat": 51.02293,
+  "lon": -2.73812,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Drayton": {
+  "lat": 51.01913,
+  "lon": -2.84838,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Pedwell": {
+  "lat": 51.12764,
+  "lon": -2.82418,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Henley (near High Ham)": {
+  "lat": 51.0877,
+  "lon": -2.81293,
+  "source": "Ordnance Survey Open Names"
+ },
+ "South Molton": {
+  "lat": 51.01792,
+  "lon": -3.83378,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Forton": {
+  "lat": 50.85887,
+  "lon": -2.9445,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Chilcompton": {
+  "lat": 51.25909,
+  "lon": -2.50911,
+  "source": "Ordnance Survey Open Names"
  }
 }
