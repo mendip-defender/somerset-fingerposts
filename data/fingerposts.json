@@ -16600,5 +16600,602 @@
   "era": "current",
   "reference": null,
   "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0256",
+  "name": "Worberry Lane and Green Street, near Ston Easton",
+  "area": "Ston Easton",
+  "location": {
+   "lat": 51.28232,
+   "lon": -2.56256,
+   "radius_m": 40,
+   "confidence": "exact",
+   "method": "The photographer named the junction in the Facebook post."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "E",
+    "F",
+    "G"
+   ],
+   "notes": "Only the column is left. The cap and arms have gone, the column is heavily rusted and leans, and a modern bracket has been clamped to the top. Tim Beer says it should read Ston Easton 1."
+  },
+  "arms": [],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0257",
+  "name": "West Mudford Road and Ashington Lane",
+  "area": "Mudford",
+  "location": {
+   "lat": 50.98614,
+   "lon": -2.62522,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "The arms and miles fit the crossroads of West Mudford Road and Ashington Lane."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "notes": "The cap is missing, all three arms are rusted and the paint is flaking. The post leans in two of the three photos."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "MUDFORD",
+      "miles": 1,
+      "place": "Mudford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ASHINGTON",
+      "miles": 0.5,
+      "place": "Ashington",
+      "legible": false
+     },
+     {
+      "text": "LIMINGTON",
+      "miles": 2,
+      "place": "Limington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "YEOVIL",
+      "miles": 3,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0258",
+  "name": "A359 and West Mudford Road, Mudford",
+  "area": "Mudford",
+  "location": {
+   "lat": 50.97705,
+   "lon": -2.60762,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "The arms, road number and miles fit the junction at the north end of Mudford, by the bridge."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "YEOVIL",
+      "miles": 3,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ASHINGTON",
+      "miles": 1.5,
+      "place": "Ashington",
+      "legible": true
+     },
+     {
+      "text": "LIMINGTON",
+      "miles": 3,
+      "place": "Limington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MARSTON MAGNA",
+      "miles": 2.25,
+      "place": "Marston Magna",
+      "legible": true
+     },
+     {
+      "text": "QUEEN CAMEL",
+      "miles": 4,
+      "place": "Queen Camel",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0259",
+  "name": "A359 and Hinton crossroads, Mudford",
+  "area": "Mudford",
+  "location": {
+   "lat": 50.98026,
+   "lon": -2.60312,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "The four arms fit the crossroads on the A359 north of Mudford, where lanes lead to Hinton and Adber."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. Some of the small fractions are hard to read in the photo."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ADBER",
+      "miles": 1.5,
+      "place": "Adber",
+      "legible": false
+     },
+     {
+      "text": "TRENT",
+      "miles": 1.75,
+      "place": "Trent",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HINTON",
+      "miles": null,
+      "place": "Hinton (near Mudford)",
+      "legible": true
+     },
+     {
+      "text": "CHILTON CANTELO",
+      "miles": 1.5,
+      "place": "Chilton Cantelo",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MARSTON MAGNA",
+      "miles": 2,
+      "place": "Marston Magna",
+      "legible": true
+     },
+     {
+      "text": "QUEEN CAMEL",
+      "miles": 3.75,
+      "place": "Queen Camel",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MUDFORD",
+      "miles": null,
+      "place": "Mudford",
+      "legible": true
+     },
+     {
+      "text": "YEOVIL",
+      "miles": 3.25,
+      "place": "Yeovil",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0260",
+  "name": "A359 and Chilton Cantelo turn",
+  "area": "Chilton Cantelo",
+  "location": {
+   "lat": 50.99242,
+   "lon": -2.59655,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "The arms, road number and miles fit the turn off the A359 for Chilton Cantelo."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHILTON CANTELO",
+      "miles": 0.75,
+      "place": "Chilton Cantelo",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MUDFORD",
+      "miles": 1.25,
+      "place": "Mudford",
+      "legible": true
+     },
+     {
+      "text": "YEOVIL",
+      "miles": 3.75,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MARSTON MAGNA",
+      "miles": 1,
+      "place": "Marston Magna",
+      "legible": true
+     },
+     {
+      "text": "FROME",
+      "miles": 21.25,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0261",
+  "name": "A359 and Little Marston Road, Marston Magna",
+  "area": "Marston Magna",
+  "location": {
+   "lat": 50.99985,
+   "lon": -2.58398,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The arms, road number and miles fit the turn off the A359 for West Camel, in Marston Magna."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Sound paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FROME",
+      "miles": 20.75,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEST CAMEL",
+      "miles": null,
+      "place": "West Camel",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SHERBORNE",
+      "miles": 5,
+      "place": "Sherborne",
+      "legible": true
+     },
+     {
+      "text": "YEOVIL",
+      "miles": 5,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SPARKFORD",
+      "miles": 3.25,
+      "place": "Sparkford",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0262",
+  "name": "A359 and Sutton Montis turn, Queen Camel",
+  "area": "Queen Camel",
+  "location": {
+   "lat": 51.01786,
+   "lon": -2.57651,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The arms, road number and miles fit the turn off the A359 at the south end of Queen Camel."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "The lettering is clear, but rust is coming through at the ends and joints of the arms. Raised letters on the column read Sheldon, a foundry."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SPARKFORD",
+      "miles": 1.5,
+      "place": "Sparkford",
+      "legible": true
+     },
+     {
+      "text": "FROME",
+      "miles": 19.75,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "YEOVIL",
+      "miles": 6.5,
+      "place": "Yeovil",
+      "legible": true
+     },
+     {
+      "text": "SHERBORNE",
+      "miles": 6.5,
+      "place": "Sherborne",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SUTTON MONTIS",
+      "miles": 2,
+      "place": "Sutton Montis",
+      "legible": true
+     },
+     {
+      "text": "CORTON DENHAM",
+      "miles": 3.5,
+      "place": "Corton Denham",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0263",
+  "name": "A359 and Blackwell Road, Queen Camel",
+  "area": "Queen Camel",
+  "location": {
+   "lat": 51.02366,
+   "lon": -2.57617,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "The arms, road number and miles fit the turn off the A359 for the hamlet of Wales, at the north end of Queen Camel."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "C"
+   ],
+   "notes": "The paint is sound, but ivy and branches cover the cap and part of two arms."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SPARKFORD",
+      "miles": 1,
+      "place": "Sparkford",
+      "legible": true
+     },
+     {
+      "text": "FROME",
+      "miles": 19,
+      "place": "Frome",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MARSTON MAGNA",
+      "miles": 2,
+      "place": "Marston Magna",
+      "legible": false
+     },
+     {
+      "text": "YEOVIL",
+      "miles": 7,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WALES",
+      "miles": 0.75,
+      "place": "Wales (near Queen Camel)",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0264",
+  "name": "Ham Street, between Butleigh and Baltonsborough",
+  "area": "Butleigh",
+  "location": {
+   "lat": 51.10856,
+   "lon": -2.67723,
+   "radius_m": 120,
+   "confidence": "high",
+   "method": "The caption gives the road between Glastonbury and Baltonsborough. The arms and miles fit the Butleigh turn on Ham Street."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "B"
+   ],
+   "notes": "Sound paint and clear lettering, with a little dirt on the arms. Concrete blocks close off the bridge beside it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "GLASTONBURY",
+      "miles": 3.5,
+      "place": "Glastonbury",
+      "legible": true
+     },
+     {
+      "text": "STREET",
+      "miles": 3.75,
+      "place": "Street",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BUTLEIGH",
+      "miles": 0.75,
+      "place": "Butleigh",
+      "legible": true
+     },
+     {
+      "text": "BARTON ST DAVID",
+      "miles": 3,
+      "place": "Barton St David",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BALTONSBOROUGH",
+      "miles": 1,
+      "place": "Baltonsborough",
+      "legible": true
+     },
+     {
+      "text": "WEST PENNARD",
+      "miles": 3.5,
+      "place": "West Pennard",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
  }
 ]
