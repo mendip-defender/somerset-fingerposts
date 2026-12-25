@@ -2172,5 +2172,70 @@
   "lat": 51.36504,
   "lon": -2.463,
   "source": "Ordnance Survey Open Names"
+ },
+ "Corston": {
+  "lat": 51.38637,
+  "lon": -2.44036,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Lottisham": {
+  "lat": 51.10811,
+  "lon": -2.61344,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Tadhill": {
+  "lat": 51.22,
+  "lon": -2.45528,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Downhead": {
+  "lat": 51.21169,
+  "lon": -2.44415,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Edford": {
+  "lat": 51.23924,
+  "lon": -2.47387,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Butleigh Wootton": {
+  "lat": 51.11528,
+  "lon": -2.70723,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Whitchurch": {
+  "lat": 51.40599,
+  "lon": -2.55889,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Queen Charlton": {
+  "lat": 51.40105,
+  "lon": -2.52687,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Compton Dando": {
+  "lat": 51.37921,
+  "lon": -2.50892,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Pensford": {
+  "lat": 51.3711,
+  "lon": -2.54891,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Wraxall (near Nailsea)": {
+  "lat": 51.44068,
+  "lon": -2.72778,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Backwell": {
+  "lat": 51.41399,
+  "lon": -2.73913,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Saltford": {
+  "lat": 51.40418,
+  "lon": -2.45675,
+  "source": "Ordnance Survey Open Names"
  }
 }

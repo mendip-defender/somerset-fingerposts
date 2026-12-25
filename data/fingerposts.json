@@ -15774,7 +15774,7 @@
    "lon": -3.55951,
    "radius_m": 50,
    "confidence": "high",
-   "method": "The caption gives Exmoor. The arms and road number fit the turn off the B3223 at Marsh Bridge, a few steps from the other post there."
+   "method": "A photographer gives Marsh Bridge. The arms and road number fit the turn off the B3223 there, a few steps from the other post."
   },
   "condition": {
    "grade": "good",
@@ -15797,16 +15797,16 @@
    {
     "destinations": [
      {
-      "text": "… STEPS",
+      "text": "TARR STEPS",
       "miles": 4,
       "place": null,
-      "legible": false
+      "legible": true
      },
      {
-      "text": "EX…",
+      "text": "EXFORD",
       "miles": 9,
       "place": "Exford",
-      "legible": false
+      "legible": true
      }
     ]
    },
@@ -17914,6 +17914,917 @@
       "miles": null,
       "place": null,
       "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0276",
+  "name": "Trowbridge arm, place not known",
+  "area": "Not known",
+  "location": {
+   "lat": null,
+   "lon": null,
+   "radius_m": null,
+   "confidence": "unknown",
+   "method": "The only arm reads Trowbridge 4 and a fraction, at a fork in a wood, and no place was given. It may be near Hinton Charterhouse, as a group member asked, but nothing confirms that."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. The post leans slightly."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TROWBRIDGE",
+      "miles": null,
+      "place": "Trowbridge",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0277",
+  "name": "Martin Street and Muchelney Road, south of Baltonsborough",
+  "area": "Baltonsborough",
+  "location": {
+   "lat": 51.10112,
+   "lon": -2.64277,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The Muchelney Road sign beside the post, the arms and the miles fit this junction. It is a few steps north of the post at Southwood Lane."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "The arms are clean and clear, but rust is showing on the column. The cap is in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BALTONSBOROUGH",
+      "miles": 1,
+      "place": "Baltonsborough",
+      "legible": true
+     },
+     {
+      "text": "BUTLEIGH",
+      "miles": 3,
+      "place": "Butleigh",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEST PENNARD",
+      "miles": 3.75,
+      "place": "West Pennard",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BARTON ST DAVID",
+      "miles": 1.25,
+      "place": "Barton St David",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0278",
+  "name": "West Newton, near North Newton",
+  "area": "North Newton",
+  "location": {
+   "lat": 51.05769,
+   "lon": -3.01643,
+   "radius_m": 700,
+   "confidence": "medium",
+   "method": "The caption says it is between West Newton and North Newton. We have put it at the junction in West Newton, which fits the miles to Taunton best, but it could be further north."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "E",
+    "F"
+   ],
+   "notes": "Heavy rust on the cap and collars, and the paint is flaking. Only a rusted stub is left of a third arm, and the Bridgwater arm ends square, as if its point is missing."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": 5.75,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BRIDGWATER",
+      "miles": 7.75,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0279",
+  "name": "Longwood Lane and Ashton Hill, near Saltford",
+  "area": "Saltford",
+  "location": {
+   "lat": 51.38774,
+   "lon": -2.47081,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The caption says it is at the top of Longwood. The arms fit the junction of Longwood Lane and Ashton Hill."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "E",
+    "F"
+   ],
+   "notes": "The cap and arms are almost all rust, and a bare clamp shows where a fourth arm is missing. Mark Foster thinks it pointed to Stanton Prior. The fractions are hard to read: Keynsham is 2 and a fraction, Bath is 5 and a fraction by Corston, and 6 and a fraction by Saltford."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "KEYNSHAM",
+      "miles": null,
+      "place": "Keynsham",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CORSTON",
+      "miles": 1,
+      "place": "Corston",
+      "legible": true
+     },
+     {
+      "text": "BATH",
+      "miles": null,
+      "place": "Bath",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SALTFORD",
+      "miles": 2,
+      "place": "Saltford",
+      "legible": true
+     },
+     {
+      "text": "BATH",
+      "miles": null,
+      "place": "Bath",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0280",
+  "name": "Butleigh Road and Look's Lane, Butleigh Wootton",
+  "area": "Butleigh Wootton",
+  "location": {
+   "lat": 51.11338,
+   "lon": -2.70478,
+   "radius_m": 40,
+   "confidence": "high",
+   "method": "The arms name Look's Lane and Butleigh Wootton, which meet at this crossroads."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "C"
+   ],
+   "notes": "The lettering is clear, but there is algae and lichen on the cap and arms. A hedge is growing over the Butleigh Wootton arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BUTLEIGH",
+      "miles": 1.25,
+      "place": "Butleigh",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BUTLEIGH WOOTTON",
+      "miles": null,
+      "place": "Butleigh Wootton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STREET",
+      "miles": 1.75,
+      "place": "Street",
+      "legible": true
+     },
+     {
+      "text": "GLASTONBURY",
+      "miles": 2.5,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LOOK'S LANE",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0281",
+  "name": "Church Street and Limington Road, Ilchester",
+  "area": "Ilchester",
+  "location": {
+   "lat": 51.00051,
+   "lon": -2.68206,
+   "radius_m": 40,
+   "confidence": "high",
+   "method": "The caption gives Ilchester. The Almshouse Lane sign in the photo and the arms fit this junction."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Fresh paint and clear lettering, with the cap in place. The post looks taller than usual, with an extra section of column below the arms."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LIMINGTON",
+      "miles": 1,
+      "place": "Limington",
+      "legible": true
+     },
+     {
+      "text": "MUDFORD",
+      "miles": 4.25,
+      "place": "Mudford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "YEOVIL",
+      "miles": 4.75,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SPARKFORD",
+      "miles": 6.25,
+      "place": "Sparkford",
+      "legible": true
+     },
+     {
+      "text": "SHEPTON MALLET",
+      "miles": 15.25,
+      "place": "Shepton Mallet",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0282",
+  "name": "Leigh Street and Dark Lane, east of Stoke St Michael",
+  "area": "Stoke St Michael",
+  "location": {
+   "lat": 51.22049,
+   "lon": -2.47416,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "No place was given. The eight places and their miles fit the junction of Leigh Street, Dark Lane and Bector Lane."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. Stoke St Michael is a fraction of a mile and Oakhill is 2 and a fraction."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LEIGH UPON MENDIP",
+      "miles": 1.75,
+      "place": "Leigh upon Mendip",
+      "legible": true
+     },
+     {
+      "text": "FROME",
+      "miles": 7.5,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STOKE ST MICHAEL",
+      "miles": null,
+      "place": "Stoke St Michael",
+      "legible": false
+     },
+     {
+      "text": "OAKHILL",
+      "miles": null,
+      "place": "Oakhill",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TADHILL",
+      "miles": 1.25,
+      "place": "Tadhill",
+      "legible": true
+     },
+     {
+      "text": "DOWNHEAD",
+      "miles": 1.75,
+      "place": "Downhead",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EDFORD",
+      "miles": 1.5,
+      "place": "Edford",
+      "legible": true
+     },
+     {
+      "text": "HOLCOMBE",
+      "miles": 2,
+      "place": "Holcombe",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0283",
+  "name": "Old Wells Road and Hollybush Lane, Leigh upon Mendip",
+  "area": "Leigh upon Mendip",
+  "location": {
+   "lat": 51.21723,
+   "lon": -2.44128,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "No place was given. Frome and Mells are about half a mile further than on the post at Leigh Road, which fits the next crossroads west on Old Wells Road."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. The fractions are too small to read: Leigh-on-Mendip and Downhead are each under a mile, Coleford is 1, Wells 10, Mells 2 and Frome 5, each with a fraction."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LEIGH-ON-MENDIP",
+      "miles": null,
+      "place": "Leigh-on-Mendip",
+      "legible": false
+     },
+     {
+      "text": "COLEFORD",
+      "miles": null,
+      "place": "Coleford",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DOWNHEAD",
+      "miles": null,
+      "place": "Downhead",
+      "legible": false
+     },
+     {
+      "text": "WELLS",
+      "miles": null,
+      "place": "Wells",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MELLS",
+      "miles": null,
+      "place": "Mells",
+      "legible": false
+     },
+     {
+      "text": "FROME",
+      "miles": null,
+      "place": "Frome",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0284",
+  "name": "Lane junction south-west of Mells",
+  "area": "Mells",
+  "location": {
+   "lat": 51.235,
+   "lon": -2.39991,
+   "radius_m": 350,
+   "confidence": "medium",
+   "method": "No place was given. Mells is half a mile away and Leigh-on-Mendip is a quarter of a mile nearer than on the post in the village, which fits the lane towards Leigh."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "D"
+   ],
+   "notes": "Clear lettering and sound paint, with a little rust at the collars. The post leans slightly."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LEIGH-ON-MENDIP",
+      "miles": 2.25,
+      "place": "Leigh-on-Mendip",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": 12.25,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "VOBSTER",
+      "miles": 1.5,
+      "place": "Vobster",
+      "legible": true
+     },
+     {
+      "text": "RADSTOCK",
+      "miles": 5.25,
+      "place": "Radstock",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MELLS",
+      "miles": 0.5,
+      "place": "Mells",
+      "legible": true
+     },
+     {
+      "text": "FROME",
+      "miles": 3.5,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0285",
+  "name": "Beside the Greyhound Inn, Baltonsborough",
+  "area": "Baltonsborough",
+  "location": {
+   "lat": 51.11166,
+   "lon": -2.655,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives Baltonsborough and the Greyhound Inn stands behind the post. The arms fit the junction of Martin Street and Ham Street."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. There is a cycle route sign on the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LOTTISHAM",
+      "miles": 1.75,
+      "place": "Lottisham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BUTLEIGH",
+      "miles": 2,
+      "place": "Butleigh",
+      "legible": true
+     },
+     {
+      "text": "STREET",
+      "miles": 4.75,
+      "place": "Street",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BARTON ST. DAVID",
+      "miles": 2.5,
+      "place": "Barton St David",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "GLASTONBURY",
+      "miles": 4.5,
+      "place": "Glastonbury",
+      "legible": true
+     },
+     {
+      "text": "WEST PENNARD",
+      "miles": 2.5,
+      "place": "West Pennard",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0286",
+  "name": "Queen Charlton village",
+  "area": "Queen Charlton",
+  "location": {
+   "lat": 51.40105,
+   "lon": -2.52687,
+   "radius_m": 120,
+   "confidence": "high",
+   "method": "The caption gives Queen Charlton, and a group member says the post is in the centre of the village."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "D"
+   ],
+   "notes": "Clear lettering, with a little rust along the arms. It has a tall pointed cap, and a Neighbourhood Watch sign is fixed to the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WHITCHURCH",
+      "miles": null,
+      "place": "Whitchurch",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KEYNSHAM",
+      "miles": null,
+      "place": "Keynsham",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0287",
+  "name": "Redlynch Lane, Chewton Keynsham",
+  "area": "Chewton Keynsham",
+  "location": {
+   "lat": 51.39615,
+   "lon": -2.50166,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The caption says it is at the bottom of Redlynch Hill in Chewton Keynsham, where Redlynch Lane meets the road through the village."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Fresh paint and clear lettering, but branches are growing across the post and hide the miles to Compton Dando."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "KEYNSHAM",
+      "miles": 1.5,
+      "place": "Keynsham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "QUEEN CHARLTON",
+      "miles": 1.25,
+      "place": "Queen Charlton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COMPTON DANDO",
+      "miles": null,
+      "place": "Compton Dando",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0288",
+  "name": "Top of Charlton Road, south of Queen Charlton",
+  "area": "Queen Charlton",
+  "location": {
+   "lat": 51.39144,
+   "lon": -2.53304,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "The caption says it is at the top of Charlton Road. The arms and miles fit the turn for Queen Charlton where Charlton Road meets Woollard Lane."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "C",
+    "D",
+    "F"
+   ],
+   "notes": "The cap is missing and there is rust on the column and arms. The Whitchurch arm is a later replacement held on by a bracket, and an empty bracket below it suggests an arm is missing. Bushes are growing up the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "QUEEN CHARLTON",
+      "miles": 1,
+      "place": "Queen Charlton",
+      "legible": true
+     },
+     {
+      "text": "KEYNSHAM",
+      "miles": 2,
+      "place": "Keynsham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WHITCHURCH",
+      "miles": 1.75,
+      "place": "Whitchurch",
+      "legible": true
+     },
+     {
+      "text": "PENSFORD",
+      "miles": 2.75,
+      "place": "Pensford",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0289",
+  "name": "Charlton arm, place not known",
+  "area": "Not known",
+  "location": {
+   "lat": null,
+   "lon": null,
+   "radius_m": null,
+   "confidence": "unknown",
+   "method": "The only arm reads Charlton, with no miles, and no place was given. The hamlet near Creech St Michael is one possibility, but there are others near Shepton Mallet and Kilmersdon, and nothing confirms any of them."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Fresh paint and clear lettering, but brambles and other plants are covering the cap and part of the arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHARLTON",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0290",
+  "name": "High Street, Nailsea",
+  "area": "Nailsea",
+  "location": {
+   "lat": 51.43326,
+   "lon": -2.75807,
+   "radius_m": 40,
+   "confidence": "high",
+   "method": "The caption gives High Street, Nailsea. The post stands beside the Holly Hedge charity shop."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "B",
+    "E"
+   ],
+   "notes": "Heavy rust on the cap, the column and the Clevedon arm, and algae on the other two arms. The lettering is clear. The column is painted in black and white bands."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WRAXALL",
+      "miles": null,
+      "place": "Wraxall (near Nailsea)",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BACKWELL",
+      "miles": null,
+      "place": "Backwell",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CLEVEDON",
+      "miles": null,
+      "place": "Clevedon",
+      "legible": true
      }
     ]
    }
