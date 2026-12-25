@@ -1,1 +1,36 @@
-# somerset-fingerposts
+# Somerset fingerposts
+
+A map and record of Somerset's old fingerposts: where they stand, what their arms say and what condition they are in. A Python script turns the records into a static website, which GitHub Pages hosts.
+
+## Build it
+
+    python3 build.py
+    python3 -m http.server -d _site
+
+Then open http://localhost:8000. It needs Python 3.10 or later and no packages. The build stops if a record is wrong or a photo has no row in `data/photos.csv`.
+
+## What is here
+
+- `data/fingerposts.json`: the records, one per post. Edit this one.
+- `data/places.json`: positions of the places named on the arms, mostly from OpenStreetMap.
+- `data/photos.csv`: which post each photo shows and who took it.
+- `web/`: styles, map script, fonts and Leaflet.
+- `tools/locate.py`: estimates a position from the arms, for example `python3 tools/locate.py "Hemington=2" "Buckland Dinham=3" "Vobster=1.5"`.
+
+## Photos
+
+`photos/` holds the photos and `data/photos.csv` has one row for each. You can do all of this on GitHub, without installing anything.
+
+- **Add a name:** open `data/photos.csv`, press the pencil and type it in the `photographer` column. Photos without a name are credited to the Facebook group.
+- **Take a photo down:** delete its file from `photos/`. It leaves the site at the next update but stays in the repository's history.
+- **Add a photo:** put the file in `photos/` and add a row for it. Blur number plates first.
+
+Google Street View images belong to Google, so do not add them.
+
+## Records
+
+`location.confidence` and `condition.grade` use the words explained on the site's About page. `miles` is null when the arm gives no distance or it could not be read, and `legible` is false when the wording or distance is uncertain. `text` keeps the sign's own spelling, and `place` is the modern name in `places.json`. `kind` is council, private or other. `era` is historic when only an old photo is known.
+
+## Turn the website on
+
+In Settings, under Pages, set the source to GitHub Actions. Each change to `main` then updates the site.
