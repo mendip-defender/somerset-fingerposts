@@ -1957,5 +1957,40 @@
   "lat": 50.92467,
   "lon": -3.14745,
   "source": "Ordnance Survey Open Names"
+ },
+ "Allerford (near Taunton)": {
+  "lat": 51.01957,
+  "lon": -3.17164,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Barton": {
+  "lat": 51.30676,
+  "lon": -2.86916,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Loxton": {
+  "lat": 51.29794,
+  "lon": -2.89798,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Winscombe": {
+  "lat": 51.3146,
+  "lon": -2.83284,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Polsham": {
+  "lat": 51.18202,
+  "lon": -2.69478,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Godney": {
+  "lat": 51.1823,
+  "lon": -2.72893,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Fenny Castle": {
+  "lat": 51.19265,
+  "lon": -2.7052,
+  "source": "Ordnance Survey Open Names"
  }
 }

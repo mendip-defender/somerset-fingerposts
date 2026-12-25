@@ -15697,5 +15697,322 @@
   "era": "current",
   "reference": null,
   "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0242",
+  "name": "Oake Road, west of Hillfarrance",
+  "area": "Oake",
+  "location": {
+   "lat": 51.01508,
+   "lon": -3.19659,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "The arms and miles fit the junction of Oake Road and Hillfarrance Road. An Anchor Inn sign leans on the post, and the inn is just along the road."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BRADFORD",
+      "miles": 2,
+      "place": "Bradford-on-Tone",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HILLFARRANCE",
+      "miles": 0.25,
+      "place": "Hillfarrance",
+      "legible": true
+     },
+     {
+      "text": "ALLERFORD",
+      "miles": 1.5,
+      "place": "Allerford (near Taunton)",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "UNCLEAR ARM",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0243",
+  "name": "B3223 at Marsh Bridge, near Dulverton",
+  "area": "Dulverton",
+  "location": {
+   "lat": 51.04961,
+   "lon": -3.55951,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "The caption gives Exmoor. The arms and road number fit the turn off the B3223 at Marsh Bridge, a few steps from the other post there."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with a little rust at the collars."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "DULVERTON",
+      "miles": 1,
+      "place": "Dulverton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "… STEPS",
+      "miles": 4,
+      "place": null,
+      "legible": false
+     },
+     {
+      "text": "EX…",
+      "miles": 9,
+      "place": "Exford",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ASHWICK",
+      "miles": null,
+      "place": "Ashwick (near Dulverton)",
+      "legible": true
+     },
+     {
+      "text": "EAST ANSTEY",
+      "miles": null,
+      "place": "East Anstey",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HAWKRIDGE",
+      "miles": 4,
+      "place": "Hawkridge",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0244",
+  "name": "The Square, Winscombe",
+  "area": "Winscombe",
+  "location": {
+   "lat": 51.3073,
+   "lon": -2.84379,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "A group member places it at The Square, near St James's Church. The arms and miles fit."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BARTON",
+      "miles": 1,
+      "place": "Barton",
+      "legible": true
+     },
+     {
+      "text": "LOXTON",
+      "miles": 3,
+      "place": "Loxton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "AXBRIDGE",
+      "miles": 1.75,
+      "place": "Axbridge",
+      "legible": true
+     },
+     {
+      "text": "BRIDGWATER",
+      "miles": 17,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WINSCOMBE",
+      "miles": 1,
+      "place": "Winscombe",
+      "legible": true
+     },
+     {
+      "text": "SANDFORD",
+      "miles": 2,
+      "place": "Sandford",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0245",
+  "name": "Swanshard Lane, Polsham",
+  "area": "Polsham",
+  "location": {
+   "lat": 51.18187,
+   "lon": -2.69491,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The caption gives the Mendip area. The arms and miles fit the junction of Swanshard Lane and the Polsham road."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Clean paint and clear lettering. Undergrowth is growing round the base."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FENNY CASTLE",
+      "miles": null,
+      "place": "Fenny Castle",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "POLSHAM",
+      "miles": null,
+      "place": "Polsham",
+      "legible": true
+     },
+     {
+      "text": "GODNEY",
+      "miles": 1.75,
+      "place": "Godney",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0246",
+  "name": "A39 and Mill Lane, Coxley",
+  "area": "Coxley",
+  "location": {
+   "lat": 51.19145,
+   "lon": -2.67341,
+   "radius_m": 40,
+   "confidence": "high",
+   "method": "The caption gives the Mendip area. The road number, Mill Lane arm and miles fit this junction in Coxley."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering. The Mill Lane arm has a stepped end, unlike the other two."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "GLASTONBURY",
+      "miles": 4,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MILL LANE",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WELLS",
+      "miles": 1.75,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
  }
 ]
