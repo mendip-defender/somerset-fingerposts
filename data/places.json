@@ -2487,5 +2487,10 @@
   "lat": 50.9828,
   "lon": -2.74992,
   "source": "Ordnance Survey Open Names"
+ },
+ "Combe Florey": {
+  "lat": 51.07312,
+  "lon": -3.21535,
+  "source": "Ordnance Survey Open Names"
  }
 }

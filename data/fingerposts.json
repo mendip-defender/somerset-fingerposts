@@ -13580,13 +13580,13 @@
       "text": "CATCOTT",
       "miles": 0.5,
       "place": "Catcott",
-      "legible": false
+      "legible": true
      },
      {
       "text": "SHAPWICK",
-      "miles": 2.25,
+      "miles": 2.5,
       "place": "Shapwick",
-      "legible": false
+      "legible": true
      }
     ]
    },
@@ -17734,11 +17734,11 @@
   "name": "The Street, A368, West Harptree",
   "area": "West Harptree",
   "location": {
-   "lat": 51.30905,
-   "lon": -2.63075,
-   "radius_m": 200,
-   "confidence": "medium",
-   "method": "The caption gives the A368 at West Harptree. The arms fit the two junctions along The Street, where the B3114 meets the A368, and we do not know which of them it is."
+   "lat": 51.30901,
+   "lon": -2.62988,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives the A368 at West Harptree. The directions of the arms fit the bend where The Street meets Bath Road and the road to East Harptree."
   },
   "condition": {
    "grade": "good",
@@ -22097,6 +22097,405 @@
   ],
   "kind": "council",
   "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0342",
+  "name": "B3224 and Combe Florey Road, Combe Florey",
+  "area": "Combe Florey",
+  "location": {
+   "lat": 51.06811,
+   "lon": -3.21527,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption says it is on the way to Raleigh's Cross. The arms and miles fit the crossroads on the B3224 south of Combe Florey."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "Rust all over the arms, collars and cap, and branches are growing over the Ash Priors arm. The lettering is clear on two arms. The third is hard to read from this side and has a second line, and a fourth is edge-on."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ASH PRIORS",
+      "miles": 0.5,
+      "place": "Ash Priors",
+      "legible": true
+     },
+     {
+      "text": "HALSE",
+      "miles": 2,
+      "place": "Halse",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COMBE FLOREY",
+      "miles": 0.25,
+      "place": "Combe Florey",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LYDEARD ST LAWRENCE",
+      "miles": null,
+      "place": "Lydeard St Lawrence",
+      "legible": false
+     },
+     {
+      "text": "…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0343",
+  "name": "Elworthy Cross, B3224 and B3188",
+  "area": "Elworthy",
+  "location": {
+   "lat": 51.10437,
+   "lon": -3.30617,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The B3224 and B3188 plates and the miles fit Elworthy Cross, where the two roads meet."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "The lettering is mostly clear, but the cap is very rusty, there is rust on the arms and long grass has grown up round it. The post leans slightly. A small fifth arm cannot be read. Some of the fractions are hard to see."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "STOGUMBER",
+      "miles": 2.25,
+      "place": "Stogumber",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 11.5,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MONKSILVER",
+      "miles": 2,
+      "place": "Monksilver",
+      "legible": false
+     },
+     {
+      "text": "COMBE SYDENHAM",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "RALEIGHS CROSS",
+      "miles": 3.5,
+      "place": null,
+      "legible": false
+     },
+     {
+      "text": "WHEDDON CROSS",
+      "miles": 11,
+      "place": "Wheddon Cross",
+      "legible": true
+     },
+     {
+      "text": "EXFORD",
+      "miles": 15.5,
+      "place": "Exford",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ELWORTHY",
+      "miles": null,
+      "place": "Elworthy",
+      "legible": false
+     },
+     {
+      "text": "WATCHET",
+      "miles": 6.5,
+      "place": "Watchet",
+      "legible": false
+     },
+     {
+      "text": "MINEHEAD",
+      "miles": 11,
+      "place": "Minehead",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0344",
+  "name": "Handy Cross, B3224",
+  "area": "Lydeard St Lawrence",
+  "location": {
+   "lat": 51.07596,
+   "lon": -3.25126,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The name plate ends in Cross, and the arms and miles fit Handy Cross on the B3224."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "The lettering is clear, but there is rust on the name plate and collars and the paint is worn. The miles to Bishops Lydeard and Taunton are too small to read. This picture comes from a small preview, so it is not sharp."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TOLLAND",
+      "miles": 1.75,
+      "place": "Tolland",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LYDEARD ST LAWRENCE",
+      "miles": 1,
+      "place": "Lydeard St Lawrence",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BISHOPS LYDEARD",
+      "miles": null,
+      "place": "Bishops Lydeard",
+      "legible": false
+     },
+     {
+      "text": "TAUNTON",
+      "miles": null,
+      "place": "Taunton",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0345",
+  "name": "Shapwick Road and Back Lane, Westhay",
+  "area": "Westhay",
+  "location": {
+   "lat": 51.17687,
+   "lon": -2.81092,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The caption gives the junction of Shapwick Road and Back Lane. The miles fit the turn off Shapwick Road."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Clean paint and clear lettering, but a tree hangs over the Meare arm and hides part of its distance. The cap has no visible letters, and the arms have two styles of lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SHAPWICK",
+      "miles": 3,
+      "place": "Shapwick",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MEARE",
+      "miles": null,
+      "place": "Meare",
+      "legible": false
+     },
+     {
+      "text": "GLASTONBURY",
+      "miles": 4.75,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEDMORE",
+      "miles": 4.25,
+      "place": "Wedmore",
+      "legible": true
+     },
+     {
+      "text": "CHEDDAR",
+      "miles": 8.25,
+      "place": "Cheddar",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0346",
+  "name": "The Street and Bristol Road, West Harptree",
+  "area": "West Harptree",
+  "location": {
+   "lat": 51.30918,
+   "lon": -2.63169,
+   "radius_m": 80,
+   "confidence": "medium",
+   "method": "The caption gives West Harptree. The A368 and B3114 plates fit the junction of The Street and Bristol Road."
+  },
+  "condition": {
+   "grade": "unknown",
+   "codes": [],
+   "notes": "Known here from a photo that the caption dates to the mid to late 1970s, so we have not judged the condition. The picture is not shown because we do not have the owner's permission."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BISHOP SUTTON",
+      "miles": null,
+      "place": "Bishop Sutton",
+      "legible": false
+     },
+     {
+      "text": "BATH",
+      "miles": null,
+      "place": "Bath",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EAST HARPTREE",
+      "miles": null,
+      "place": "East Harptree",
+      "legible": false
+     },
+     {
+      "text": "CHEWTON MENDIP",
+      "miles": null,
+      "place": "Chewton Mendip",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHEW STOKE",
+      "miles": null,
+      "place": "Chew Stoke",
+      "legible": false
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 13,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHEW VALLEY LAKE",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "historic",
   "reference": null,
   "added": "2026-12-25"
  }
