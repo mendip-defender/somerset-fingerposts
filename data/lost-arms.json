@@ -12,10 +12,29 @@
   "origin": "Villes Lane and Parks View are both streets in Porlock, so it must have stood near there."
  },
  {
+  "id": "LOST-0004",
+  "text": "White Ball ¼",
+  "notes": "This fingerpost now stands at Didcot Railway Centre in Oxfordshire, where Viv Smith photographed it in September 2026. It has been repainted and its cap is in place.",
+  "origin": "White Ball is on the Devon border, south-west of Wellington, so the post once stood within a quarter of a mile of it. We do not know which junction it came from."
+ },
+ {
+  "id": "LOST-0005",
+  "text": "G.W. Railway Station, Burlescombe, Nempnett Thrubwell and Ubley",
+  "notes": "This fingerpost is also at Didcot Railway Centre. It has been repainted, and one arm ends in a pointing hand.",
+  "origin": "Burlescombe is in Devon near White Ball, but Nempnett Thrubwell and Ubley are nearly 40 miles away, south of Bristol. The arms must come from at least two different posts."
+ },
+ {
   "id": "LOST-0003",
   "old": true,
   "text": "Bristol and Wells, both A369",
   "notes": "An old photo shared in the group shows this fingerpost in front of a thatched building on fire, with people watching. We have not shown the photo because we do not know who owns it.",
   "origin": "It was probably at the junction of the A39 and B3114 in Chewton Mendip. A group member placed it there from a newspaper cutting about the fire, which we have not seen. Record SOM-0028 is a post with arms for Wells and Bristol at that junction. The date is not known."
+ },
+ {
+  "id": "LOST-0006",
+  "old": true,
+  "text": "Castle Cary, Wincanton and Ilchester; Bath and Bristol",
+  "notes": "This fingerpost stood in Shepton Mallet, at the junction of Compton Road and Cannards Grave Road. It is on a postcard that was posted in 1929. Both arms had an A37 plate hanging below them, and that road is now the A371.",
+  "origin": "Joss Mullinger, who owns the postcard, says the post is no longer there."
  }
 ]

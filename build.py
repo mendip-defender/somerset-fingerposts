@@ -77,7 +77,7 @@ def miles(m):
     if m is None:
         return ""
     whole, part = int(m), round(m % 1, 2)
-    return (str(whole) if whole else "") + {0: "", .25: "¼", .33: "⅓", .5: "½", .75: "¾"}[part]
+    return (str(whole) if whole else "") + {0: "", .25: "¼", .33: "⅓", .38: "⅜", .5: "½", .75: "¾"}[part]
 
 
 def arm(a):
@@ -240,7 +240,7 @@ def lost_and_unknown(posts, lost, photos):
     show = lambda items: "".join(f'<h3 id="{a["id"].lower()}">{esc(a["text"])}</h3>{figs(a["id"], "Fingerpost arm: " + a["text"])}<p>{esc(a["notes"])}</p><p>{esc(a["origin"])}</p>' for a in items)
     arms = show(a for a in lost if not a.get("old"))
     old = show(a for a in lost if a.get("old"))
-    old = f"<h2>Known only from old photos</h2><p>We aren't sure where these stood or whether they survive, so they are not counted either.</p>{old}" if old else ""
+    old = f"<h2>Known only from old photos</h2><p>These posts have gone, or we aren't sure where they stood, so they are not counted either.</p>{old}" if old else ""
     body = f"""<main class="wrap"><div class="text"><h1>Lost and unknown</h1>
 <p>Can you help place these? If you recognise a post, or know where an arm came from, comment in the <a href="{GROUP}">Facebook group</a> or <a href="{REPO}/issues/new?title=Lost+and+unknown">tell us on GitHub</a>.</p>
 <h2>Posts we can't place</h2><p>These posts are in the list but not on the map, because nothing in the photo settles where they are.</p>{places}
