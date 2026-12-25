@@ -2057,5 +2057,120 @@
   "lat": 51.29791,
   "lon": -2.40765,
   "source": "Ordnance Survey Open Names"
+ },
+ "Ashington": {
+  "lat": 50.99018,
+  "lon": -2.62623,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Limington": {
+  "lat": 50.99689,
+  "lon": -2.65512,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Queen Camel": {
+  "lat": 51.02365,
+  "lon": -2.57647,
+  "source": "Ordnance Survey Open Names"
+ },
+ "West Camel": {
+  "lat": 51.02033,
+  "lon": -2.60771,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Adber": {
+  "lat": 50.97977,
+  "lon": -2.57374,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Trent": {
+  "lat": 50.96498,
+  "lon": -2.57985,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Hinton (near Mudford)": {
+  "lat": 50.98246,
+  "lon": -2.60822,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Sutton Montis": {
+  "lat": 51.01984,
+  "lon": -2.53666,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Corton Denham": {
+  "lat": 51.00132,
+  "lon": -2.52133,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Wales (near Queen Camel)": {
+  "lat": 51.02019,
+  "lon": -2.59019,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Butleigh": {
+  "lat": 51.09833,
+  "lon": -2.68697,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Farmborough": {
+  "lat": 51.34415,
+  "lon": -2.48785,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Paulton": {
+  "lat": 51.30752,
+  "lon": -2.50249,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Kilmington": {
+  "lat": 51.12478,
+  "lon": -2.32853,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Gare Hill": {
+  "lat": 51.15951,
+  "lon": -2.31643,
+  "source": "Ordnance Survey Open Names"
+ },
+ "East Nynehead": {
+  "lat": 50.9996,
+  "lon": -3.20609,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Hunstrete": {
+  "lat": 51.35926,
+  "lon": -2.50562,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Marksbury": {
+  "lat": 51.35989,
+  "lon": -2.48013,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Keynsham": {
+  "lat": 51.41625,
+  "lon": -2.49872,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Chewton Keynsham": {
+  "lat": 51.39615,
+  "lon": -2.5015,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Woollard": {
+  "lat": 51.3784,
+  "lon": -2.53019,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Burnett": {
+  "lat": 51.38587,
+  "lon": -2.48327,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stanton Prior": {
+  "lat": 51.36504,
+  "lon": -2.463,
+  "source": "Ordnance Survey Open Names"
  }
 }
