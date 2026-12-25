@@ -1357,5 +1357,485 @@
  "Ford (near Wiveliscombe)": {
   "lat": 51.05193,
   "lon": -3.29462
+ },
+ "Raleghs Cross": {
+  "lat": 51.1006,
+  "lon": -3.3717,
+  "source": "OpenStreetMap"
+ },
+ "Wellisford": {
+  "lat": 50.99141,
+  "lon": -3.29352,
+  "source": "OpenStreetMap"
+ },
+ "Upton": {
+  "lat": 51.05055,
+  "lon": -3.4331,
+  "source": "OpenStreetMap"
+ },
+ "Ham Hill": {
+  "lat": 50.95194,
+  "lon": -2.74528,
+  "source": "OpenStreetMap"
+ },
+ "Deerleap": {
+  "lat": 51.2404,
+  "lon": -2.6903,
+  "source": "OpenStreetMap"
+ },
+ "Rexton": {
+  "lat": 51.10312,
+  "lon": -3.26018,
+  "source": "OpenStreetMap"
+ },
+ "Crowcombe Station": {
+  "lat": 51.10078,
+  "lon": -3.23335,
+  "source": "OpenStreetMap"
+ },
+ "Charterhouse": {
+  "lat": 51.29834,
+  "lon": -2.72093,
+  "source": "OpenStreetMap"
+ },
+ "Rooks Castle": {
+  "lat": 51.08675,
+  "lon": -3.06579,
+  "source": "OpenStreetMap"
+ },
+ "Cloutsham": {
+  "lat": 51.17652,
+  "lon": -3.58539,
+  "source": "OpenStreetMap"
+ },
+ "Dunkery Beacon": {
+  "lat": 51.16279,
+  "lon": -3.58668,
+  "source": "OpenStreetMap"
+ },
+ "Pontispool": {
+  "lat": 51.02649,
+  "lon": -3.17568,
+  "source": "OpenStreetMap"
+ },
+ "Brean Down": {
+  "lat": 51.32573,
+  "lon": -3.02753,
+  "source": "OpenStreetMap"
+ },
+ "Pyleigh": {
+  "lat": 51.06888,
+  "lon": -3.24585,
+  "source": "OpenStreetMap"
+ },
+ "Westleigh": {
+  "lat": 51.06693,
+  "lon": -3.25834,
+  "source": "OpenStreetMap"
+ },
+ "Langford Lakes": {
+  "lat": 51.00651,
+  "lon": -3.27805,
+  "source": "OpenStreetMap"
+ },
+ "Little Norton": {
+  "lat": 50.93926,
+  "lon": -2.7421,
+  "source": "OpenStreetMap"
+ },
+ "Crickham": {
+  "lat": 51.24581,
+  "lon": -2.80917,
+  "source": "OpenStreetMap"
+ },
+ "Cocklake": {
+  "lat": 51.24194,
+  "lon": -2.80224,
+  "source": "OpenStreetMap"
+ },
+ "Heathfield (near Oake)": {
+  "lat": 51.0331,
+  "lon": -3.2068,
+  "source": "OpenStreetMap"
+ },
+ "Fitzhead": {
+  "lat": 51.04769,
+  "lon": -3.25398,
+  "source": "OS Open Names"
+ },
+ "Lydeard St Lawrence": {
+  "lat": 51.08503,
+  "lon": -3.24563,
+  "source": "OS Open Names"
+ },
+ "Tarr": {
+  "lat": 51.0673,
+  "lon": -3.27565,
+  "source": "OS Open Names"
+ },
+ "Pitsford Hill": {
+  "lat": 51.06786,
+  "lon": -3.28567,
+  "source": "OS Open Names"
+ },
+ "Willett": {
+  "lat": 51.09513,
+  "lon": -3.27983,
+  "source": "OS Open Names"
+ },
+ "Westowe": {
+  "lat": 51.08892,
+  "lon": -3.25226,
+  "source": "OS Open Names"
+ },
+ "West Pennard": {
+  "lat": 51.14022,
+  "lon": -2.64191,
+  "source": "OS Open Names"
+ },
+ "North Wootton": {
+  "lat": 51.17262,
+  "lon": -2.62473,
+  "source": "OS Open Names"
+ },
+ "Pilton": {
+  "lat": 51.16488,
+  "lon": -2.58501,
+  "source": "OS Open Names"
+ },
+ "Skilgate": {
+  "lat": 51.03624,
+  "lon": -3.44541,
+  "source": "OS Open Names"
+ },
+ "Compton Martin": {
+  "lat": 51.31247,
+  "lon": -2.65614,
+  "source": "OS Open Names"
+ },
+ "West Luccombe": {
+  "lat": 51.20416,
+  "lon": -3.57736,
+  "source": "OS Open Names"
+ },
+ "Goathurst": {
+  "lat": 51.10286,
+  "lon": -3.06417,
+  "source": "OS Open Names"
+ },
+ "Woolmersdon": {
+  "lat": 51.10007,
+  "lon": -3.02662,
+  "source": "OS Open Names"
+ },
+ "Durleigh": {
+  "lat": 51.11904,
+  "lon": -3.03851,
+  "source": "OS Open Names"
+ },
+ "Clavelshay": {
+  "lat": 51.07521,
+  "lon": -3.06682,
+  "source": "OS Open Names"
+ },
+ "Bathpool": {
+  "lat": 51.02681,
+  "lon": -3.06408,
+  "source": "OS Open Names"
+ },
+ "Middlezoy": {
+  "lat": 51.0916,
+  "lon": -2.89199,
+  "source": "OS Open Names"
+ },
+ "Greinton": {
+  "lat": 51.12365,
+  "lon": -2.83618,
+  "source": "OS Open Names"
+ },
+ "Westonzoyland": {
+  "lat": 51.10851,
+  "lon": -2.92843,
+  "source": "OS Open Names"
+ },
+ "Othery": {
+  "lat": 51.07673,
+  "lon": -2.88111,
+  "source": "OS Open Names"
+ },
+ "Lower Claverham": {
+  "lat": 51.3999,
+  "lon": -2.79571,
+  "source": "OS Open Names"
+ },
+ "Pendomer": {
+  "lat": 50.89199,
+  "lon": -2.68039,
+  "source": "OS Open Names"
+ },
+ "North Coker": {
+  "lat": 50.91523,
+  "lon": -2.65836,
+  "source": "OS Open Names"
+ },
+ "East Chinnock": {
+  "lat": 50.9157,
+  "lon": -2.71945,
+  "source": "OS Open Names"
+ },
+ "Sherborne": {
+  "lat": 50.94824,
+  "lon": -2.51604,
+  "source": "OS Open Names"
+ },
+ "Closworth": {
+  "lat": 50.88841,
+  "lon": -2.62328,
+  "source": "OS Open Names"
+ },
+ "Broadway": {
+  "lat": 50.93426,
+  "lon": -2.96855,
+  "source": "OS Open Names"
+ },
+ "Bickenhall": {
+  "lat": 50.96681,
+  "lon": -3.01495,
+  "source": "OS Open Names"
+ },
+ "Crock Street": {
+  "lat": 50.91491,
+  "lon": -2.96312,
+  "source": "OS Open Names"
+ },
+ "Oake": {
+  "lat": 51.02252,
+  "lon": -3.20833,
+  "source": "OS Open Names"
+ },
+ "Hillfarrance": {
+  "lat": 51.01551,
+  "lon": -3.18891,
+  "source": "OS Open Names"
+ },
+ "Norton Fitzwarren": {
+  "lat": 51.02622,
+  "lon": -3.1468,
+  "source": "OS Open Names"
+ },
+ "Tellisford": {
+  "lat": 51.29907,
+  "lon": -2.28818,
+  "source": "OS Open Names"
+ },
+ "Rode": {
+  "lat": 51.28445,
+  "lon": -2.28122,
+  "source": "OS Open Names"
+ },
+ "Stogumber": {
+  "lat": 51.12743,
+  "lon": -3.29167,
+  "source": "OS Open Names"
+ },
+ "Lower Vexford": {
+  "lat": 51.1097,
+  "lon": -3.26202,
+  "source": "OS Open Names"
+ },
+ "St Catherine": {
+  "lat": 51.43092,
+  "lon": -2.32054,
+  "source": "OS Open Names"
+ },
+ "Angersleigh": {
+  "lat": 50.96324,
+  "lon": -3.14306,
+  "source": "OS Open Names"
+ },
+ "West Hatch": {
+  "lat": 50.98292,
+  "lon": -3.01853,
+  "source": "OS Open Names"
+ },
+ "Stoke St Mary": {
+  "lat": 50.9952,
+  "lon": -3.05163,
+  "source": "OS Open Names"
+ },
+ "Berrow": {
+  "lat": 51.2669,
+  "lon": -3.01207,
+  "source": "OS Open Names"
+ },
+ "Lympsham": {
+  "lat": 51.28192,
+  "lon": -2.95384,
+  "source": "OS Open Names"
+ },
+ "Over Stowey": {
+  "lat": 51.13975,
+  "lon": -3.16535,
+  "source": "OS Open Names"
+ },
+ "Holford": {
+  "lat": 51.16208,
+  "lon": -3.2097,
+  "source": "OS Open Names"
+ },
+ "Montacute": {
+  "lat": 50.95007,
+  "lon": -2.71805,
+  "source": "OS Open Names"
+ },
+ "Chapel Allerton": {
+  "lat": 51.24795,
+  "lon": -2.84994,
+  "source": "OS Open Names"
+ },
+ "Blackford": {
+  "lat": 51.22326,
+  "lon": -2.84165,
+  "source": "OS Open Names"
+ },
+ "Stoke Sub Hamdon": {
+  "lat": 50.95332,
+  "lon": -2.75069,
+  "source": "OS Open Names"
+ },
+ "West Chinnock": {
+  "lat": 50.91822,
+  "lon": -2.75851,
+  "source": "OS Open Names"
+ },
+ "Farleigh Hungerford": {
+  "lat": 51.31419,
+  "lon": -2.28829,
+  "source": "OS Open Names"
+ },
+ "Coley": {
+  "lat": 51.29794,
+  "lon": -2.60001,
+  "source": "OS Open Names"
+ },
+ "Hinton Blewett": {
+  "lat": 51.30876,
+  "lon": -2.58665,
+  "source": "OS Open Names"
+ },
+ "Wigborough": {
+  "lat": 50.93339,
+  "lon": -2.79068,
+  "source": "OS Open Names"
+ },
+ "Yeabridge": {
+  "lat": 50.93976,
+  "lon": -2.79882,
+  "source": "OS Open Names"
+ },
+ "Norton Sub Hamdon": {
+  "lat": 50.94095,
+  "lon": -2.75641,
+  "source": "OS Open Names"
+ },
+ "Tintinhull": {
+  "lat": 50.97498,
+  "lon": -2.71343,
+  "source": "OS Open Names"
+ },
+ "Wookey Hole": {
+  "lat": 51.22377,
+  "lon": -2.67043,
+  "source": "OS Open Names"
+ },
+ "Milton Clevedon": {
+  "lat": 51.13597,
+  "lon": -2.48267,
+  "source": "OS Open Names"
+ },
+ "West Lambrook": {
+  "lat": 50.96427,
+  "lon": -2.83488,
+  "source": "OS Open Names"
+ },
+ "Shepton Beauchamp": {
+  "lat": 50.95125,
+  "lon": -2.85196,
+  "source": "OS Open Names"
+ },
+ "Bratton": {
+  "lat": 51.20432,
+  "lon": -3.50903,
+  "source": "OS Open Names"
+ },
+ "Brockley": {
+  "lat": 51.3999,
+  "lon": -2.76127,
+  "source": "OS Open Names"
+ },
+ "Leigh upon Mendip": {
+  "lat": 51.2237,
+  "lon": -2.4465,
+  "source": "OS Open Names"
+ },
+ "Chantry": {
+  "lat": 51.22041,
+  "lon": -2.40825,
+  "source": "OS Open Names"
+ },
+ "Edington": {
+  "lat": 51.15399,
+  "lon": -2.87713,
+  "source": "OS Open Names"
+ },
+ "Catcott": {
+  "lat": 51.14949,
+  "lon": -2.86633,
+  "source": "OS Open Names"
+ },
+ "Chilton Polden": {
+  "lat": 51.15591,
+  "lon": -2.89606,
+  "source": "OS Open Names"
+ },
+ "Cossington": {
+  "lat": 51.15934,
+  "lon": -2.91716,
+  "source": "OS Open Names"
+ },
+ "Aldwick": {
+  "lat": 51.34579,
+  "lon": -2.72835,
+  "source": "OS Open Names"
+ },
+ "Yarlington": {
+  "lat": 51.06133,
+  "lon": -2.49364,
+  "source": "OS Open Names"
+ },
+ "Combe Hay": {
+  "lat": 51.33805,
+  "lon": -2.38213,
+  "source": "OS Open Names"
+ },
+ "Twinhoe": {
+  "lat": 51.33388,
+  "lon": -2.36193,
+  "source": "OS Open Names"
+ },
+ "Timsbury": {
+  "lat": 51.32648,
+  "lon": -2.4763,
+  "source": "OS Open Names"
+ },
+ "Tunley": {
+  "lat": 51.33287,
+  "lon": -2.44225,
+  "source": "OS Open Names"
+ },
+ "Cotley": {
+  "lat": 50.85597,
+  "lon": -2.99657,
+  "source": "OpenStreetMap"
  }
 }
