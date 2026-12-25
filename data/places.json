@@ -2237,5 +2237,45 @@
   "lat": 51.40418,
   "lon": -2.45675,
   "source": "Ordnance Survey Open Names"
+ },
+ "Durston Station": {
+  "lat": 51.049,
+  "lon": -2.99021,
+  "source": "OpenStreetMap"
+ },
+ "Hedging": {
+  "lat": 51.05935,
+  "lon": -3.00053,
+  "source": "Ordnance Survey Open Names"
+ },
+ "West Newton": {
+  "lat": 51.05761,
+  "lon": -3.0174,
+  "source": "Ordnance Survey Open Names"
+ },
+ "North Newton": {
+  "lat": 51.07405,
+  "lon": -3.00212,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Barnstaple": {
+  "lat": 51.08108,
+  "lon": -4.05838,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stapley": {
+  "lat": 50.91627,
+  "lon": -3.15617,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Churchstanton School": {
+  "lat": 50.91298,
+  "lon": -3.14942,
+  "source": "OpenStreetMap"
+ },
+ "Knowle Moor": {
+  "lat": 51.21562,
+  "lon": -2.739,
+  "source": "OpenStreetMap"
  }
 }
