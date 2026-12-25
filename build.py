@@ -18,6 +18,15 @@ SURE = {"exact": "A mapped junction or a grid reference confirms the spot.",
         "medium": "Worked out from the arms and matched to a likely junction.",
         "low": "Worked out from the arms alone, or from a single place name.",
         "unknown": "Nothing in the photo says where it is."}
+# The condition codes in section 3.6 of the 2017 handbook. A post can have several.
+CODES = {"A": ("No defects", "Intact, clean and well painted."),
+         "B": ("Dirty", "Dirt or algae that needs cleaning off."),
+         "C": ("Overgrown", "Hidden or being covered by a hedge or other plants, so it needs a trim."),
+         "D": ("Worn paint", "Loose or flaking paint, or light rust. Needs repainting."),
+         "E": ("Heavy rust", "Deep rust. Parts may need treating in a workshop."),
+         "F": ("Broken or missing parts", "Something needs repairing or replacing."),
+         "G": ("Leaning", "The post needs setting upright. The handbook keeps this code for a dangerous lean, which a photo cannot settle.")}
+HANDBOOK = "https://comptondando-pc.gov.uk/wp-content/uploads/2022/01/2017.09.18-Fingerpost-Handbook-pdf-Somerset-Edition-Version-4-PART-1.pdf"
 KINDS = {"council", "private", "other"}
 esc = lambda s: html.escape(str(s))
 
@@ -40,6 +49,9 @@ def check(posts, places, photos):
         ids.add(i)
         if r["condition"]["grade"] not in GRADES:
             bad.append(f"{i}: unknown condition {r['condition']['grade']}")
+        codes = r["condition"]["codes"]
+        if set(codes) - set(CODES) or ("A" in codes and len(codes) > 1):
+            bad.append(f"{i}: condition codes must be letters from A to G, with A only on its own")
         if l["confidence"] not in SURE:
             bad.append(f"{i}: unknown confidence {l['confidence']}")
         if r["kind"] not in KINDS:
@@ -99,7 +111,7 @@ def page(title, body, desc, root="", data=None):
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="stylesheet" href="{root}leaflet/leaflet.css"><link rel="stylesheet" href="{root}style.css"></head><body>
-<header><div class="wrap">{site}<nav aria-label="Main"><a href="{root}index.html">Map and list</a><a href="{root}about.html">About</a></nav></div></header>
+<header><div class="wrap">{site}<nav aria-label="Main"><a href="{root}index.html">Map and list</a><a href="{root}handbook.html">Looking after posts</a><a href="{root}about.html">About</a></nav></div></header>
 {body}
 <footer><div class="wrap"><p>Recorded from photos shared in a <a href="{GROUP}">Facebook group</a>, with the group owner's agreement.</p>
 <p>Map and most place positions © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p></div></footer>
@@ -112,7 +124,11 @@ def link(r):
 
 def pin(r, url=None):
     l = r["location"]
-    return {"id": r["id"].lower(), "name": r["name"], "lat": l["lat"], "lon": l["lon"], "radius": l["radius_m"], "grade": r["condition"]["grade"], "url": url}
+    return {"id": r["id"].lower(), "name": r["name"], "lat": l["lat"], "lon": l["lon"], "radius": l["radius_m"], "grade": r["condition"]["grade"], "status": r.get("status"), "url": url}
+
+
+def needs(r):
+    return ", ".join(CODES[k][0] if n == 0 else CODES[k][0].lower() for n, k in enumerate(k for k in r["condition"]["codes"] if k != "A"))
 
 
 def where(l):
@@ -126,18 +142,20 @@ def index(posts, places, photos):
     rows = ""
     for r in posts:
         g, l = r["condition"]["grade"], r["location"]
-        words = [r["id"], r["name"], r["area"], r["condition"]["notes"]] + [w for a in r["arms"] for d in a["destinations"] for w in (d["text"], d["place"] or "")]
+        words = [r["id"], r["name"], r["area"], r["condition"]["notes"], needs(r)] + [w for a in r["arms"] for d in a["destinations"] for w in (d["text"], d["place"] or "")]
         pic = next((f'<img src="photos/{esc(p["photo"])}" alt="" loading="lazy">' for p in photos if p["post"] == r["id"]), "")
-        tag = {"historic": "Old photo. ", "current": ""}[r["era"]] + ("Private sign. " if r["kind"] == "private" else "")
-        rows += (f'<li id="{r["id"].lower()}" data-grade="{g}" data-sure="{l["confidence"]}" data-text="{esc(" ".join(words).lower())}">'
-                 f'<div class="pic">{pic}</div><div><h2><a href="{link(r)}">{esc(r["name"])}</a></h2><p><span class="g {g}">{g.capitalize()}</span></p><p>{tag}{where(l)}</p></div>'
+        tag = {"historic": "Old photo. ", "current": ""}[r["era"]] + ("Private sign. " if r["kind"] == "private" else "") + (f'<b>{esc(r["status"])}.</b> ' if r.get("status") else "")
+        rows += (f'<li id="{r["id"].lower()}" data-grade="{g}" data-codes="{"".join(r["condition"]["codes"])}" data-sure="{l["confidence"]}" data-text="{esc(" ".join(words).lower())}">'
+                 f'<div class="pic">{pic}</div><div><h2><a href="{link(r)}">{esc(r["name"])}</a></h2><p><span class="g {g}">{g.capitalize()}</span></p>{f"<p>{needs(r)}</p>" if needs(r) else ""}<p>{tag}{where(l)}</p></div>'
                  f'<div class="arms">{"".join(map(arm, r["arms"]))}</div></li>\n')
     count = lambda key, k: sum(key(r) == k for r in posts)
     opts = lambda names, key: "".join(f'<option value="{k}">{k.capitalize()} ({count(key, k)})</option>' for k in names)
+    codes = "".join(f'<option value="{k}">{v[0]} ({sum(k in r["condition"]["codes"] for r in posts)})</option>' for k, v in CODES.items())
     body = f"""<div id="map" role="region" aria-label="Map of fingerposts"></div>
-<main class="wrap"><p class="lead">{len(posts)} of Somerset's old cast iron road signs: where they stand, what their arms say and what state they are in. Each shaded circle shows the area a post should be in.</p>
+<main class="wrap"><p class="lead">{len(posts)} of Somerset's old cast iron road signs: where they stand, what their arms say and what state they are in. Each shaded circle shows the area a post should be in. The council estimated in 2017 that about 2,000 survive in the historic county, so there are plenty left to find.</p>
 <form id="f" hidden><label class="w">Search for a place<input id="q" type="search" autocomplete="off"></label>
 <label>Condition<select id="c"><option value="">Any condition</option>{opts(GRADES, lambda r: r["condition"]["grade"])}</select></label>
+<label>Problem<select id="p"><option value="">Any problem</option>{codes}</select></label>
 <label>Location confidence<select id="l"><option value="">Any confidence</option>{opts(SURE, lambda r: r["location"]["confidence"])}</select></label></form>
 <p class="count" id="n" role="status">{len(posts)} posts.</p><ul class="posts">{rows}</ul></main>"""
     used = {d["place"] for r in posts for a in r["arms"] for d in a["destinations"] if d["place"]}
@@ -166,10 +184,11 @@ def post(r, places, photos):
                 f'<a href="https://www.openstreetmap.org/?mlat={l["lat"]}&amp;mlon={l["lon"]}#map=15/{l["lat"]}/{l["lon"]}">OpenStreetMap</a>'
                 f'<a href="https://www.google.com/maps/search/?api=1&amp;query={at}">Google Maps</a></div>')
     ref = f'<p><a href="{esc(r["reference"])}">Historic environment record</a></p>' if r.get("reference") else ""
+    status = f'<p class="away">{esc(r["status"])}. The post is not standing at the moment.</p>' if r.get("status") else ""
     kind = "<p>This is a private sign, not one put up by the council.</p>" if r["kind"] == "private" else ""
     body = f"""<main class="wrap small"><div class="post"><div>{figs or drawing}</div><div>
 <h1>{esc(r["name"])}</h1><p class="note">Record {r["id"]}, added {r["added"]}</p>{kind}
-<h2>Condition</h2><p><span class="g {c["grade"]}">{c["grade"].capitalize()}</span></p><p>{esc(c["notes"])}</p>
+{status}<h2>Condition</h2><p><span class="g {c["grade"]}">{c["grade"].capitalize()}</span></p><p>{esc(c["notes"])}</p>{f'<p>{needs(r)}. <a href="../handbook.html#codes">What this means</a></p>' if needs(r) else ""}
 <h2>Location</h2><p><b>{where(l)}.</b> {esc(l["method"])}</p>{ref}{maps}
 <h2>Know this post?</h2><p>A correction to the wording, place, condition or photo credit helps. <a href="{esc(issue)}">Send a correction on GitHub</a> or comment in the <a href="{GROUP}">Facebook group</a>.</p>
 </div></div></main>"""
@@ -187,19 +206,38 @@ def about(posts):
 <h2>How the locations are worked out</h2><p>Most photos do not say where they were taken, but the arms do. The places and miles on them narrow a post down to a small area, and road numbers, street signs and name plates often settle the junction. Few posts have been checked on the ground, so treat each pin as an estimate.</p>
 <p>The post at <a href="posts/som-0088.html">Sminhays Corner</a> carries its own grid reference, which gave us a test. Its arms alone put it 3.7 km away, inside the 4 km circle we would have drawn for it. A large circle means just that: the post could be anywhere in it.</p>{li(SURE)}
 <h2>How condition is judged</h2><p>Each grade comes from the photos alone, so it describes the post on the day the photo was taken.</p>{li(GRADES)}
+<p>Each post is also marked with the <a href="handbook.html#codes">problems it has</a>, using the council's own codes.</p>
 <h2 id="photos">Photos and credits</h2><p>Photos belong to the people who took them and were shared in the group. The photographer is named where we know who it was, and the group is credited otherwise. Number plates are blurred.</p>
 <p>If a photo is yours, you can ask for your name to be added or for the photo to be taken down. Comment in the <a href="{GROUP}">group</a> or <a href="{REPO}/issues/new?title=Photo">tell us on GitHub</a>, and give the record number.</p>
 <h2>Use the data</h2><p>Download the records as a <a href="fingerposts.csv">spreadsheet (CSV)</a> or as <a href="fingerposts.json">JSON</a>.</p></div></main>"""
     return page("About, Somerset fingerposts", body, "How these fingerpost records are made, and how photos are credited.")
 
 
+def handbook(posts):
+    name = {r["id"]: r["name"] for r in posts}
+    to = lambda i, t: f'<a href="posts/{i.lower()}.html">{t}</a>' if i in name else t
+    codes = "".join(f"<li><b>{k}, {v[0].lower()}:</b> {v[1]}</li>" for k, v in CODES.items())
+    body = f"""<main class="wrap"><div class="text"><h1>Looking after fingerposts</h1>
+<p>In 2017 Somerset County Council and the South West Heritage Trust published a guide to surveying, cleaning, painting and repairing the county's fingerposts. Its full title is Somerset Traditional Fingerposts: Maintenance, Repair &amp; Restoration Handbook, Version 4, September 2017.</p>
+<p><a href="{HANDBOOK}">Read the handbook (PDF, 57 pages)</a></p><p class="note">This copy is on Compton Dando Parish Council's website.</p>
+<p class="away">The handbook is from 2017. Somerset Council replaced the county council in 2023, so contacts, forms and procedures may have changed.</p>
+<h2>Before you touch a post</h2><p>The posts belong to the highway authority. The handbook says any work, even cleaning or painting, has to be agreed with the council first, and that hedges need the landowner's permission. It also covers how to work safely near traffic. Ask your parish council or Somerset Council what applies now. Posts in North Somerset or Bath and North East Somerset come under those councils.</p>
+<h2 id="codes">Condition codes</h2><p>The handbook sorts condition into seven codes, and a post can have more than one. We use them here, judged from photos alone, so they are provisional.</p><ul>{codes}</ul>
+<h2>What the paint can tell you</h2><p>The colours changed with national rules, so old paint can hint at a post's age.</p>
+<ul><li><b>1921 to 1933:</b> white all over with black lettering.</li><li><b>1933 to 1964:</b> black and white bands on the post.</li><li><b>1964 to the early 2000s:</b> a grey post with white arms.</li><li><b>Recent repaints:</b> a very dark grey post with white arms.</li></ul>
+<p>A few posts are painted red. The handbook says nobody is sure why, and pictures one near Wambrook and one near Triscombe. Those are probably our {to("SOM-0066", "red post near Wambrook")} and {to("SOM-0110", "Red Post")}.</p>
+<h2>Who made them</h2><p>The Sheldon foundry in Wells made most of the posts that survive, in the years after the Second World War. You can read its name on the column at {to("SOM-0089", "West Buckland")}.</p>
+<h2>How many are left</h2><p>The handbook estimates about 2,000 in the historic county, from guide posts marked on Ordnance Survey maps. About 1,700 of those are in the area Somerset Council covers. This site has {len(posts)} records so far.</p></div></main>"""
+    return page("Looking after fingerposts, Somerset fingerposts", body, "The 2017 Somerset fingerpost handbook, its condition codes and what paint colours say about a post's age.")
+
+
 def table(posts):
     f = io.StringIO()
     w = csv.writer(f)
-    w.writerow("id name area lat lon accuracy_m confidence condition condition_notes arms kind era added".split())
+    w.writerow("id name area lat lon accuracy_m confidence condition condition_codes condition_notes arms kind era status added".split())
     for r in posts:
         l, c = r["location"], r["condition"]
-        w.writerow([r["id"], r["name"], r["area"], l["lat"], l["lon"], l["radius_m"], l["confidence"], c["grade"], c["notes"], arms_text(r), r["kind"], r["era"], r["added"]])
+        w.writerow([r["id"], r["name"], r["area"], l["lat"], l["lon"], l["radius_m"], l["confidence"], c["grade"], "".join(c["codes"]), c["notes"], arms_text(r), r["kind"], r["era"], r.get("status", ""), r["added"]])
     return f.getvalue()
 
 
@@ -215,6 +253,7 @@ def main():
     (OUT / "posts").mkdir()
     write = lambda n, s: (OUT / n).write_text(s, encoding="utf-8")
     write("index.html", index(posts, places, photos))
+    write("handbook.html", handbook(posts))
     write("about.html", about(posts))
     for r in posts:
         write(link(r), post(r, places, photos))

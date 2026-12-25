@@ -37,15 +37,16 @@ const draw = posts => {
       const a = document.createElement('a'), d = document.createElement('div');
       a.href = p.url; a.textContent = p.name;
       d.append(a, document.createElement('br'), 'Condition: ' + p.grade);
+      if (p.status) d.append(document.createElement('br'), p.status);
       m.bindPopup(d);
     }
   });
 };
 const show = () => {
-  const q = $('q').value.trim().toLowerCase(), c = $('c').value, l = $('l').value;
+  const q = $('q').value.trim().toLowerCase(), c = $('c').value, l = $('l').value, k = $('p').value;
   const on = new Set();
   items.forEach(li => {
-    const ok = (!c || li.dataset.grade === c) && (!l || li.dataset.sure === l) && li.dataset.text.includes(q);
+    const ok = (!c || li.dataset.grade === c) && (!l || li.dataset.sure === l) && li.dataset.codes.includes(k) && li.dataset.text.includes(q);
     li.hidden = !ok;
     if (ok) on.add(li.id);
   });
@@ -58,7 +59,7 @@ const show = () => {
 if ($('f')) {
   $('f').hidden = false;
   $('f').addEventListener('submit', e => e.preventDefault());
-  ['q', 'c', 'l'].forEach(i => $(i).addEventListener('input', show));
+  ['q', 'c', 'p', 'l'].forEach(i => $(i).addEventListener('input', show));
   show();
 } else draw(D.posts);
 })();

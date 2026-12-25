@@ -1253,5 +1253,109 @@
   "lat": 51.06141,
   "lon": -3.58594,
   "source": "OpenStreetMap"
+ },
+ "Staplegrove": {
+  "lat": 51.03278,
+  "lon": -3.12211,
+  "source": "OS Open Names"
+ },
+ "Puriton": {
+  "lat": 51.16931,
+  "lon": -2.9731,
+  "source": "OS Open Names"
+ },
+ "Wheathill": {
+  "lat": 51.07468,
+  "lon": -2.59756,
+  "source": "OS Open Names"
+ },
+ "Oldways End": {
+  "lat": 51.01281,
+  "lon": -3.61462,
+  "source": "OS Open Names"
+ },
+ "Molland": {
+  "lat": 51.04255,
+  "lon": -3.70754,
+  "source": "OS Open Names"
+ },
+ "Winsford": {
+  "lat": 51.10323,
+  "lon": -3.56512,
+  "source": "OS Open Names"
+ },
+ "Porlock": {
+  "lat": 51.20859,
+  "lon": -3.59598,
+  "source": "OS Open Names"
+ },
+ "Luccombe": {
+  "lat": 51.18949,
+  "lon": -3.55911,
+  "source": "OS Open Names"
+ },
+ "Horner": {
+  "lat": 51.1987,
+  "lon": -3.57912,
+  "source": "OS Open Names"
+ },
+ "Simonsbath": {
+  "lat": 51.14013,
+  "lon": -3.75326,
+  "source": "OS Open Names"
+ },
+ "Withypool": {
+  "lat": 51.10583,
+  "lon": -3.65213,
+  "source": "OS Open Names"
+ },
+ "Withiel Florey": {
+  "lat": 51.09062,
+  "lon": -3.44813,
+  "source": "OS Open Names"
+ },
+ "Edgeborough": {
+  "lat": 51.04715,
+  "lon": -3.13372,
+  "source": "OpenStreetMap"
+ },
+ "Stoke Pero": {
+  "lat": 51.17985,
+  "lon": -3.60602,
+  "source": "OpenStreetMap"
+ },
+ "Tolland": {
+  "lat": 51.08141,
+  "lon": -3.28358,
+  "source": "OS Open Names"
+ },
+ "Brompton Regis": {
+  "lat": 51.07356,
+  "lon": -3.4983,
+  "source": "OS Open Names"
+ },
+ "Thorne St Margaret": {
+  "lat": 50.98215,
+  "lon": -3.28494
+ },
+ "Holywell Lake": {
+  "lat": 50.97435,
+  "lon": -3.2744
+ },
+ "Clatworthy": {
+  "lat": 51.06936,
+  "lon": -3.35368
+ },
+ "Brompton Ralph": {
+  "lat": 51.08272,
+  "lon": -3.3072
+ },
+ "Pinksmoor": {
+  "lat": 50.96984,
+  "lon": -3.27086
+ },
+ "Ford (near Wiveliscombe)": {
+  "lat": 51.05193,
+  "lon": -3.29462
  }
 }

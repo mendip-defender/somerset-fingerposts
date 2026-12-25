@@ -29,7 +29,7 @@ Google Street View images belong to Google, so do not add them.
 
 ## Records
 
-`location.confidence` and `condition.grade` use the words explained on the site's About page. `miles` is null when the arm gives no distance or it could not be read, and `legible` is false when the wording or distance is uncertain. `text` keeps the sign's own spelling, and `place` is the modern name in `places.json`. `kind` is council, private or other. `era` is historic when only an old photo is known.
+`location.confidence` and `condition.grade` use the words explained on the site's About page. `condition.codes` holds the letters A to G from the council's 2017 handbook, listed at the top of `build.py`. C means overgrown, and A goes on its own. `miles` is null when the arm gives no distance or it could not be read, and `legible` is false when the wording or distance is uncertain. `text` keeps the sign's own spelling, and `place` is the modern name in `places.json`. `kind` is council, private or other. `era` is historic when only an old photo is known. `status` is optional and shows as a notice, for example when a post is away for repair. Delete it when the post is back.
 
 ## Turn the website on
 
