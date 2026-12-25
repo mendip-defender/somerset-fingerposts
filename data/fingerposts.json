@@ -5306,9 +5306,9 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Looks sound from a distance.",
+   "notes": "Sound paint and clear lettering, with the cap in place. A shrub has grown up to one arm. Two thin dark lines cross the Stembridge arm and may be cable ties or wire. Brown tourist signs are fixed to the column.",
    "codes": [
-    "A"
+    "C"
    ]
   },
   "arms": [
@@ -5332,9 +5332,9 @@
      },
      {
       "text": "LANGPORT",
-      "miles": null,
+      "miles": 4.25,
       "place": "Langport",
-      "legible": false
+      "legible": true
      }
     ]
    }
@@ -5357,9 +5357,10 @@
   },
   "condition": {
    "grade": "good",
-   "notes": "Clean paint and clear lettering.",
+   "notes": "Clean arms and clear lettering, with a little rust at the collar and worn paint on the column.",
    "codes": [
-    "A"
+    "D",
+    "E"
    ]
   },
   "arms": [
@@ -13080,11 +13081,11 @@
   "name": "East Lambrook",
   "area": "Kingsbury Episcopi",
   "location": {
-   "lat": 50.96827,
-   "lon": -2.81001,
-   "radius_m": 200,
+   "lat": 50.96873,
+   "lon": -2.80891,
+   "radius_m": 80,
    "confidence": "high",
-   "method": "The caption gives East Lambrook, and the miles fit the junction there."
+   "method": "The caption gives East Lambrook, and the miles fit the junction of Hawthorn Hill and Southay."
   },
   "condition": {
    "grade": "fair",
@@ -21383,6 +21384,171 @@
       "text": "GREINTON",
       "miles": 1.25,
       "place": "Greinton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0330",
+  "name": "Pedwell Hill and Pedwell Lane, Pedwell",
+  "area": "Pedwell",
+  "location": {
+   "lat": 51.12761,
+   "lon": -2.82414,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "No place was given. The arms and miles fit the junction of Pedwell Hill and Pedwell Lane."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D",
+    "E"
+   ],
+   "notes": "The lettering is clear, but there is rust at the collars and paint is flaking off the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ASHCOTT",
+      "miles": 0.75,
+      "place": "Ashcott",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LANGPORT",
+      "miles": 7,
+      "place": "Langport",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 17,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SHAPWICK",
+      "miles": 1,
+      "place": "Shapwick",
+      "legible": true
+     },
+     {
+      "text": "BRIDGWATER",
+      "miles": 9.25,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0331",
+  "name": "Towns End, East Lambrook",
+  "area": "East Lambrook",
+  "location": {
+   "lat": 50.96801,
+   "lon": -2.81176,
+   "radius_m": 120,
+   "confidence": "high",
+   "method": "The photographer was walking near Martock. The two arms and the miles fit the junction of Owl Street and Silver Street."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "B"
+   ],
+   "notes": "Clear lettering and sound paint, with a little dirt on the cap and arms. A brown cider mill sign is fixed to the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WEST LAMBROOK",
+      "miles": 1,
+      "place": "West Lambrook",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SOUTH PETHERTON",
+      "miles": 2,
+      "place": "South Petherton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0332",
+  "name": "Gawbridge Bow, west of Martock",
+  "area": "Martock",
+  "location": {
+   "lat": 50.9759,
+   "lon": -2.79362,
+   "radius_m": 800,
+   "confidence": "medium",
+   "method": "The photographer was walking near Martock. This is our best guess, as the arms fit the road between Martock and Shepton Beauchamp, though the miles would fit a little further west."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "F"
+   ],
+   "notes": "Two modern arms on a plain metal pole, with no cap. They are dirty, but the lettering is clear. Martock has no distance."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "MARTOCK",
+      "miles": null,
+      "place": "Martock",
+      "legible": true
+     },
+     {
+      "text": "YEOVIL",
+      "miles": 8,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SHEPTON BEAUCHAMP",
+      "miles": 2.75,
+      "place": "Shepton Beauchamp",
       "legible": true
      }
     ]
