@@ -2492,5 +2492,65 @@
   "lat": 51.07312,
   "lon": -3.21535,
   "source": "Ordnance Survey Open Names"
+ },
+ "Stoke St Gregory": {
+  "lat": 51.04029,
+  "lon": -2.93175,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Woodhill": {
+  "lat": 51.04232,
+  "lon": -2.92264,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stathe": {
+  "lat": 51.05768,
+  "lon": -2.89333,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Walton (near Street)": {
+  "lat": 51.12374,
+  "lon": -2.77188,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Clifton": {
+  "lat": 51.46183,
+  "lon": -2.61637,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Failand": {
+  "lat": 51.44206,
+  "lon": -2.69063,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Abbots Leigh": {
+  "lat": 51.46071,
+  "lon": -2.6664,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Heath House": {
+  "lat": 51.21404,
+  "lon": -2.83498,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Sand (near Wedmore)": {
+  "lat": 51.216,
+  "lon": -2.81317,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Mudgley": {
+  "lat": 51.2088,
+  "lon": -2.79811,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Henton (near Wookey)": {
+  "lat": 51.20544,
+  "lon": -2.72573,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Flax Bourton": {
+  "lat": 51.42237,
+  "lon": -2.70574,
+  "source": "Ordnance Survey Open Names"
  }
 }

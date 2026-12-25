@@ -4827,14 +4827,14 @@
  },
  {
   "id": "SOM-0076",
-  "name": "Wookey turn, B3139",
+  "name": "Preywater Road, B3139, Wookey",
   "area": "Wookey",
   "location": {
-   "lat": 51.20638,
-   "lon": -2.69517,
-   "radius_m": 500,
-   "confidence": "medium",
-   "method": "The distances and the B3139 fit the Wookey turn."
+   "lat": 51.20659,
+   "lon": -2.69353,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The distances are a quarter of a mile shorter than on the post by the Burcott Inn, which fits the next turn for Wookey, at Preywater Road."
   },
   "condition": {
    "grade": "good",
@@ -4890,13 +4890,13 @@
     "destinations": [
      {
       "text": "WEDMORE",
-      "miles": 6.5,
+      "miles": 6.25,
       "place": "Wedmore",
       "legible": true
      },
      {
       "text": "BURNHAM ON SEA",
-      "miles": 14.5,
+      "miles": 14.75,
       "place": null,
       "legible": true
      }
@@ -22432,7 +22432,7 @@
   "condition": {
    "grade": "unknown",
    "codes": [],
-   "notes": "Known here from a photo that the caption dates to the mid to late 1970s, so we have not judged the condition. The picture is not shown because we do not have the owner's permission."
+   "notes": "Known here from a photo that the caption dates to the mid to late 1970s. It does not show what the post is like now, so we have not judged the condition."
   },
   "arms": [
    {
@@ -22496,6 +22496,598 @@
   ],
   "kind": "council",
   "era": "historic",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0347",
+  "name": "Slough Lane and Willey Road, Stoke St Gregory",
+  "area": "Stoke St Gregory",
+  "location": {
+   "lat": 51.04342,
+   "lon": -2.93491,
+   "radius_m": 120,
+   "confidence": "high",
+   "method": "No place was given. The arms and miles fit the junction north of Stoke St Gregory where Willey Road leaves for the village."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "Brambles have buried most of the post and hide part of two arms. The cap is in place, but there is rust and worn paint on the arms. The distances for Stathe, North Curry and Taunton cannot be read."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "STOKE ST GREGORY",
+      "miles": 0.5,
+      "place": "Stoke St Gregory",
+      "legible": false
+     },
+     {
+      "text": "WOOD HILL",
+      "miles": 1,
+      "place": "Woodhill",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STATHE",
+      "miles": null,
+      "place": "Stathe",
+      "legible": false
+     },
+     {
+      "text": "LANGPORT",
+      "miles": 5,
+      "place": "Langport",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NORTH CURRY",
+      "miles": null,
+      "place": "North Curry",
+      "legible": false
+     },
+     {
+      "text": "TAUNTON",
+      "miles": null,
+      "place": "Taunton",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0348",
+  "name": "Stowey Road and Stowey Lane, near Fivehead",
+  "area": "Fivehead",
+  "location": {
+   "lat": 50.99631,
+   "lon": -2.93573,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The caption says it is on the road from Hatch Beauchamp to Fivehead, at the last junction before the A378. The arms fit the turn into Stowey Lane."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with a little rust where the arms join. The column has black and white bands."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FIVEHEAD",
+      "miles": 1,
+      "place": "Fivehead",
+      "legible": true
+     },
+     {
+      "text": "LANGPORT",
+      "miles": 5.5,
+      "place": "Langport",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CURRY MALLET",
+      "miles": 1.5,
+      "place": "Curry Mallet",
+      "legible": true
+     },
+     {
+      "text": "BEERCROCOMBE",
+      "miles": 2.5,
+      "place": "Beercrocombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HATCH",
+      "miles": 3,
+      "place": "Hatch Beauchamp",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0349",
+  "name": "Berhill and Bramble Hill, near Ashcott",
+  "area": "Walton",
+  "location": {
+   "lat": 51.11603,
+   "lon": -2.77943,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The caption gives the junction of Berhill and Bramble Hill."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D",
+    "F"
+   ],
+   "notes": "The lettering is clear, but there is rust on the cap and collars. A bare plate below the cap may be where a fourth arm was. Any fractions for Somerton and Langport are hidden by the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SOMERTON",
+      "miles": 6,
+      "place": "Somerton",
+      "legible": false
+     },
+     {
+      "text": "LANGPORT",
+      "miles": 11,
+      "place": "Langport",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "IVYTHORN",
+      "miles": 0.75,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WALTON",
+      "miles": 1,
+      "place": "Walton (near Street)",
+      "legible": true
+     },
+     {
+      "text": "STREET",
+      "miles": 2.5,
+      "place": "Street",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0350",
+  "name": "B3130 and B3129, Belmont Hill, Flax Bourton",
+  "area": "Flax Bourton",
+  "location": {
+   "lat": 51.42693,
+   "lon": -2.70122,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The B3130 and B3129 plates and the arms fit the crossroads at the foot of Belmont Hill."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "B",
+    "E",
+    "F"
+   ],
+   "notes": "The cap is missing. The arms are very dirty and the column is badly rusted, so much of the lettering is hard to read. One arm is almost black."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FLAX BOURTON",
+      "miles": 1,
+      "place": "Flax Bourton",
+      "legible": false
+     },
+     {
+      "text": "…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NAILSEA",
+      "miles": 2,
+      "place": "Nailsea",
+      "legible": false
+     },
+     {
+      "text": "CLEVEDON",
+      "miles": 6,
+      "place": "Clevedon",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BRISTOL",
+      "miles": null,
+      "place": "Bristol",
+      "legible": false
+     },
+     {
+      "text": "LONG ASHTON",
+      "miles": null,
+      "place": "Long Ashton",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CLIFTON",
+      "miles": null,
+      "place": "Clifton",
+      "legible": false
+     },
+     {
+      "text": "…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FAILAND",
+      "miles": 2,
+      "place": "Failand",
+      "legible": false
+     },
+     {
+      "text": "ABBOTS LEIGH",
+      "miles": 4,
+      "place": "Abbots Leigh",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0351",
+  "name": "Wells Way and Sexey's Road, Blackford",
+  "area": "Blackford",
+  "location": {
+   "lat": 51.22326,
+   "lon": -2.8417,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The Wells Way name plate, the B3139 plates and the miles fit the crossroads by the school in Blackford."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place and a little rust at one collar. Some of the smaller distances cannot be read in this photo."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WEDMORE",
+      "miles": 1.25,
+      "place": "Wedmore",
+      "legible": false
+     },
+     {
+      "text": "WELLS",
+      "miles": null,
+      "place": "Wells",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHAPEL ALLERTON",
+      "miles": 2.25,
+      "place": "Chapel Allerton",
+      "legible": false
+     },
+     {
+      "text": "WEARE",
+      "miles": 3.25,
+      "place": "Weare",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HEATH HOUSE",
+      "miles": null,
+      "place": "Heath House",
+      "legible": false
+     },
+     {
+      "text": "SAND",
+      "miles": null,
+      "place": "Sand (near Wedmore)",
+      "legible": false
+     },
+     {
+      "text": "MUDGLEY",
+      "miles": null,
+      "place": "Mudgley",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MARK",
+      "miles": 2,
+      "place": "Mark",
+      "legible": true
+     },
+     {
+      "text": "HIGHBRIDGE",
+      "miles": 6.25,
+      "place": "Highbridge",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BURNHAM ON SEA",
+      "miles": 8.75,
+      "place": "Burnham-on-Sea",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0352",
+  "name": "Vicarage Road, B3139, Wookey",
+  "area": "Wookey",
+  "location": {
+   "lat": 51.20768,
+   "lon": -2.68737,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The caption says it is near the Burcott Inn, and the arms fit the turn into Vicarage Road."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place and a little rust on the Wells arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WELLS",
+      "miles": 2,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WOOKEY",
+      "miles": null,
+      "place": "Wookey",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "YARLEY",
+      "miles": 1.25,
+      "place": "Yarley",
+      "legible": true
+     },
+     {
+      "text": "HENTON",
+      "miles": 1.75,
+      "place": "Henton (near Wookey)",
+      "legible": true
+     },
+     {
+      "text": "BLEADNEY",
+      "miles": 2.25,
+      "place": "Bleadney",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEDMORE",
+      "miles": 6.25,
+      "place": "Wedmore",
+      "legible": true
+     },
+     {
+      "text": "BURNHAM-ON-SEA",
+      "miles": 15,
+      "place": "Burnham-on-Sea",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0353",
+  "name": "Ridgeway and Station Road, Ashcott",
+  "area": "Ashcott",
+  "location": {
+   "lat": 51.13278,
+   "lon": -2.80671,
+   "radius_m": 200,
+   "confidence": "medium",
+   "method": "The caption says it is on the bus route between Street and Bridgwater. The Meare arm fits the junction in Ashcott where Station Road leaves for Meare."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B"
+   ],
+   "notes": "The lettering is clear, but the cap is dark with dirt or algae. The photo was taken from some way off, probably through a window, so the condition is hard to judge. A board is tied to the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "MEARE",
+      "miles": 3.25,
+      "place": "Meare",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0354",
+  "name": "A358 near Thornfalcon",
+  "area": "Thornfalcon",
+  "location": {
+   "lat": 51.0085,
+   "lon": -3.03339,
+   "radius_m": 900,
+   "confidence": "medium",
+   "method": "No place was given. The arms and miles fit a junction on the A358 between Henlade and Thornfalcon, and Thorn Lane is the best match."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "D",
+    "F"
+   ],
+   "notes": "Rust covers both arms and the cap, and a hedge has grown up round the post. The lettering can still be read. An empty clamp shows where an arm is missing. Simon Lang thinks it was a plastic arm for Thornfalcon."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CREECH ST MICHAEL",
+      "miles": 1.5,
+      "place": "Creech St Michael",
+      "legible": true
+     },
+     {
+      "text": "BRIDGWATER",
+      "miles": 9.5,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ILMINSTER",
+      "miles": 8.5,
+      "place": "Ilminster",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
   "reference": null,
   "added": "2026-12-25"
  }
