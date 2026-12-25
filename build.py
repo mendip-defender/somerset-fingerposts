@@ -237,12 +237,12 @@ def lost_and_unknown(posts, lost, photos):
     unknown = [r for r in posts if r["location"]["lat"] is None]
     places = "".join(f'<h3 id="{r["id"].lower()}">{esc(r["name"])}</h3>{figs(r["id"], "Fingerpost: " + r["name"])}<p>{esc(r["location"]["method"])}</p>'
                      f'<p>{esc(r["condition"]["notes"])} <a href="{link(r)}">See record {r["id"]}</a></p>' for r in unknown)
-    arms = "".join(f'<h3 id="{a["id"].lower()}">{esc(a["text"])}</h3>{figs(a["id"], "Fingerpost arm reading " + a["text"])}<p>{esc(a["notes"])}</p><p>{esc(a["origin"])}</p>' for a in lost)
+    arms = "".join(f'<h3 id="{a["id"].lower()}">{esc(a["text"])}</h3>{figs(a["id"], "Fingerpost arm: " + a["text"])}<p>{esc(a["notes"])}</p><p>{esc(a["origin"])}</p>' for a in lost)
     body = f"""<main class="wrap"><div class="text"><h1>Lost and unknown</h1>
 <p>Can you help place these? If you recognise a post, or know where an arm came from, comment in the <a href="{GROUP}">Facebook group</a> or <a href="{REPO}/issues/new?title=Lost+and+unknown">tell us on GitHub</a>.</p>
 <h2>Posts we can't place</h2><p>These posts are in the list but not on the map, because nothing in the photo settles where they are.</p>{places}
-<h2>Arms without a post</h2><p>These arms are no longer on a post, so they are not counted with the posts.</p>{arms}</div></main>"""
-    return page("Lost and unknown, Somerset fingerposts", body, "Somerset fingerposts we can't place, and arms that are no longer on a post.")
+<h2>Taken down or found loose</h2><p>These are not standing at the roadside, so they are not counted with the posts.</p>{arms}</div></main>"""
+    return page("Lost and unknown, Somerset fingerposts", body, "Somerset fingerposts we can't place, and arms no longer standing at the roadside.")
 
 
 def table(posts):

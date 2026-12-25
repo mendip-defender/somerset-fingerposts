@@ -2302,14 +2302,14 @@
  },
  {
   "id": "SOM-0038",
-  "name": "Holman Clavel crossroads",
+  "name": "Blagdon Hill and Churchinford Road",
   "area": "Otterford",
   "location": {
-   "lat": 50.93823,
-   "lon": -3.12648,
-   "radius_m": 800,
-   "confidence": "medium",
-   "method": "Worked out from the places and miles on the arms."
+   "lat": 50.94179,
+   "lon": -3.11514,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The arms and miles fit the crossroads at the top of Blagdon Hill, north-west of the post at Holman Clavel."
   },
   "condition": {
    "grade": "fair",
@@ -3697,21 +3697,22 @@
  },
  {
   "id": "SOM-0058",
-  "name": "Near Chapel Allerton",
+  "name": "Quab Lane, near Ashton Windmill",
   "area": "Chapel Allerton",
   "location": {
-   "lat": 51.25,
-   "lon": -2.85,
-   "radius_m": 1500,
-   "confidence": "low",
-   "method": "No miles are given. The pin is between the places named."
+   "lat": 51.24733,
+   "lon": -2.83113,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "A photographer places it near Ashton Windmill. The three arms fit the junction at the south end of Quab Lane."
   },
   "condition": {
    "grade": "fair",
-   "notes": "The paint is good, but there is a crack above the collar and some letters are damaged.",
    "codes": [
+    "C",
     "F"
-   ]
+   ],
+   "notes": "The paint is mostly sound, but there is a crack above the collar, some letters are damaged and the hedge is growing over the arms. Raised letters on the shaft read Albert Day, Mark Foundry, Mark, Somerset."
   },
   "arms": [
    {
@@ -11554,9 +11555,9 @@
   "name": "Brent Road, Berrow",
   "area": "Berrow",
   "location": {
-   "lat": 51.25848,
-   "lon": -3.00429,
-   "radius_m": 250,
+   "lat": 51.25826,
+   "lon": -3.00416,
+   "radius_m": 100,
    "confidence": "high",
    "method": "A Berrow village sign stands beside it, and the arms fit the Brent Road junction at the edge of the village."
   },
@@ -11564,9 +11565,10 @@
    "grade": "damaged",
    "codes": [
     "D",
+    "E",
     "F"
    ],
-   "notes": "The cap is missing and the banded paint on the column is worn. The lettering is clear."
+   "notes": "The cap is missing, the paint is cracked and rust is coming through the column and arms. The lettering is clear. Tim Beer says Albert Day of the Mark foundry made the post and arms."
   },
   "arms": [
    {
@@ -11591,13 +11593,13 @@
       "text": "WESTON-S-MARE",
       "miles": 9.5,
       "place": "Weston-super-Mare",
-      "legible": false
+      "legible": true
      },
      {
       "text": "LYMPSHAM",
       "miles": 4.5,
       "place": "Lympsham",
-      "legible": false
+      "legible": true
      }
     ]
    }
@@ -12020,16 +12022,12 @@
       "miles": 0.5,
       "place": "Pyleigh",
       "legible": true
-     }
-    ]
-   },
-   {
-    "destinations": [
+     },
      {
       "text": "WESTLEIGH",
       "miles": 1.25,
       "place": "Westleigh",
-      "legible": false
+      "legible": true
      }
     ]
    }
@@ -14465,6 +14463,1231 @@
       "text": "NO THROUGH ROAD",
       "miles": null,
       "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0221",
+  "name": "Tunley Road at Withyditch",
+  "area": "Dunkerton and Tunley",
+  "location": {
+   "lat": 51.33858,
+   "lon": -2.42276,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "The caption gives Dunkerton. The miles fit the turns off Tunley Road, the B3115, for Withyditch."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WITHYDITCH",
+      "miles": 0.5,
+      "place": "Withyditch",
+      "legible": true
+     },
+     {
+      "text": "CARLINGCOTT",
+      "miles": 1.5,
+      "place": "Carlingcott",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0222",
+  "name": "A367 in Dunkerton village",
+  "area": "Dunkerton and Tunley",
+  "location": {
+   "lat": 51.3334,
+   "lon": -2.4091,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The caption gives Dunkerton. The Combe Hay arm and the modern Parish hall sign fit the turns off the A367 in the village."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "D",
+    "E"
+   ],
+   "notes": "Rust is coming through the cap and arm, most of the paint has gone and ivy has buried the shaft. The number on the arm is 1, and leaves may hide a fraction."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "COMBE HAY",
+      "miles": null,
+      "place": "Combe Hay",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0223",
+  "name": "Crossways, A367 near Dunkerton",
+  "area": "Dunkerton and Tunley",
+  "location": {
+   "lat": 51.34392,
+   "lon": -2.405,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The caption gives Dunkerton. The arms and miles fit the crossroads on the A367 at Crossways."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "C",
+    "D",
+    "F"
+   ],
+   "notes": "The cap is missing, rust is coming through at the joints and the hedge hides most of the Combe Hay arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TUNLEY",
+      "miles": 2,
+      "place": "Tunley",
+      "legible": true
+     },
+     {
+      "text": "TIMSBURY",
+      "miles": 3.75,
+      "place": "Timsbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PEASEDOWN",
+      "miles": 2.25,
+      "place": "Peasedown St John",
+      "legible": true
+     },
+     {
+      "text": "RADSTOCK",
+      "miles": 4.75,
+      "place": "Radstock",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BATH",
+      "miles": 3.75,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COMBE H…",
+      "miles": null,
+      "place": "Combe Hay",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0224",
+  "name": "Stoke Bottom, near Stoke St Michael",
+  "area": "Stoke St Michael",
+  "location": {
+   "lat": 51.23188,
+   "lon": -2.49214,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The arms and miles fit the three-way junction at Stoke Bottom."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with a few chips on the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NETTLEBRIDGE",
+      "miles": 0.75,
+      "place": "Nettlebridge",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DOULTING",
+      "miles": 3.75,
+      "place": "Doulting",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HOLCOMBE",
+      "miles": 1.5,
+      "place": "Holcombe",
+      "legible": true
+     },
+     {
+      "text": "STOKE ST MICHAEL",
+      "miles": 1.5,
+      "place": "Stoke St Michael",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0225",
+  "name": "B3114 and Ford Lane, Litton",
+  "area": "Litton",
+  "location": {
+   "lat": 51.28103,
+   "lon": -2.58762,
+   "radius_m": 40,
+   "confidence": "exact",
+   "method": "The photographer named the junction in the Facebook post."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "D",
+    "E"
+   ],
+   "notes": "The cap and the Greendown arm are almost bare rust and the paint is peeling off the shaft. The West Harptree arm is a newer type."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "GREENDOWN",
+      "miles": 1.5,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEST HARPTREE",
+      "miles": 3,
+      "place": "West Harptree",
+      "legible": true
+     },
+     {
+      "text": "WESTON-S-MARE",
+      "miles": 21.5,
+      "place": "Weston-super-Mare",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0226",
+  "name": "Wildcountry Lane, Barrow Gurney",
+  "area": "Barrow Gurney",
+  "location": {
+   "lat": 51.40997,
+   "lon": -2.6732,
+   "radius_m": 1200,
+   "confidence": "medium",
+   "method": "The photographer gave Wildcountry Lane, which runs between Barrow Gurney and Long Ashton. The junction with Hern Lane is our best guess at the spot."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "E"
+   ],
+   "notes": "The cap, column and arms are heavily rusted, and a tree and hedge have grown round the post. The upper arm faces away from the camera."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BARRO…",
+      "miles": null,
+      "place": "Barrow Gurney",
+      "legible": false
+     },
+     {
+      "text": "LONG A…",
+      "miles": null,
+      "place": "Long Ashton",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "B…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     },
+     {
+      "text": "B…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0227",
+  "name": "A370 and Old Bristol Road, East Brent",
+  "area": "East Brent",
+  "location": {
+   "lat": 51.26165,
+   "lon": -2.93395,
+   "radius_m": 120,
+   "confidence": "medium",
+   "method": "The caption gives the A370 at East Brent and says one arm now points to a dead end. That fits Old Bristol Road, the former main road."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "D",
+    "E"
+   ],
+   "notes": "Rust is coming through all over and paint is flaking off both arms. The Weston arm is a newer type strapped to the column. Tim Beer says the post was made by Albert Day."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "AXBRIDGE",
+      "miles": 6,
+      "place": "Axbridge",
+      "legible": true
+     },
+     {
+      "text": "CHEDDAR",
+      "miles": 8,
+      "place": "Cheddar",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 23.5,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WESTON-S-MARE",
+      "miles": 7.25,
+      "place": "Weston-super-Mare",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0228",
+  "name": "A370 and B3140, East Brent",
+  "area": "East Brent",
+  "location": {
+   "lat": 51.26371,
+   "lon": -2.93481,
+   "radius_m": 120,
+   "confidence": "high",
+   "method": "The caption gives East Brent. The B3140 arm and the miles fit the crossroads where the B3140 meets the A370."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "D",
+    "F"
+   ],
+   "notes": "The cap is missing and there is light rust, but the lettering is clear. The word Station has been painted out after Brent Knoll. Tim Beer says the post was made by Albert Day."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BERROW",
+      "miles": 4.25,
+      "place": "Berrow",
+      "legible": true
+     },
+     {
+      "text": "BREAN",
+      "miles": 6.5,
+      "place": "Brean",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BRENT KNOLL",
+      "miles": 1.75,
+      "place": "Brent Knoll",
+      "legible": true
+     },
+     {
+      "text": "BURNHAM",
+      "miles": 4.75,
+      "place": "Burnham-on-Sea",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0229",
+  "name": "A362 and Kilmersdon turn, near Hemington",
+  "area": "Hemington",
+  "location": {
+   "lat": 51.26627,
+   "lon": -2.39721,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The arms and miles fit the turn off the A362 towards Kilmersdon and Vobster."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "D",
+    "E"
+   ],
+   "notes": "The cap and all three arms are covered in rust and most of the paint has gone. The black lettering can still be read."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "VOBSTER",
+      "miles": 2.75,
+      "place": "Vobster",
+      "legible": true
+     },
+     {
+      "text": "MELLS",
+      "miles": 3.5,
+      "place": "Mells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HEMINGTON",
+      "miles": 1,
+      "place": "Hemington",
+      "legible": true
+     },
+     {
+      "text": "RADSTOCK",
+      "miles": 3,
+      "place": "Radstock",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BUCKLAND DINHAM",
+      "miles": 2,
+      "place": "Buckland Dinham",
+      "legible": true
+     },
+     {
+      "text": "FROME",
+      "miles": 5,
+      "place": "Frome",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0230",
+  "name": "Charterhouse crossroads",
+  "area": "Charterhouse",
+  "location": {
+   "lat": 51.29923,
+   "lon": -2.71607,
+   "radius_m": 40,
+   "confidence": "exact",
+   "method": "The caption gives Charterhouse, and the map shared with the photo shows the crossroads by Velvet Bottom."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "D",
+    "E"
+   ],
+   "notes": "The arms are clear but a little dirty. Paint is flaking off the shaft and rust shows beneath. A box on the column reads Mendip Hills."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PRIDDY",
+      "miles": 3.75,
+      "place": "Priddy",
+      "legible": true
+     },
+     {
+      "text": "CHEDDAR",
+      "miles": 5.5,
+      "place": "Cheddar",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BLAGDON",
+      "miles": 2.5,
+      "place": "Blagdon",
+      "legible": true
+     },
+     {
+      "text": "BURRINGTON",
+      "miles": 3.75,
+      "place": "Burrington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BLACKMOOR RESERVE",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0231",
+  "name": "B3114 and Litton Lane, Litton",
+  "area": "Litton",
+  "location": {
+   "lat": 51.28741,
+   "lon": -2.58151,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "The photographer gave the B3114 and Litton Lane. The bend signs fit the sharp bend at the edge of the village."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "A hedge has nearly swallowed the post. The cap and the Litton arm are clear, and ivy covers part of the other arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LITTON",
+      "miles": null,
+      "place": "Litton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEST HARPTREE",
+      "miles": 2.25,
+      "place": "West Harptree",
+      "legible": true
+     },
+     {
+      "text": "WESTON-S-MARE",
+      "miles": 20.25,
+      "place": "Weston-super-Mare",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0232",
+  "name": "Crapnell Lane and Thrupe Lane",
+  "area": "Croscombe",
+  "location": {
+   "lat": 51.21503,
+   "lon": -2.56863,
+   "radius_m": 15,
+   "confidence": "exact",
+   "method": "The photographer gave a what3words address, ///revamping.somewhere.infringe, which is where Crapnell Lane meets Thrupe Lane."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "E"
+   ],
+   "notes": "The post is completely buried in a hedge. The cap and the only arm that can be seen are badly rusted."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "DINDER",
+      "miles": null,
+      "place": "Dinder",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0233",
+  "name": "Ford Lane and Ashel's Batch, Litton",
+  "area": "Litton",
+  "location": {
+   "lat": 51.28466,
+   "lon": -2.6008,
+   "radius_m": 30,
+   "confidence": "exact",
+   "method": "The photographer gave Ford Lane and Ashel's Batch and a what3words address, ///discussed.search.tuned."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "E",
+    "G"
+   ],
+   "notes": "Both arms are almost bare rust and the paint has nearly all gone. The raised letters can still be made out, but not the miles to Litton and Chewton Mendip."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "GREENDOWN",
+      "miles": 1,
+      "place": null,
+      "legible": false
+     },
+     {
+      "text": "WELLS",
+      "miles": 7,
+      "place": "Wells",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LITTON",
+      "miles": null,
+      "place": "Litton",
+      "legible": false
+     },
+     {
+      "text": "CHEWTON MENDIP",
+      "miles": null,
+      "place": "Chewton Mendip",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0234",
+  "name": "Screedy turn, west of Milverton",
+  "area": "Milverton",
+  "location": {
+   "lat": 51.02323,
+   "lon": -3.27953,
+   "radius_m": 20,
+   "confidence": "exact",
+   "method": "The photographer gave the coordinates."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "D",
+    "E"
+   ],
+   "notes": "The cap and arms are badly rusted and the paint is flaking. The post reads 1 mile to Milverton and 2 to Bathealton, each followed by a fraction too worn to read."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SCREE…",
+      "miles": null,
+      "place": "Screedy",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MILVERTON",
+      "miles": null,
+      "place": "Milverton",
+      "legible": false
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 9,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BATHEALTON",
+      "miles": null,
+      "place": "Bathealton",
+      "legible": false
+     },
+     {
+      "text": "WELLINGTON",
+      "miles": 5,
+      "place": "Wellington",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0235",
+  "name": "Belmont Road and Frost Street, near Hatch Beauchamp",
+  "area": "Hatch Beauchamp",
+  "location": {
+   "lat": 50.98318,
+   "lon": -2.98489,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives Curry Mallet and Hatch Beauchamp. The arms fit the junction of Belmont Road and Frost Street, half a mile from Hatch Beauchamp."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "B",
+    "D"
+   ],
+   "notes": "The black paint has gone from the letters, so the arms are very hard to read. The cap is rusting. A third arm faces away from the camera."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "HATCH BEAUCHAMP",
+      "miles": 0.5,
+      "place": "Hatch Beauchamp",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CURRY MALLET",
+      "miles": null,
+      "place": "Curry Mallet",
+      "legible": false
+     },
+     {
+      "text": "BEER CROWCOMBE",
+      "miles": null,
+      "place": "Beercrocombe",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "UNCLEAR ARM",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0236",
+  "name": "Higher Street and Staundle Lane, near Curry Mallet",
+  "area": "Curry Mallet",
+  "location": {
+   "lat": 50.98953,
+   "lon": -2.96833,
+   "radius_m": 600,
+   "confidence": "medium",
+   "method": "The caption gives the Isle villages and Curry Mallet. The arms and miles fit best at the crossroads west of Curry Mallet, but a nearby junction is possible."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "C"
+   ],
+   "notes": "The lettering is clear and there is only light rust. Cycle route stickers are on the shaft and the hedge round the base has been cut back."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FIVEHEAD",
+      "miles": null,
+      "place": "Fivehead",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ISLE ABBOTS",
+      "miles": 2.75,
+      "place": "Isle Abbotts",
+      "legible": true
+     },
+     {
+      "text": "ISLE BREWERS",
+      "miles": 3.5,
+      "place": "Isle Brewers",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0237",
+  "name": "Curry Mallet village",
+  "area": "Curry Mallet",
+  "location": {
+   "lat": 50.9925,
+   "lon": -2.95846,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "The caption gives Curry Mallet. The miles fit the junctions in the middle of the village."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "C",
+    "D",
+    "F"
+   ],
+   "notes": "One arm has broken off, leaving a stub on the column. Rust shows at the joints and undergrowth surrounds the shaft. The Fivehead arm is a newer replacement."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FIVEHEAD",
+      "miles": null,
+      "place": "Fivehead",
+      "legible": true
+     },
+     {
+      "text": "LANGPORT",
+      "miles": null,
+      "place": "Langport",
+      "legible": true
+     },
+     {
+      "text": "ISLE ABBOTTS",
+      "miles": null,
+      "place": "Isle Abbotts",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BEERCROCOMBE",
+      "miles": 1.25,
+      "place": "Beercrocombe",
+      "legible": true
+     },
+     {
+      "text": "HATCH",
+      "miles": 2,
+      "place": "Hatch Beauchamp",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0238",
+  "name": "Stillbrook Road and Islemoor Lane, near Fivehead",
+  "area": "Fivehead",
+  "location": {
+   "lat": 50.99455,
+   "lon": -2.92451,
+   "radius_m": 300,
+   "confidence": "medium",
+   "method": "The caption gives the Isle villages. The arm and its miles fit best where Stillbrook Road meets Islemoor Lane, south of Fivehead."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "D",
+    "E",
+    "F"
+   ],
+   "notes": "The cap is missing, the only arm is covered in rust and the column is bare where other arms may have been. There may be a worn fraction after Isle Abbotts 1."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ISLE ABBOTTS",
+      "miles": 1,
+      "place": "Isle Abbotts",
+      "legible": false
+     },
+     {
+      "text": "CURRY MALLET",
+      "miles": 2,
+      "place": "Curry Mallet",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0239",
+  "name": "Thorney Road and Wetmoor Lane, Muchelney",
+  "area": "Muchelney",
+  "location": {
+   "lat": 51.01807,
+   "lon": -2.81383,
+   "radius_m": 40,
+   "confidence": "high",
+   "method": "A Muchelney village sign stands beside it. The arms fit the fork of Thorney Road and Wetmoor Lane."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D",
+    "E"
+   ],
+   "notes": "The lettering is clear, but rust is coming through on the Kingsbury Episcopi arm and the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "KINGSBURY EPISCOPI",
+      "miles": null,
+      "place": "Kingsbury Episcopi",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MUCHELNEY HAM",
+      "miles": null,
+      "place": "Muchelney Ham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LONG LOAD",
+      "miles": 2.5,
+      "place": "Long Load",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0240",
+  "name": "Snatch Lane, north of Ubley",
+  "area": "Ubley",
+  "location": {
+   "lat": 51.32589,
+   "lon": -2.67236,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "No place was given. The arms and miles fit the lane junction half a mile north-east of Ubley."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "C",
+    "D",
+    "F"
+   ],
+   "notes": "The Chew Stoke and Bristol arm has come off, and someone is holding it up in the photo. Brambles have buried another arm and most of the shaft."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "UBLEY",
+      "miles": 0.5,
+      "place": "Ubley",
+      "legible": true
+     },
+     {
+      "text": "BLAGDON",
+      "miles": 2,
+      "place": "Blagdon",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHEWSTOKE",
+      "miles": null,
+      "place": "Chew Stoke",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": null,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HIDDEN ARM",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0241",
+  "name": "Neroche Road, Holman Clavel",
+  "area": "Otterford",
+  "location": {
+   "lat": 50.93834,
+   "lon": -3.10806,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives the Blackdown Hills. The arms and miles fit the junction of Neroche Road and the road past Holman Clavel."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with a little rust at the collars."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "STAPLE FITZPAINE",
+      "miles": 5.25,
+      "place": "Staple Fitzpaine",
+      "legible": false
+     },
+     {
+      "text": "CHARD",
+      "miles": 9.25,
+      "place": "Chard",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WELLINGTON",
+      "miles": 6.5,
+      "place": "Wellington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HONITON",
+      "miles": 11.75,
+      "place": "Honiton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHURCHINGFORD",
+      "miles": 2.25,
+      "place": "Churchinford",
+      "legible": true
+     },
+     {
+      "text": "CHURCHSTANTON",
+      "miles": null,
+      "place": "Churchstanton",
       "legible": true
      }
     ]
