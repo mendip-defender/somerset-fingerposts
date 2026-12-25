@@ -5359,8 +5359,7 @@
    "grade": "good",
    "notes": "Clean arms and clear lettering, with a little rust at the collar and worn paint on the column.",
    "codes": [
-    "D",
-    "E"
+    "D"
    ]
   },
   "arms": [
@@ -20098,7 +20097,7 @@
    "grade": "poor",
    "codes": [
     "B",
-    "E",
+    "D",
     "F"
    ],
    "notes": "Two old arms on a plain replacement pole, with no cap. They are dirty with algae and the paint is flaking. The photographer noticed that the Stoke St Mary arm is a plate fixed over an older arm."
@@ -20435,8 +20434,7 @@
    "grade": "fair",
    "codes": [
     "C",
-    "D",
-    "E"
+    "D"
    ],
    "notes": "The lettering is clear, but there is rust at the collars, paint is flaking off the column and a hedge is close behind."
   },
@@ -20588,8 +20586,7 @@
   "condition": {
    "grade": "fair",
    "codes": [
-    "D",
-    "E"
+    "D"
    ],
    "notes": "The lettering is clear, but there is rust at the collars and paint is flaking off the column. A shop notice is fixed to it."
   },
@@ -20676,7 +20673,7 @@
   "condition": {
    "grade": "good",
    "codes": [
-    "E"
+    "D"
    ],
    "notes": "The arms are clean and freshly painted, but the lettering on three of them is pale. Paint is peeling off the bottom of the column."
   },
@@ -20742,8 +20739,7 @@
    "grade": "poor",
    "codes": [
     "C",
-    "D",
-    "E"
+    "D"
    ],
    "notes": "The arm looks new, but the cap is rusty, paint is peeling off the column and undergrowth surrounds it."
   },
@@ -20916,8 +20912,7 @@
   "condition": {
    "grade": "fair",
    "codes": [
-    "D",
-    "E"
+    "D"
    ],
    "notes": "The arms are clear, but the lettering on the cap has faded and paint is worn on the column. An orange marker reading C42 is tied to it."
   },
@@ -21064,8 +21059,7 @@
   "condition": {
    "grade": "poor",
    "codes": [
-    "D",
-    "E"
+    "D"
    ],
    "notes": "Painted white all over, so the raised letters are hard to read, and paint is flaking off the column with rust below. The cap is in place. Some fractions cannot be read."
   },
@@ -21203,6 +21197,7 @@
   "condition": {
    "grade": "fair",
    "codes": [
+    "C",
     "D"
    ],
    "notes": "The lettering is clear, but there is rust on the cap, arms and collars. The hedge is growing over the tip of the Langport arm and may hide a fraction. A poster is tied to the column."
@@ -21266,7 +21261,7 @@
    "codes": [
     "A"
    ],
-   "notes": "Rebuilt and freshly painted by Somerset Forge Ltd and Tim Beer in September 2026."
+   "notes": "Rebuilt and freshly painted by Somerset Forge Ltd and Tim Beer in September 2026. The other photos show the column before and during the work. Tim says South West Heritage salvaged it. Raised letters on it read Sheldon Wells, a foundry."
   },
   "arms": [
    {
@@ -21408,8 +21403,7 @@
   "condition": {
    "grade": "fair",
    "codes": [
-    "D",
-    "E"
+    "D"
    ],
    "notes": "The lettering is clear, but there is rust at the collars and paint is flaking off the column."
   },
@@ -21846,6 +21840,256 @@
       "text": "MARK",
       "miles": 3.5,
       "place": "Mark",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0337",
+  "name": "Quarrylands Lane and Badgworth Lane, Badgworth",
+  "area": "Badgworth",
+  "location": {
+   "lat": 51.26318,
+   "lon": -2.86683,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives Quarrylands Lane, and the arms and miles fit its junction with Badgworth Lane."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "Rust on the cap, collars and arms, and a tall hedge has grown up round the column. The photo was taken at sunset, so the paint is hard to judge."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "STONE ALLERTON",
+      "miles": 0.5,
+      "place": "Stone Allerton",
+      "legible": true
+     },
+     {
+      "text": "CHAPEL ALLERTON",
+      "miles": 1.5,
+      "place": "Chapel Allerton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEARE",
+      "miles": 1.75,
+      "place": "Weare",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BADGWORTH",
+      "miles": 0.25,
+      "place": "Badgworth",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0338",
+  "name": "Pitney village",
+  "area": "Pitney",
+  "location": {
+   "lat": 51.053,
+   "lon": -2.79227,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "The caption says it is between Low Ham and Somerton, and the miles fit Pitney. We do not know which junction in the village it is."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "B",
+    "D"
+   ],
+   "notes": "Green with algae, with rust on the cap and collars. Most of the black has gone from the letters, which can still be read."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SOMERTON",
+      "miles": 2.5,
+      "place": "Somerton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LOW HAM",
+      "miles": 1.5,
+      "place": "Low Ham",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0339",
+  "name": "Green Street and Rag Hill, Shoscombe",
+  "area": "Shoscombe",
+  "location": {
+   "lat": 51.30558,
+   "lon": -2.42024,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The caption gives Shoscombe. The two arms and the village sign fit the junction of Green Street and Rag Hill."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SINGLE HILL",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SHOSCOMBE",
+      "miles": null,
+      "place": "Shoscombe",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0340",
+  "name": "White Hill and Barn Hill, Shoscombe",
+  "area": "Shoscombe",
+  "location": {
+   "lat": 51.30835,
+   "lon": -2.40873,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The caption gives Shoscombe. The two arms fit the junction of White Hill and Barn Hill, above Shoscombe Vale."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. The hedge is growing up round the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SHOSCOMBE",
+      "miles": null,
+      "place": "Shoscombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SHOSCOMBE VALE",
+      "miles": null,
+      "place": "Shoscombe Vale",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0341",
+  "name": "East Street and Foldhill Lane, Martock",
+  "area": "Martock",
+  "location": {
+   "lat": 50.97069,
+   "lon": -2.76403,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives Martock. The arms, the miles and the garden wall and hedge fit the junction of East Street and Foldhill Lane."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "One side of the Ash and Yeovil arm has clear black letters and the other has been painted over in white. A garden hedge hides the column and part of that arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "MARTOCK",
+      "miles": null,
+      "place": "Martock",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ASH",
+      "miles": 1,
+      "place": "Ash",
+      "legible": true
+     },
+     {
+      "text": "YEOVIL",
+      "miles": 6.5,
+      "place": "Yeovil",
       "legible": true
      }
     ]

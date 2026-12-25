@@ -2472,5 +2472,20 @@
   "lat": 51.25909,
   "lon": -2.50911,
   "source": "Ordnance Survey Open Names"
+ },
+ "Shoscombe": {
+  "lat": 51.30665,
+  "lon": -2.41237,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Shoscombe Vale": {
+  "lat": 51.30312,
+  "lon": -2.40642,
+  "source": "OpenStreetMap"
+ },
+ "Ash": {
+  "lat": 50.9828,
+  "lon": -2.74992,
+  "source": "Ordnance Survey Open Names"
  }
 }
