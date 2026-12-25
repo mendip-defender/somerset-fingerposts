@@ -18833,5 +18833,263 @@
   "era": "current",
   "reference": null,
   "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0291",
+  "name": "Maunsel Road and Tuckerton Lane, near North Newton",
+  "area": "North Newton",
+  "location": {
+   "lat": 51.06341,
+   "lon": -2.99837,
+   "radius_m": 250,
+   "confidence": "high",
+   "method": "No place was given. The arms and miles fit the junction of Maunsel Road and the lane from Tuckerton, between North Newton and Durston."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "C",
+    "D",
+    "F"
+   ],
+   "notes": "Deep in the hedge, with rust and worn lettering on both arms. The cap looks to be missing. North Petherton reads 2 and a fraction, Durston Station reads 1 and a fraction, and the miles to North Newton cannot be read."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NORTH NEWTON",
+      "miles": null,
+      "place": "North Newton",
+      "legible": false
+     },
+     {
+      "text": "NORTH PETHERTON",
+      "miles": null,
+      "place": "North Petherton",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DURSTON STATION",
+      "miles": null,
+      "place": "Durston Station",
+      "legible": false
+     },
+     {
+      "text": "WEST LYNG",
+      "miles": 2,
+      "place": "West Lyng",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0292",
+  "name": "A361 and Tuckerton Lane, Lower Durston",
+  "area": "Durston",
+  "location": {
+   "lat": 51.04862,
+   "lon": -2.99716,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "No place was given. The A361 arm and the miles fit the turn for Hedging at Lower Durston."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "HEDGING",
+      "miles": 1,
+      "place": "Hedging",
+      "legible": true
+     },
+     {
+      "text": "WEST NEWTON",
+      "miles": 2,
+      "place": "West Newton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": 5.5,
+      "place": "Taunton",
+      "legible": true
+     },
+     {
+      "text": "BARNSTAPLE",
+      "miles": 55.5,
+      "place": "Barnstaple",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEST LYNG",
+      "miles": 1,
+      "place": "West Lyng",
+      "legible": true
+     },
+     {
+      "text": "GLASTONBURY",
+      "miles": 15,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0293",
+  "name": "Lane junction south-east of Churchstanton",
+  "area": "Churchstanton",
+  "location": {
+   "lat": 50.91808,
+   "lon": -3.13909,
+   "radius_m": 600,
+   "confidence": "medium",
+   "method": "The caption gives Churchstanton. The arms and miles fit best at the junction on the lane between Stapley and Churchinford Road."
+  },
+  "condition": {
+   "grade": "unknown",
+   "codes": [],
+   "notes": "The only photo is a reflection in a puddle, so it appears upside down and we have not judged the condition. Blagdon reads 3 and a fraction. There may be another arm hidden at the top."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHURCHSTANTON SCHOOL",
+      "miles": 1,
+      "place": "Churchstanton School",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BLAGDON",
+      "miles": null,
+      "place": "Blagdon Hill",
+      "legible": false
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 8,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STAPLEY",
+      "miles": 1,
+      "place": "Stapley",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0294",
+  "name": "High Street and Knowle Lane, Wookey",
+  "area": "Wookey",
+  "location": {
+   "lat": 51.20979,
+   "lon": -2.6938,
+   "radius_m": 120,
+   "confidence": "high",
+   "method": "No place was given. The arms and miles fit the junction in Wookey where Knowle Lane leaves for Knowle Moor."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Sound paint and clear lettering, but ivy has climbed the post as far as the lowest arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WELLS",
+      "miles": 2.5,
+      "place": "Wells",
+      "legible": true
+     },
+     {
+      "text": "CHEDDAR",
+      "miles": 6.75,
+      "place": "Cheddar",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEDMORE",
+      "miles": 6.25,
+      "place": "Wedmore",
+      "legible": true
+     },
+     {
+      "text": "GODNEY",
+      "miles": 4.25,
+      "place": "Godney",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KNOWLE MOOR",
+      "miles": 2,
+      "place": "Knowle Moor",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
  }
 ]
