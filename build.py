@@ -36,10 +36,10 @@ def load():
     with open(HERE / "data/photos.csv", newline="", encoding="utf-8-sig") as f:
         photos = list(csv.DictReader(f))
     # Deleting a photo file is enough to take it off the site, so skip rows whose file has gone.
-    return read("fingerposts.json"), read("places.json"), [p for p in photos if (HERE / "photos" / p["photo"]).exists()]
+    return read("fingerposts.json"), read("places.json"), read("lost-arms.json"), [p for p in photos if (HERE / "photos" / p["photo"]).exists()]
 
 
-def check(posts, places, photos):
+def check(posts, places, lost, photos):
     """Return a list of problems. An empty list means the records are fit to publish."""
     bad, ids = [], set()
     for r in posts:
@@ -63,6 +63,7 @@ def check(posts, places, photos):
         for d in (d for a in r["arms"] for d in a["destinations"]):
             if d["place"] and d["place"] not in places:
                 bad.append(f"{i}: {d['place']} is not in places.json")
+    ids |= {a["id"] for a in lost}
     for p in photos:
         if p["post"] not in ids:
             bad.append(f"{p['photo']}: no such post {p['post']}")
@@ -111,7 +112,7 @@ def page(title, body, desc, root="", data=None):
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="stylesheet" href="{root}leaflet/leaflet.css"><link rel="stylesheet" href="{root}style.css"></head><body>
-<header><div class="wrap">{site}<nav aria-label="Main"><a href="{root}index.html">Map and list</a><a href="{root}handbook.html">Looking after posts</a><a href="{root}about.html">About</a></nav></div></header>
+<header><div class="wrap">{site}<nav aria-label="Main"><a href="{root}index.html">Map and list</a><a href="{root}handbook.html">Looking after posts</a><a href="{root}lost-arms.html">Lost arms</a><a href="{root}about.html">About</a></nav></div></header>
 {body}
 <footer><div class="wrap"><p>Recorded from photos shared in a <a href="{GROUP}">Facebook group</a>, with the group owner's agreement.</p>
 <p>Map and most place positions © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p></div></footer>
@@ -231,6 +232,17 @@ def handbook(posts):
     return page("Looking after fingerposts, Somerset fingerposts", body, "The 2017 Somerset fingerpost handbook, its condition codes and what paint colours say about a post's age.")
 
 
+def lost_arms(lost, photos):
+    items = ""
+    for a in lost:
+        figs = "".join(f'<figure><img src="photos/{esc(p["photo"])}" alt="Fingerpost arm reading {esc(a["text"])}" loading="lazy"><figcaption>{credit(p)}</figcaption></figure>' for p in photos if p["post"] == a["id"])
+        items += (f'<h2 id="{a["id"].lower()}">{esc(a["text"])}</h2>{figs}<p>{esc(a["notes"])}</p>'
+                  f'<h3>Where it might have come from</h3><p>{esc(a["origin"])}</p>')
+    body = f"""<main class="wrap"><div class="text"><h1>Lost arms</h1>
+<p>These arms are no longer on a post. They are not on the map or counted with the posts. If you know where one stood, comment in the <a href="{GROUP}">Facebook group</a> or <a href="{REPO}/issues/new?title=Lost+arm">tell us on GitHub</a>.</p>{items}</div></main>"""
+    return page("Lost arms, Somerset fingerposts", body, "Fingerpost arms that are no longer on a post, and where they might have come from.")
+
+
 def table(posts):
     f = io.StringIO()
     w = csv.writer(f)
@@ -242,8 +254,8 @@ def table(posts):
 
 
 def main():
-    posts, places, photos = load()
-    bad = check(posts, places, photos)
+    posts, places, lost, photos = load()
+    bad = check(posts, places, lost, photos)
     if bad:
         sys.exit("Not built. Fix these first:\n  " + "\n  ".join(bad))
     if "--check" in sys.argv:
@@ -254,6 +266,7 @@ def main():
     write = lambda n, s: (OUT / n).write_text(s, encoding="utf-8")
     write("index.html", index(posts, places, photos))
     write("handbook.html", handbook(posts))
+    write("lost-arms.html", lost_arms(lost, photos))
     write("about.html", about(posts))
     for r in posts:
         write(link(r), post(r, places, photos))

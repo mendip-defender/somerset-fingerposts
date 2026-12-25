@@ -14016,5 +14016,402 @@
   "era": "current",
   "reference": null,
   "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0212",
+  "name": "Norton Lane, Kewstoke",
+  "area": "Kewstoke, North Somerset",
+  "location": {
+   "lat": 51.36798,
+   "lon": -2.94399,
+   "radius_m": 400,
+   "confidence": "medium",
+   "method": "A Norton Lane street sign stands beside it, and the arms fit one end of that lane. We do not know which."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WESTON-S-MARE",
+      "miles": 4.0,
+      "place": "Weston-super-Mare",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 19.25,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SAND BAY",
+      "miles": 1.0,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0213",
+  "name": "Badger's Cross, East Chinnock",
+  "area": "East Chinnock",
+  "location": {
+   "lat": 50.92065,
+   "lon": -2.71204,
+   "radius_m": 300,
+   "confidence": "medium",
+   "method": "The caption gives Badger's Cross, East Chinnock. The arms and miles fit the crossroads at Chinnock Huts."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "B",
+    "E",
+    "G"
+   ],
+   "notes": "The post leans and is heavily rusted, most of its paint has gone and two arms are green with algae. The top is outside both photos."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ODCOMBE",
+      "miles": 1.25,
+      "place": "Odcombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEST COKER",
+      "miles": null,
+      "place": "West Coker",
+      "legible": true
+     },
+     {
+      "text": "HARDINGTON",
+      "miles": 1.5,
+      "place": "Hardington Mandeville",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHISELBOROUGH",
+      "miles": 2.25,
+      "place": "Chiselborough",
+      "legible": false
+     },
+     {
+      "text": "WEST CHINNOCK",
+      "miles": 2.75,
+      "place": "West Chinnock",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0214",
+  "name": "Kingstone turn, near Ilminster",
+  "area": "Ilminster",
+  "location": {
+   "lat": 50.92595,
+   "lon": -2.89623,
+   "radius_m": 1200,
+   "confidence": "low",
+   "method": "A group member says it is near Ilminster. The arm gives no miles, so this is a rough guess on the Kingstone road."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "The lettering is clear, but a hedge has swallowed the shaft and may hide other arms."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "KINGSTONE",
+      "miles": null,
+      "place": "Kingstone",
+      "legible": true
+     },
+     {
+      "text": "DOWLISH WAKE",
+      "miles": null,
+      "place": "Dowlish Wake",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0215",
+  "name": "Clayhanger, near Combe St Nicholas",
+  "area": "Combe St Nicholas",
+  "location": {
+   "lat": 50.8974,
+   "lon": -2.97103,
+   "radius_m": 1000,
+   "confidence": "low",
+   "method": "Clayhanger is the only arm and gives no miles. The same person photographed the other Clayhanger post the same day."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Black and white bands, clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CLAYHANGER",
+      "miles": null,
+      "place": "Clayhanger",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0216",
+  "name": "Clayhanger turn, near Combe St Nicholas",
+  "area": "Combe St Nicholas",
+  "location": {
+   "lat": 50.89997,
+   "lon": -2.97176,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "The miles fit a junction just north of Clayhanger."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Black and white bands, clean paint and clear lettering."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ILMINSTER",
+      "miles": 4.0,
+      "place": "Ilminster",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COMBE ST NICHOLAS",
+      "miles": null,
+      "place": "Combe St Nicholas",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CLAYHANGER",
+      "miles": 0.25,
+      "place": "Clayhanger",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0217",
+  "name": "Cad Road, Ilton",
+  "area": "Ilton",
+  "location": {
+   "lat": 50.94869,
+   "lon": -2.92932,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "The arms fit Cad Road at the south edge of Ilton. A sign for St Katherine's Close stands beside it."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "D",
+    "E"
+   ],
+   "notes": "Heavily rusted, with most of the paint gone. The lettering can only just be read."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ILTON",
+      "miles": 0.5,
+      "place": "Ilton",
+      "legible": false
+     },
+     {
+      "text": "ISLE ABBOTTS",
+      "miles": 2.5,
+      "place": "Isle Abbotts",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": 9.75,
+      "place": "Taunton",
+      "legible": true
+     },
+     {
+      "text": "CHARD",
+      "miles": 6.75,
+      "place": "Chard",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PUCKINGTON",
+      "miles": 2.0,
+      "place": "Puckington",
+      "legible": false
+     },
+     {
+      "text": "LANGPORT",
+      "miles": 9.0,
+      "place": "Langport",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0218",
+  "name": "Broken arm reading IS, place not known",
+  "area": "Not known",
+  "location": {
+   "lat": null,
+   "lon": null,
+   "radius_m": null,
+   "confidence": "unknown",
+   "method": "All that is left of the arm is the letters IS. It could be Isle Abbotts or Isle Brewers, but nothing confirms that."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "D",
+    "E",
+    "F"
+   ],
+   "notes": "The arm has snapped off after its first two letters. The cap is rusted and the paint is worn."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "IS…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0219",
+  "name": "Tadwick Lane, Upper Swainswick",
+  "area": "Swainswick",
+  "location": {
+   "lat": 51.41471,
+   "lon": -2.34893,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "The caption gives Swainswick, and the arm fits the village end of Tadwick Lane."
+  },
+  "condition": {
+   "grade": "unknown",
+   "codes": [
+    "C"
+   ],
+   "notes": "A hedge has swallowed the post, leaving only part of one arm in view, so the rest cannot be judged."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TADWICK",
+      "miles": 1.0,
+      "place": "Tadwick",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
  }
 ]

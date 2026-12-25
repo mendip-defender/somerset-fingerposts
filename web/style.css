@@ -11,7 +11,7 @@ a{color:inherit;text-underline-offset:3px}
 header{background:var(--sky)}
 header .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding-block:10px}
 .site{font-size:clamp(26px,4vw,38px);margin:0 auto 0 0;padding:6px 0}.site a{text-decoration:none}
-nav{display:flex;gap:4px 22px}nav a{min-height:44px;display:flex;align-items:center}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}nav a{white-space:nowrap;min-height:44px;display:flex;align-items:center}
 #map{height:min(58vh,560px);background:var(--land);border-bottom:10px solid;border-image:repeating-linear-gradient(90deg,#15181a 0 44px,#fff 44px 88px) 10;font:inherit;z-index:0}
 .small #map{height:320px;margin-top:8px}
 main{padding-block:24px 64px}

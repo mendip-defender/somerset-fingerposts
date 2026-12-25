@@ -13,6 +13,7 @@ Then open http://localhost:8000. It needs Python 3.10 or later and no packages. 
 
 - `data/fingerposts.json`: the records, one per post. Edit this one.
 - `data/places.json`: positions of the places named on the arms, mostly from OpenStreetMap.
+- `data/lost-arms.json`: arms that are no longer on a post. They have their own page and are not counted as posts.
 - `data/photos.csv`: which post each photo shows and who took it.
 - `web/`: styles, map script, fonts and Leaflet.
 - `tools/locate.py`: estimates a position from the arms, for example `python3 tools/locate.py "Hemington=2" "Buckland Dinham=3" "Vobster=1.5"`.
