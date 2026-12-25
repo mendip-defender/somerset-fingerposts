@@ -16014,5 +16014,591 @@
   "era": "current",
   "reference": null,
   "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0247",
+  "name": "Wookey Hole Road, north of Haybridge",
+  "area": "Wookey Hole",
+  "location": {
+   "lat": 51.21844,
+   "lon": -2.67092,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The arms and miles fit the junction between Wookey Hole and Haybridge. A Paper Mill sign beside it points towards the mill nearby."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. The arm still points to Wookey Station, which has closed."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WELLS",
+      "miles": 1.5,
+      "place": "Wells",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WOOKEY HOLE",
+      "miles": 0.75,
+      "place": "Wookey Hole",
+      "legible": true
+     },
+     {
+      "text": "EASTON",
+      "miles": 2,
+      "place": "Easton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WOOKEY STATION",
+      "miles": 0.25,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "HAYBRIDGE",
+      "miles": 0.5,
+      "place": "Haybridge",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0248",
+  "name": "Shapwick village crossroads",
+  "area": "Shapwick",
+  "location": {
+   "lat": 51.14018,
+   "lon": -2.83288,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The caption gives Shapwick. The four arms and their miles fit the crossroads in the village."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Sound paint and clear lettering, with the cap in place. Raised letters low on the column read Sheldon Wells, a foundry."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WESTHAY",
+      "miles": 2.5,
+      "place": "Westhay",
+      "legible": true
+     },
+     {
+      "text": "MEARE",
+      "miles": 3,
+      "place": "Meare",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ASHCOTT",
+      "miles": 1.5,
+      "place": "Ashcott",
+      "legible": true
+     },
+     {
+      "text": "GLASTONBURY",
+      "miles": 6.75,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BRIDGWATER",
+      "miles": 9.25,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HIGH HAM",
+      "miles": 4.75,
+      "place": "High Ham",
+      "legible": true
+     },
+     {
+      "text": "LANGPORT",
+      "miles": 8,
+      "place": "Langport",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0249",
+  "name": "Loxton and Weston arms, place not known",
+  "area": "Not known",
+  "location": {
+   "lat": null,
+   "lon": null,
+   "radius_m": null,
+   "confidence": "unknown",
+   "method": "The arms read Loxton and Weston, with no miles, and no place was given. Bleadon lies between the two and is one possibility, but nothing confirms that."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D",
+    "E"
+   ],
+   "notes": "Paint is worn on the column and there is some rust, but the pointed cap is in place. Both arms have small plain lettering and look like replacements. A small marker stone stands beside the post."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LOXTON",
+      "miles": null,
+      "place": "Loxton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WESTON",
+      "miles": null,
+      "place": "Weston-super-Mare",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0250",
+  "name": "Worth Lane, south of Withypool",
+  "area": "Withypool",
+  "location": {
+   "lat": 51.10595,
+   "lon": -3.65218,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The arms and miles fit the junction of Worth Lane and the Sandyway road, just south of Withypool bridge."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering. The bank has risen round the post and hides the lower column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SANDYWAY",
+      "miles": 3.5,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "SOUTH MOLTON",
+      "miles": 11,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HAWKRIDGE",
+      "miles": 3.5,
+      "place": "Hawkridge",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WITHYPOOL",
+      "miles": 0.25,
+      "place": "Withypool",
+      "legible": true
+     },
+     {
+      "text": "WINSFORD",
+      "miles": 4,
+      "place": "Winsford",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0251",
+  "name": "The Triangle, Somerton",
+  "area": "Somerton",
+  "location": {
+   "lat": 51.05367,
+   "lon": -2.73405,
+   "radius_m": 40,
+   "confidence": "high",
+   "method": "The caption gives Somerton and a group member names The Triangle. The arms and road numbers fit it."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "D"
+   ],
+   "notes": "Clear lettering and sound paint, with some rust on one collar. The column has black and white bands."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ILCHESTER",
+      "miles": 4.5,
+      "place": "Ilchester",
+      "legible": true
+     },
+     {
+      "text": "YEOVIL",
+      "miles": 10,
+      "place": "Yeovil",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "GLASTONBURY",
+      "miles": 8,
+      "place": "Glastonbury",
+      "legible": true
+     },
+     {
+      "text": "CASTLE CARY",
+      "miles": 11,
+      "place": "Castle Cary",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CURRY RIVEL",
+      "miles": 7,
+      "place": "Curry Rivel",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 19,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LONG SUTTON",
+      "miles": 2.5,
+      "place": "Long Sutton",
+      "legible": true
+     },
+     {
+      "text": "MARTOCK",
+      "miles": 7,
+      "place": "Martock",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0252",
+  "name": "Brockley Lane and Brockley Way, Brockley",
+  "area": "Brockley",
+  "location": {
+   "lat": 51.40344,
+   "lon": -2.76486,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The arms and miles fit the junction of Brockley Lane and Brockley Way."
+  },
+  "condition": {
+   "grade": "unknown",
+   "codes": [],
+   "notes": "The post is complete and the lettering is clear, but the photo was taken at sunset and is too dark to judge the paint."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHELVEY",
+      "miles": 0.75,
+      "place": "Chelvey",
+      "legible": true
+     },
+     {
+      "text": "NAILSEA",
+      "miles": 1.5,
+      "place": "Nailsea",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CLAVERHAM",
+      "miles": 2,
+      "place": "Claverham",
+      "legible": true
+     },
+     {
+      "text": "YATTON",
+      "miles": 3.5,
+      "place": "Yatton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BROCKLEY COOMBE",
+      "miles": 0.5,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "LULSGATE",
+      "miles": 3.5,
+      "place": "Lulsgate Bottom",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0253",
+  "name": "King's Lane and Portway Lane, near Old Down",
+  "area": "Emborough",
+  "location": {
+   "lat": 51.25004,
+   "lon": -2.54501,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The caption gives King's Lane, near Old Down. The arms and miles fit its junction with Portway Lane."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "C"
+   ],
+   "notes": "The arms are sound and clear, but ivy and shrubs have buried the column and hide the top of the post and some of the miles."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "OLD DOWN",
+      "miles": 0.75,
+      "place": "Old Down",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EMBOROUGH",
+      "miles": 0.75,
+      "place": "Emborough",
+      "legible": true
+     },
+     {
+      "text": "CHEWTON MENDIP",
+      "miles": 3.25,
+      "place": "Chewton Mendip",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "GURNEY SLADE",
+      "miles": 0.75,
+      "place": "Gurney Slade",
+      "legible": false
+     },
+     {
+      "text": "SHEPTON MALLET",
+      "miles": null,
+      "place": "Shepton Mallet",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0254",
+  "name": "Martin Street and Southwood Lane, south of Baltonsborough",
+  "area": "Baltonsborough",
+  "location": {
+   "lat": 51.10058,
+   "lon": -2.64273,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The arms and miles fit the junction of Martin Street and Southwood Lane, by the River Brue."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BARTON ST DAVID",
+      "miles": 1.25,
+      "place": "Barton St David",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BALTONSBOROUGH",
+      "miles": 1,
+      "place": "Baltonsborough",
+      "legible": true
+     },
+     {
+      "text": "WEST PENNARD",
+      "miles": 3.75,
+      "place": "West Pennard",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SOUTHWOOD",
+      "miles": 0.5,
+      "place": "Southwood",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0255",
+  "name": "Green Parlour, Writhlington",
+  "area": "Writhlington",
+  "location": {
+   "lat": 51.2875,
+   "lon": -2.42214,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The caption gives Green Parlour, Writhlington. The arm and its miles fit the end of Green Parlour Road."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FOXCOTE",
+      "miles": 1.25,
+      "place": "Foxcote",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
  }
 ]
