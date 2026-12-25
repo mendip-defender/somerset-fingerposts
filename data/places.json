@@ -1867,5 +1867,10 @@
   "lat": 50.85597,
   "lon": -2.99657,
   "source": "OpenStreetMap"
+ },
+ "Bitton": {
+  "lat": 51.42367,
+  "lon": -2.4591,
+  "source": "OpenStreetMap"
  }
 }

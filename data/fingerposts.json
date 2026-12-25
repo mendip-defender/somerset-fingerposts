@@ -12103,11 +12103,11 @@
   "name": "Snipefield Lane, Blackford",
   "area": "Wedmore",
   "location": {
-   "lat": 51.22731,
-   "lon": -2.84168,
-   "radius_m": 300,
-   "confidence": "high",
-   "method": "The poster gave the what3words address ///massive.unframed.purchaser, which we have not been able to look up. A Snipefield Lane street sign stands beside it, and the miles fit the Blackford end of that lane."
+   "lat": 51.22727,
+   "lon": -2.84152,
+   "radius_m": 15,
+   "confidence": "exact",
+   "method": "The poster gave the what3words address ///massive.unframed.purchaser, which is at the Blackford end of Snipefield Lane."
   },
   "condition": {
    "grade": "good",
@@ -12163,14 +12163,14 @@
  },
  {
   "id": "SOM-0183",
-  "name": "Lascot Hill, north of Wedmore",
+  "name": "Stoughton Cross, north of Wedmore",
   "area": "Wedmore",
   "location": {
    "lat": 51.24276,
-   "lon": -2.82537,
-   "radius_m": 600,
-   "confidence": "medium",
-   "method": "The poster gave the what3words address ///target.thatched.corn, which we have not been able to look up. The arms fit the crossroads west of Crickham."
+   "lon": -2.82531,
+   "radius_m": 15,
+   "confidence": "exact",
+   "method": "The poster gave the what3words address ///target.thatched.corn, which is at the small triangle of roads just south of Stoughton Cross."
   },
   "condition": {
    "grade": "good",
@@ -12266,11 +12266,11 @@
   "name": "Crickham",
   "area": "Wedmore",
   "location": {
-   "lat": 51.24448,
-   "lon": -2.81409,
-   "radius_m": 400,
-   "confidence": "medium",
-   "method": "The poster gave the what3words address ///routs.choppy.hurricane, which we have not been able to look up. The poster names Crickham. We chose a junction in the hamlet that fits the arms."
+   "lat": 51.24562,
+   "lon": -2.81053,
+   "radius_m": 15,
+   "confidence": "exact",
+   "method": "The poster gave the what3words address ///routs.choppy.hurricane, which is where Crickham Lane, Crickham Road and Rughill meet."
   },
   "condition": {
    "grade": "good",
@@ -14405,6 +14405,67 @@
       "miles": 1.0,
       "place": "Tadwick",
       "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0220",
+  "name": "Church Lane, Kelston",
+  "area": "Kelston, Bath and North East Somerset",
+  "location": {
+   "lat": 51.40202,
+   "lon": -2.43171,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives Kelston. The arms and the bend in the road behind fit the junction of Church Lane and the A431."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B"
+   ],
+   "notes": "The arms are dirty with algae, but the lettering is clear and the paint is mostly sound."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BATH",
+      "miles": null,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BITTON",
+      "miles": null,
+      "place": "Bitton",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": null,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NO THROUGH ROAD",
+      "miles": null,
+      "place": null,
+      "legible": true
      }
     ]
    }
