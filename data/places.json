@@ -1013,5 +1013,245 @@
   "lat": 51.13366,
   "lon": -3.6402,
   "source": "OS Open Names"
+ },
+ "Ruggin": {
+  "lat": 50.96177,
+  "lon": -3.1664,
+  "source": "OS Open Names"
+ },
+ "Pitminster": {
+  "lat": 50.96785,
+  "lon": -3.11068,
+  "source": "OS Open Names"
+ },
+ "Elworthy": {
+  "lat": 51.10625,
+  "lon": -3.31005,
+  "source": "OS Open Names"
+ },
+ "Low Ham": {
+  "lat": 51.06171,
+  "lon": -2.81548,
+  "source": "OS Open Names"
+ },
+ "Pitney": {
+  "lat": 51.05196,
+  "lon": -2.78872,
+  "source": "OS Open Names"
+ },
+ "Tiverton": {
+  "lat": 50.90242,
+  "lon": -3.48863,
+  "source": "OS Open Names"
+ },
+ "Dunster": {
+  "lat": 51.18338,
+  "lon": -3.44397,
+  "source": "OS Open Names"
+ },
+ "Exeter": {
+  "lat": 50.72258,
+  "lon": -3.5326,
+  "source": "OS Open Names"
+ },
+ "Budgetts Cross": {
+  "lat": 50.96499,
+  "lon": -3.17634,
+  "source": "OpenStreetMap"
+ },
+ "Coat": {
+  "lat": 50.9804,
+  "lon": -2.7805,
+  "source": "OS Open Names"
+ },
+ "North Widcombe": {
+  "lat": 51.31692,
+  "lon": -2.60415,
+  "source": "OS Open Names"
+ },
+ "Bishop Sutton": {
+  "lat": 51.33529,
+  "lon": -2.59449,
+  "source": "OS Open Names"
+ },
+ "Chewton Mendip": {
+  "lat": 51.27536,
+  "lon": -2.57591,
+  "source": "OS Open Names"
+ },
+ "East Anstey": {
+  "lat": 51.02672,
+  "lon": -3.61777,
+  "source": "OS Open Names"
+ },
+ "Hawkridge": {
+  "lat": 51.06415,
+  "lon": -3.62754,
+  "source": "OS Open Names"
+ },
+ "Newbury": {
+  "lat": 51.25023,
+  "lon": -2.4329,
+  "source": "OS Open Names"
+ },
+ "Kenn": {
+  "lat": 51.41659,
+  "lon": -2.84216,
+  "source": "OS Open Names"
+ },
+ "Clevedon": {
+  "lat": 51.43658,
+  "lon": -2.85184,
+  "source": "OS Open Names"
+ },
+ "Nailsea": {
+  "lat": 51.4333,
+  "lon": -2.75834,
+  "source": "OS Open Names"
+ },
+ "West Town": {
+  "lat": 51.40839,
+  "lon": -2.75042,
+  "source": "OS Open Names"
+ },
+ "Chelvey": {
+  "lat": 51.41142,
+  "lon": -2.76842,
+  "source": "OS Open Names"
+ },
+ "Rowberrow": {
+  "lat": 51.32059,
+  "lon": -2.7898,
+  "source": "OS Open Names"
+ },
+ "Sandford": {
+  "lat": 51.33234,
+  "lon": -2.83087,
+  "source": "OS Open Names"
+ },
+ "Triscombe": {
+  "lat": 51.11273,
+  "lon": -3.20737,
+  "source": "OS Open Names"
+ },
+ "Barwick": {
+  "lat": 50.9203,
+  "lon": -2.62607,
+  "source": "OS Open Names"
+ },
+ "Pawlett": {
+  "lat": 51.18023,
+  "lon": -3.0023,
+  "source": "OS Open Names"
+ },
+ "Misterton": {
+  "lat": 50.87015,
+  "lon": -2.77466,
+  "source": "OS Open Names"
+ },
+ "North Perrott": {
+  "lat": 50.88334,
+  "lon": -2.74628,
+  "source": "OS Open Names"
+ },
+ "Thorncombe": {
+  "lat": 50.82524,
+  "lon": -2.88785,
+  "source": "OS Open Names"
+ },
+ "Winsham": {
+  "lat": 50.8535,
+  "lon": -2.88997,
+  "source": "OS Open Names"
+ },
+ "Crewkerne": {
+  "lat": 50.88486,
+  "lon": -2.7957,
+  "source": "OS Open Names"
+ },
+ "Whatley": {
+  "lat": 50.85706,
+  "lon": -2.90839,
+  "source": "OS Open Names"
+ },
+ "East Coker": {
+  "lat": 50.90843,
+  "lon": -2.6545,
+  "source": "OS Open Names"
+ },
+ "Halstock": {
+  "lat": 50.87004,
+  "lon": -2.65838,
+  "source": "OS Open Names"
+ },
+ "Sutton Bingham": {
+  "lat": 50.89681,
+  "lon": -2.64612,
+  "source": "OS Open Names"
+ },
+ "Shipham": {
+  "lat": 51.31431,
+  "lon": -2.79637,
+  "source": "OS Open Names"
+ },
+ "Mosterton": {
+  "lat": 50.84659,
+  "lon": -2.76957,
+  "source": "OS Open Names"
+ },
+ "Beaminster": {
+  "lat": 50.80913,
+  "lon": -2.73902,
+  "source": "OS Open Names"
+ },
+ "Bridport": {
+  "lat": 50.73364,
+  "lon": -2.75836,
+  "source": "OS Open Names"
+ },
+ "Maiden Newton": {
+  "lat": 50.7775,
+  "lon": -2.57277,
+  "source": "OS Open Names"
+ },
+ "Dorchester": {
+  "lat": 50.71532,
+  "lon": -2.43813,
+  "source": "OS Open Names"
+ },
+ "Stretcholt": {
+  "lat": 51.19138,
+  "lon": -3.00848,
+  "source": "OS Open Names"
+ },
+ "Sampford Moor": {
+  "lat": 50.95366,
+  "lon": -3.2663,
+  "source": "OS Open Names"
+ },
+ "Kingsbury Episcopi": {
+  "lat": 50.98768,
+  "lon": -2.80629,
+  "source": "OS Open Names"
+ },
+ "Chard Junction": {
+  "lat": 50.83847,
+  "lon": -2.93484,
+  "source": "OS Open Names"
+ },
+ "Ashcott": {
+  "lat": 51.12912,
+  "lon": -2.81063,
+  "source": "OS Open Names"
+ },
+ "Forde Abbey": {
+  "lat": 50.84335,
+  "lon": -2.91201,
+  "source": "OpenStreetMap"
+ },
+ "Ashwick (near Dulverton)": {
+  "lat": 51.06141,
+  "lon": -3.58594,
+  "source": "OpenStreetMap"
  }
 }
