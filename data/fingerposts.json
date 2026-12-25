@@ -18284,7 +18284,7 @@
    "codes": [
     "A"
    ],
-   "notes": "Clean paint and clear lettering, with the cap in place. Stoke St Michael is a fraction of a mile and Oakhill is 2 and a fraction."
+   "notes": "Clean paint and clear lettering, with the cap in place."
   },
   "arms": [
    {
@@ -18307,15 +18307,15 @@
     "destinations": [
      {
       "text": "STOKE ST MICHAEL",
-      "miles": null,
+      "miles": 0.25,
       "place": "Stoke St Michael",
-      "legible": false
+      "legible": true
      },
      {
       "text": "OAKHILL",
-      "miles": null,
+      "miles": 2.25,
       "place": "Oakhill",
-      "legible": false
+      "legible": true
      }
     ]
    },
@@ -21549,6 +21549,303 @@
       "text": "SHEPTON BEAUCHAMP",
       "miles": 2.75,
       "place": "Shepton Beauchamp",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0333",
+  "name": "Castle of Comfort, B3134",
+  "area": "East Harptree",
+  "location": {
+   "lat": 51.27607,
+   "lon": -2.6555,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The caption says it is opposite the Castle of Comfort pub, and the B3134 arms and miles fit the junction there."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "D",
+    "G"
+   ],
+   "notes": "Dirty, with rust on the cap and collars, and the column leans. The lettering is clear. Compton Martin and East Harptree each read 2 and a fraction."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "COMPTON MARTIN",
+      "miles": null,
+      "place": "Compton Martin",
+      "legible": false
+     },
+     {
+      "text": "WEST HARPTREE",
+      "miles": 3,
+      "place": "West Harptree",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "EAST HARPTREE",
+      "miles": null,
+      "place": "East Harptree",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BLAGDON",
+      "miles": 6,
+      "place": "Blagdon",
+      "legible": true
+     },
+     {
+      "text": "BURRINGTON",
+      "miles": 6.25,
+      "place": "Burrington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PRIDDY",
+      "miles": 4,
+      "place": "Priddy",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": 6.25,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0334",
+  "name": "Greenway and Yallands Hill, Monkton Heathfield",
+  "area": "Monkton Heathfield",
+  "location": {
+   "lat": 51.03602,
+   "lon": -3.06555,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "No place was given. The four arms and the miles fit the junction of Greenway and Yallands Hill, half a mile from Bathpool."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with a small chip near the base. The photographer says it was refurbished a while back."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BATHPOOL",
+      "miles": 0.5,
+      "place": "Bathpool",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BRIDGWATER",
+      "miles": 8,
+      "place": "Bridgwater",
+      "legible": true
+     },
+     {
+      "text": "GLASTONBURY",
+      "miles": 19,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MINEHEAD",
+      "miles": 24.75,
+      "place": "Minehead",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": 2.25,
+      "place": "Taunton",
+      "legible": true
+     },
+     {
+      "text": "BARNSTAPLE",
+      "miles": 51.75,
+      "place": "Barnstaple",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0335",
+  "name": "Cheddar Cross, B3134 and B3371",
+  "area": "Priddy",
+  "location": {
+   "lat": 51.29301,
+   "lon": -2.68183,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The plate on the post reads Cheddar Cross, which is the junction of the B3134 and B3371."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "D"
+   ],
+   "notes": "The lettering is clear, but the arms are dirty and rust is spreading on the Cheddar arm and collars. Cheddar reads 5 and a fraction."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PRIDDY",
+      "miles": 6,
+      "place": "Priddy",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": 8.5,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COMPTON MARTIN",
+      "miles": 2.5,
+      "place": "Compton Martin",
+      "legible": true
+     },
+     {
+      "text": "WEST HARPTREE",
+      "miles": 2.75,
+      "place": "West Harptree",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BLAGDON",
+      "miles": 4,
+      "place": "Blagdon",
+      "legible": true
+     },
+     {
+      "text": "BURRINGTON",
+      "miles": 4.25,
+      "place": "Burrington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHEDDAR",
+      "miles": null,
+      "place": "Cheddar",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0336",
+  "name": "Copsewood Lane, Stone Allerton",
+  "area": "Stone Allerton",
+  "location": {
+   "lat": 51.25615,
+   "lon": -2.86318,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives Copsewood Lane, and the two arms fit the crossroads at its north end."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with a little wear at the foot of the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BADGWORTH",
+      "miles": 1,
+      "place": "Badgworth",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHAPEL ALLERTON",
+      "miles": 1,
+      "place": "Chapel Allerton",
+      "legible": true
+     },
+     {
+      "text": "MARK",
+      "miles": 3.5,
+      "place": "Mark",
       "legible": true
      }
     ]
