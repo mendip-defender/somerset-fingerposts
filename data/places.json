@@ -1833,6 +1833,36 @@
   "lon": -2.44225,
   "source": "OS Open Names"
  },
+ "Kingstone": {
+  "lat": 50.91791,
+  "lon": -2.88858,
+  "source": "OS Open Names"
+ },
+ "Dowlish Wake": {
+  "lat": 50.90942,
+  "lon": -2.88951,
+  "source": "OS Open Names"
+ },
+ "Ilton": {
+  "lat": 50.95467,
+  "lon": -2.92362,
+  "source": "OS Open Names"
+ },
+ "Isle Abbotts": {
+  "lat": 50.98282,
+  "lon": -2.9269,
+  "source": "OS Open Names"
+ },
+ "Puckington": {
+  "lat": 50.95855,
+  "lon": -2.89011,
+  "source": "OS Open Names"
+ },
+ "Tadwick": {
+  "lat": 51.43313,
+  "lon": -2.37273,
+  "source": "OS Open Names"
+ },
  "Cotley": {
   "lat": 50.85597,
   "lon": -2.99657,
