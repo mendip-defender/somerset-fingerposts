@@ -237,11 +237,14 @@ def lost_and_unknown(posts, lost, photos):
     unknown = [r for r in posts if r["location"]["lat"] is None]
     places = "".join(f'<h3 id="{r["id"].lower()}">{esc(r["name"])}</h3>{figs(r["id"], "Fingerpost: " + r["name"])}<p>{esc(r["location"]["method"])}</p>'
                      f'<p>{esc(r["condition"]["notes"])} <a href="{link(r)}">See record {r["id"]}</a></p>' for r in unknown)
-    arms = "".join(f'<h3 id="{a["id"].lower()}">{esc(a["text"])}</h3>{figs(a["id"], "Fingerpost arm: " + a["text"])}<p>{esc(a["notes"])}</p><p>{esc(a["origin"])}</p>' for a in lost)
+    show = lambda items: "".join(f'<h3 id="{a["id"].lower()}">{esc(a["text"])}</h3>{figs(a["id"], "Fingerpost arm: " + a["text"])}<p>{esc(a["notes"])}</p><p>{esc(a["origin"])}</p>' for a in items)
+    arms = show(a for a in lost if not a.get("old"))
+    old = show(a for a in lost if a.get("old"))
+    old = f"<h2>Known only from old photos</h2><p>We aren't sure where these stood or whether they survive, so they are not counted either.</p>{old}" if old else ""
     body = f"""<main class="wrap"><div class="text"><h1>Lost and unknown</h1>
 <p>Can you help place these? If you recognise a post, or know where an arm came from, comment in the <a href="{GROUP}">Facebook group</a> or <a href="{REPO}/issues/new?title=Lost+and+unknown">tell us on GitHub</a>.</p>
 <h2>Posts we can't place</h2><p>These posts are in the list but not on the map, because nothing in the photo settles where they are.</p>{places}
-<h2>Taken down or found loose</h2><p>These are not standing at the roadside, so they are not counted with the posts.</p>{arms}</div></main>"""
+<h2>Taken down or found loose</h2><p>These are not standing at the roadside, so they are not counted with the posts.</p>{arms}{old}</div></main>"""
     return page("Lost and unknown, Somerset fingerposts", body, "Somerset fingerposts we can't place, and arms no longer standing at the roadside.")
 
 
