@@ -112,7 +112,7 @@ def page(title, body, desc, root="", data=None):
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="stylesheet" href="{root}leaflet/leaflet.css"><link rel="stylesheet" href="{root}style.css"></head><body>
-<header><div class="wrap">{site}<nav aria-label="Main"><a href="{root}index.html">Map and list</a><a href="{root}handbook.html">Looking after posts</a><a href="{root}lost-arms.html">Lost arms</a><a href="{root}about.html">About</a></nav></div></header>
+<header><div class="wrap">{site}<nav aria-label="Main"><a href="{root}index.html">Map and list</a><a href="{root}handbook.html">Looking after posts</a><a href="{root}lost-and-unknown.html">Lost and unknown</a><a href="{root}about.html">About</a></nav></div></header>
 {body}
 <footer><div class="wrap"><p>Recorded from photos shared in a <a href="{GROUP}">Facebook group</a>, with the group owner's agreement.</p>
 <p>Map and most place positions © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p></div></footer>
@@ -232,15 +232,17 @@ def handbook(posts):
     return page("Looking after fingerposts, Somerset fingerposts", body, "The 2017 Somerset fingerpost handbook, its condition codes and what paint colours say about a post's age.")
 
 
-def lost_arms(lost, photos):
-    items = ""
-    for a in lost:
-        figs = "".join(f'<figure><img src="photos/{esc(p["photo"])}" alt="Fingerpost arm reading {esc(a["text"])}" loading="lazy"><figcaption>{credit(p)}</figcaption></figure>' for p in photos if p["post"] == a["id"])
-        items += (f'<h2 id="{a["id"].lower()}">{esc(a["text"])}</h2>{figs}<p>{esc(a["notes"])}</p>'
-                  f'<h3>Where it might have come from</h3><p>{esc(a["origin"])}</p>')
-    body = f"""<main class="wrap"><div class="text"><h1>Lost arms</h1>
-<p>These arms are no longer on a post. They are not on the map or counted with the posts. If you know where one stood, comment in the <a href="{GROUP}">Facebook group</a> or <a href="{REPO}/issues/new?title=Lost+arm">tell us on GitHub</a>.</p>{items}</div></main>"""
-    return page("Lost arms, Somerset fingerposts", body, "Fingerpost arms that are no longer on a post, and where they might have come from.")
+def lost_and_unknown(posts, lost, photos):
+    figs = lambda i, alt: "".join(f'<figure><img src="photos/{esc(p["photo"])}" alt="{esc(alt)}" loading="lazy"><figcaption>{credit(p)}</figcaption></figure>' for p in photos if p["post"] == i)
+    unknown = [r for r in posts if r["location"]["lat"] is None]
+    places = "".join(f'<h3 id="{r["id"].lower()}">{esc(r["name"])}</h3>{figs(r["id"], "Fingerpost: " + r["name"])}<p>{esc(r["location"]["method"])}</p>'
+                     f'<p>{esc(r["condition"]["notes"])} <a href="{link(r)}">See record {r["id"]}</a></p>' for r in unknown)
+    arms = "".join(f'<h3 id="{a["id"].lower()}">{esc(a["text"])}</h3>{figs(a["id"], "Fingerpost arm reading " + a["text"])}<p>{esc(a["notes"])}</p><p>{esc(a["origin"])}</p>' for a in lost)
+    body = f"""<main class="wrap"><div class="text"><h1>Lost and unknown</h1>
+<p>Can you help place these? If you recognise a post, or know where an arm came from, comment in the <a href="{GROUP}">Facebook group</a> or <a href="{REPO}/issues/new?title=Lost+and+unknown">tell us on GitHub</a>.</p>
+<h2>Posts we can't place</h2><p>These posts are in the list but not on the map, because nothing in the photo settles where they are.</p>{places}
+<h2>Arms without a post</h2><p>These arms are no longer on a post, so they are not counted with the posts.</p>{arms}</div></main>"""
+    return page("Lost and unknown, Somerset fingerposts", body, "Somerset fingerposts we can't place, and arms that are no longer on a post.")
 
 
 def table(posts):
@@ -266,7 +268,7 @@ def main():
     write = lambda n, s: (OUT / n).write_text(s, encoding="utf-8")
     write("index.html", index(posts, places, photos))
     write("handbook.html", handbook(posts))
-    write("lost-arms.html", lost_arms(lost, photos))
+    write("lost-and-unknown.html", lost_and_unknown(posts, lost, photos))
     write("about.html", about(posts))
     for r in posts:
         write(link(r), post(r, places, photos))
