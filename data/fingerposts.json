@@ -1922,14 +1922,14 @@
  },
  {
   "id": "SOM-0031",
-  "name": "West of Bathealton",
+  "name": "Road Hill, north-west of Bathealton",
   "area": "Bathealton",
   "location": {
-   "lat": 51.01191,
-   "lon": -3.32684,
-   "radius_m": 1500,
-   "confidence": "low",
-   "method": "Worked out from the places and miles on the arms."
+   "lat": 51.012607,
+   "lon": -3.318126,
+   "radius_m": 10,
+   "confidence": "exact",
+   "method": "Jack gave the position. The arms and miles fit the junction there."
   },
   "condition": {
    "grade": "fair",
