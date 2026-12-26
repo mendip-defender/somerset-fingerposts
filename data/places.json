@@ -2912,5 +2912,65 @@
   "lat": 51.26804,
   "lon": -2.23866,
   "source": "Ordnance Survey Open Names"
+ },
+ "Maesbury": {
+  "lat": 51.2222,
+  "lon": -2.5598,
+  "source": "OpenStreetMap"
+ },
+ "Woolminstone": {
+  "lat": 50.8676,
+  "lon": -2.8382,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stoke Bottom": {
+  "lat": 51.23022,
+  "lon": -2.48933,
+  "source": "OpenStreetMap"
+ },
+ "Worle": {
+  "lat": 51.3625,
+  "lon": -2.92403,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Wick St Lawrence": {
+  "lat": 51.38414,
+  "lon": -2.91311,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Bourton (near Wick St Lawrence)": {
+  "lat": 51.37663,
+  "lon": -2.88794,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Kewstoke": {
+  "lat": 51.36615,
+  "lon": -2.95533,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Merriott": {
+  "lat": 50.90956,
+  "lon": -2.79452,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Holton (near Wincanton)": {
+  "lat": 51.04061,
+  "lon": -2.44998,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Templecombe": {
+  "lat": 51.00172,
+  "lon": -2.41566,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Blandford Forum": {
+  "lat": 50.85699,
+  "lon": -2.16516,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Haymoor End": {
+  "lat": 51.02872,
+  "lon": -2.99299,
+  "source": "OpenStreetMap"
  }
 }
