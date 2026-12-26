@@ -1123,7 +1123,7 @@
    "lon": -3.019382,
    "radius_m": 10,
    "confidence": "exact",
-   "method": "Jack gave the position. The road south from the junction there leads to Beetham."
+   "method": "Position given by the site's owner. The road south from the junction there leads to Beetham."
   },
   "condition": {
    "grade": "good",
@@ -1929,7 +1929,7 @@
    "lon": -3.318126,
    "radius_m": 10,
    "confidence": "exact",
-   "method": "Jack gave the position. The arms and miles fit the junction there."
+   "method": "Position given by the site's owner. The arms and miles fit the junction there."
   },
   "condition": {
    "grade": "fair",
@@ -1996,7 +1996,7 @@
    "lon": -3.34182,
    "radius_m": 10,
    "confidence": "exact",
-   "method": "Jack gave the position. The lane to Waterrow leaves the road there."
+   "method": "Position given by the site's owner. The lane to Waterrow leaves the road there."
   },
   "condition": {
    "grade": "poor",
@@ -2069,7 +2069,7 @@
    "lon": -3.316187,
    "radius_m": 10,
    "confidence": "exact",
-   "method": "Jack gave the position. It stands by the drive to The Cottage Beyond, a holiday let."
+   "method": "Position given by the site's owner. It stands by the drive to The Cottage Beyond, a holiday let."
   },
   "condition": {
    "grade": "good",
@@ -2104,7 +2104,7 @@
    "lon": -3.367603,
    "radius_m": 10,
    "confidence": "exact",
-   "method": "Jack gave the position. The arms and miles fit the junction with Burrow Lane."
+   "method": "Position given by the site's owner. The arms and miles fit the junction with Burrow Lane."
   },
   "condition": {
    "grade": "good",
@@ -4024,7 +4024,7 @@
    "lon": -3.029584,
    "radius_m": 10,
    "confidence": "exact",
-   "method": "Jack gave the position. The junction has roads leading the right way for Membury, Stockland and Chard."
+   "method": "Position given by the site's owner. The junction has roads leading the right way for Membury, Stockland and Chard."
   },
   "condition": {
    "grade": "poor",
@@ -4086,7 +4086,7 @@
    "lon": -3.025874,
    "radius_m": 10,
    "confidence": "exact",
-   "method": "Jack gave the position. The arm and its miles fit the junction there."
+   "method": "Position given by the site's owner. The arm and its miles fit the junction there."
   },
   "condition": {
    "grade": "damaged",
