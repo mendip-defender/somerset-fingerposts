@@ -18640,7 +18640,7 @@
    "codes": [
     "C"
    ],
-   "notes": "Fresh paint and clear lettering, but branches are growing across the post and hide the miles to Compton Dando."
+   "notes": "Fresh paint and clear lettering, but branches are growing across the post."
   },
   "arms": [
    {
@@ -18667,9 +18667,9 @@
     "destinations": [
      {
       "text": "COMPTON DANDO",
-      "miles": null,
+      "miles": 1.5,
       "place": "Compton Dando",
-      "legible": false
+      "legible": true
      }
     ]
    }
@@ -25915,6 +25915,854 @@
       "miles": 5,
       "place": null,
       "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0401",
+  "name": "B3130, Norton Malreward turn",
+  "area": "Stanton Drew",
+  "location": {
+   "lat": 51.37101,
+   "lon": -2.57742,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The caption gives the Pensford road just outside Stanton Drew, and the B3130 plates and arms fit the turn for Norton Malreward."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "B"
+   ],
+   "notes": "The lettering is clear and the cap is in place, with some algae on the arms and a spot of rust on the column. A group member says many posts in this area have been refurbished by the parish councils of Publow with Pensford and of Stanton Drew."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PENSFORD",
+      "miles": 1.75,
+      "place": "Pensford",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 7,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NORTON MALREWARD",
+      "miles": null,
+      "place": "Norton Malreward",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHEW MAGNA",
+      "miles": 1.5,
+      "place": "Chew Magna",
+      "legible": true
+     },
+     {
+      "text": "CHEW STOKE",
+      "miles": 3,
+      "place": "Chew Stoke",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0402",
+  "name": "Neroche Road, east of Holman Clavel",
+  "area": "Otterford",
+  "location": {
+   "lat": 50.939116,
+   "lon": -3.105203,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "The caption gives the Blackdown Hills. The miles fit the lane junction just east of Holman Clavel, where they are slightly shorter than on the post at the crossroads."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "F"
+   ],
+   "notes": "The paint and lettering are sound, but one arm has broken off. Liz Dyer thinks it read Churchstanton or Churchinford."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WELLINGTON",
+      "miles": 6.5,
+      "place": "Wellington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STAPLE FITZPAINE",
+      "miles": 4.75,
+      "place": "Staple Fitzpaine",
+      "legible": true
+     },
+     {
+      "text": "CHARD",
+      "miles": 9,
+      "place": "Chard",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0403",
+  "name": "Golden Jubilee signpost, Cheddar",
+  "area": "Cheddar",
+  "location": {
+   "lat": 51.2754,
+   "lon": -2.77664,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives Cheddar. Clarke's shop stands behind the post, and the arms fit the junction by the market cross."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "D",
+    "E",
+    "G"
+   ],
+   "notes": "A town signpost put up for the Golden Jubilee in 2002, not a county road post. The arms end in pointing hands. The paint is peeling, there is heavy rust under the arms, and the column leans."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LEISURE CENTRE",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "THE GORGE",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ST ANDREW'S CHURCH",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "other",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0404",
+  "name": "Clutton arm, place not known",
+  "area": "Not known",
+  "location": {
+   "lat": null,
+   "lon": null,
+   "radius_m": null,
+   "confidence": "unknown",
+   "method": "The only arm that can be read is Clutton. Leaves hide any miles, and no place was given."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "E",
+    "F"
+   ],
+   "notes": "The arms, cap and column are covered in rust and the hedge has grown right round them. Another arm has broken off."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CLUTTON",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0405",
+  "name": "Withypool arm, Ball Cottage, Winsford",
+  "area": "Winsford",
+  "location": {
+   "lat": 51.105,
+   "lon": -3.5635,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "No place was given. The single Withypool 3¾ arm matches the Exmoor historic record for the post at Ball Cottage in Winsford, which gives a grid reference."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "The lettering is clear and the cap is in place, but rust is showing through the paint on the arm and collar."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WITHYPOOL",
+      "miles": 3.75,
+      "place": "Withypool",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": "https://www.exmoorher.co.uk/Monument/MEM23406",
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0406",
+  "name": "Blagrove's Road, Hillcommon",
+  "area": "Oake",
+  "location": {
+   "lat": 51.02489,
+   "lon": -3.21955,
+   "radius_m": 400,
+   "confidence": "medium",
+   "method": "No place was given. Blagroves Farm is at Hillcommon, and the pin is where the farm lane leaves Blagrove's Road."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place, but an evergreen hedge has grown round it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BLAGROVES",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0407",
+  "name": "Withy Wood Lane, south of Cranmore",
+  "area": "Cranmore",
+  "location": {
+   "lat": 51.18453,
+   "lon": -2.47275,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The caption gives a walk around Cranmore Tower. The arms and miles fit the junction on Withy Wood Lane, just south of Cranmore."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "The lettering is clear, but the paint is flaking off the arms and column, and the cap is rusting."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CRANMORE",
+      "miles": 0.25,
+      "place": "Cranmore",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHESTERBLADE",
+      "miles": 1.5,
+      "place": "Chesterblade",
+      "legible": true
+     },
+     {
+      "text": "BATCOMBE",
+      "miles": 3,
+      "place": "Batcombe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WANSTROW",
+      "miles": null,
+      "place": "Wanstrow",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0408",
+  "name": "The Avenue, Broomfield",
+  "area": "Broomfield",
+  "location": {
+   "lat": 51.08078,
+   "lon": -3.11425,
+   "radius_m": 60,
+   "confidence": "exact",
+   "method": "The name plate reads The Avenue, Quantock Hills, and the arms fit the junction of Church Road and Broomfield Road."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "D"
+   ],
+   "notes": "The lettering can be read, but the arms are dirty and rust is showing on two of them. A footpath marker stands against the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "KINGSTON ST. MARY",
+      "miles": 1.5,
+      "place": "Kingston St Mary",
+      "legible": true
+     },
+     {
+      "text": "NORTH PETHERTON",
+      "miles": 5,
+      "place": "North Petherton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BISHOPS LYDEARD",
+      "miles": 5.5,
+      "place": "Bishops Lydeard",
+      "legible": false
+     },
+     {
+      "text": "NETHER STOWEY",
+      "miles": 6.25,
+      "place": "Nether Stowey",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FYNE COURT",
+      "miles": null,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "BROOMFIELD CHURCH",
+      "miles": 0.5,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ENMORE",
+      "miles": 2.75,
+      "place": "Enmore",
+      "legible": true
+     },
+     {
+      "text": "SPAXTON",
+      "miles": 5,
+      "place": "Spaxton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0409",
+  "name": "Park Gate, near Kingston St Mary",
+  "area": "Kingston St Mary",
+  "location": {
+   "lat": 51.05248,
+   "lon": -3.09246,
+   "radius_m": 60,
+   "confidence": "exact",
+   "method": "The name plate reads Park Gate, and the arms fit the junction of Volis Hill and Pitcher's Hill."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place, but the hedge hides the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "KINGSTON ST. MARY",
+      "miles": 1.25,
+      "place": "Kingston St Mary",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": 2.75,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BROOMFIELD",
+      "miles": 2.75,
+      "place": "Broomfield",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0410",
+  "name": "Volis Cross, near Kingston St Mary",
+  "area": "Broomfield",
+  "location": {
+   "lat": 51.06509,
+   "lon": -3.0946,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The name plate reads Volis Cross, which is on the map, and the arms agree."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "B"
+   ],
+   "notes": "The lettering is clear and the cap is in place, with a little dirt on the arms."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TAUNTON",
+      "miles": 3,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BROOMFIELD",
+      "miles": 2,
+      "place": "Broomfield",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEST MONKTON",
+      "miles": 2.75,
+      "place": "West Monkton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KINGSTON ST. MARY",
+      "miles": null,
+      "place": "Kingston St Mary",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0411",
+  "name": "A358 at Flaxpool, Crowcombe",
+  "area": "Crowcombe",
+  "location": {
+   "lat": 51.10873,
+   "lon": -3.22601,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The caption gives Flaxpool, and the miles on the lost arm fit the turn for Crowcombe Heathfield."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "F"
+   ],
+   "notes": "The column and cap are clean, but the only arm has broken off, leaving the first letters. The second photo shows it complete in spring 2022. Adam Thomas says it broke not long afterwards. The wording here comes from that older photo."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CROWCOMBE STATION",
+      "miles": 0.75,
+      "place": "Crowcombe Station",
+      "legible": true
+     },
+     {
+      "text": "CROWCOMBE HEATHFIELD",
+      "miles": 1,
+      "place": "Crowcombe Heathfield",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0412",
+  "name": "Lowtrow Cross, B3190",
+  "area": "Upton",
+  "location": {
+   "lat": 51.05338,
+   "lon": -3.41835,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The caption gives the Brendon Hills. The B3190 plate and the miles fit Lowtrow Cross, beside the inn."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "B"
+   ],
+   "notes": "The lettering is clear and the cap is in place, with some dirt on the column and arms. A brown sign for Wimbleball Lake is fixed to it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "UPTON",
+      "miles": 1,
+      "place": "Upton",
+      "legible": true
+     },
+     {
+      "text": "BAMPTON",
+      "miles": 6.75,
+      "place": "Bampton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SKILGATE",
+      "miles": 2,
+      "place": "Skilgate",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHIPSTABLE",
+      "miles": 4.5,
+      "place": "Chipstable",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0413",
+  "name": "Kingsland Lane, near Withiel Florey",
+  "area": "Brompton Regis",
+  "location": {
+   "lat": 51.09688,
+   "lon": -3.45004,
+   "radius_m": 1000,
+   "confidence": "medium",
+   "method": "The caption gives the Brendon Hills, and the arms have no miles. The best fit is the lane junction by Withiel Florey, where Kingsland Lane leaves for Gupworthy."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "B"
+   ],
+   "notes": "Clear lettering and sound paint, with the cap in place and a little dirt on the arms."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WATCHET",
+      "miles": null,
+      "place": "Watchet",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BROMPTON REGIS",
+      "miles": null,
+      "place": "Brompton Regis",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BLAGDON FORD & GUPWORTHY ONLY",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0414",
+  "name": "Beech Tree Cross, near Brompton Regis",
+  "area": "Brompton Regis",
+  "location": {
+   "lat": 51.05998,
+   "lon": -3.51563,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The name plate reads Beech Tree Cross, which is on the map, and the arms agree."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. Two brown tourist signs are fixed to it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "DULVERTON",
+      "miles": 3.25,
+      "place": "Dulverton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BROMPTON REGIS",
+      "miles": 1.25,
+      "place": "Brompton Regis",
+      "legible": true
+     },
+     {
+      "text": "WIMBLEBALL LAKE",
+      "miles": 3,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MINEHEAD",
+      "miles": 13.5,
+      "place": "Minehead",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0415",
+  "name": "Machine Cross, A396 near Dulverton",
+  "area": "Dulverton",
+  "location": {
+   "lat": 51.03827,
+   "lon": -3.51887,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The name plate reads Machine Cross, which is on the map, and the A396 plates agree."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BROMPTON REGIS",
+      "miles": 4,
+      "place": "Brompton Regis",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BAMPTON",
+      "miles": 4.5,
+      "place": "Bampton",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DULVERTON",
+      "miles": 1.5,
+      "place": "Dulverton",
+      "legible": false
+     },
+     {
+      "text": "MINEHEAD",
+      "miles": 17.5,
+      "place": "Minehead",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TIVERTON",
+      "miles": 11.5,
+      "place": "Tiverton",
+      "legible": false
+     },
+     {
+      "text": "EXETER",
+      "miles": 26,
+      "place": "Exeter",
+      "legible": true
      }
     ]
    }
