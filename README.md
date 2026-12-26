@@ -1,5 +1,7 @@
 # Somerset fingerposts
 
+**See the map: https://mendip-defender.github.io/somerset-fingerposts/**
+
 A map and record of Somerset's old fingerposts: where they stand, what their arms say and what condition they are in. A Python script turns the records into a static website, which GitHub Pages hosts.
 
 ## Build it
