@@ -4001,14 +4001,14 @@
  },
  {
   "id": "SOM-0064",
-  "name": "Animal sanctuary sign, near Wambrook",
+  "name": "Mounter's Hill, west of Wambrook",
   "area": "Wambrook",
   "location": {
-   "lat": 50.85,
-   "lon": -3.03,
-   "radius_m": 2500,
-   "confidence": "low",
-   "method": "No miles are given. It may be just over the border in Devon."
+   "lat": 50.860728,
+   "lon": -3.029584,
+   "radius_m": 10,
+   "confidence": "exact",
+   "method": "Jack gave the position. The junction has roads leading the right way for Membury, Stockland and Chard."
   },
   "condition": {
    "grade": "poor",
