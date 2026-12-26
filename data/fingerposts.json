@@ -1989,18 +1989,18 @@
  },
  {
   "id": "SOM-0032",
-  "name": "East of Waterrow",
+  "name": "Near Hellings Cross, east of Waterrow",
   "area": "Bathealton",
   "location": {
-   "lat": 51.01922,
-   "lon": -3.34027,
-   "radius_m": 1200,
-   "confidence": "low",
-   "method": "Worked out from the places and miles on the arms."
+   "lat": 51.016373,
+   "lon": -3.34182,
+   "radius_m": 10,
+   "confidence": "exact",
+   "method": "Jack gave the position. The lane to Waterrow leaves the road there."
   },
   "condition": {
    "grade": "poor",
-   "notes": "Both arms and the cap are heavily rusted.",
+   "notes": "The arms and the cap are heavily rusted. A third arm, for Venn Cross and Bampton, is hidden in the photo; Jack read it on the spot.",
    "codes": [
     "E"
    ]
@@ -2026,15 +2026,31 @@
     "destinations": [
      {
       "text": "WATERROW",
-      "miles": 0.75,
+      "miles": 0.5,
       "place": "Waterrow",
-      "legible": false
+      "legible": true
      },
      {
       "text": "CHIPSTABLE",
       "miles": 1.75,
       "place": "Chipstable",
       "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "VENN CROSS",
+      "miles": 0.75,
+      "place": "Venn Cross",
+      "legible": true
+     },
+     {
+      "text": "BAMPTON",
+      "miles": 7,
+      "place": "Bampton",
+      "legible": true
      }
     ]
    }
