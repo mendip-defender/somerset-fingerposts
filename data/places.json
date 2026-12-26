@@ -2752,5 +2752,25 @@
   "lat": 50.94866,
   "lon": -2.67811,
   "source": "Ordnance Survey Open Names"
+ },
+ "Norton Malreward": {
+  "lat": 51.38258,
+  "lon": -2.57408,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Spaxton": {
+  "lat": 51.12722,
+  "lon": -3.1077,
+  "source": "Ordnance Survey Open Names"
+ },
+ "West Monkton": {
+  "lat": 51.04909,
+  "lon": -3.05675,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Crowcombe Heathfield": {
+  "lat": 51.09913,
+  "lon": -3.23564,
+  "source": "Ordnance Survey Open Names"
  }
 }
