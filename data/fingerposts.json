@@ -4079,14 +4079,14 @@
  },
  {
   "id": "SOM-0065",
-  "name": "Beyond Wambrook",
+  "name": "Lane junction west of Higher Wambrook",
   "area": "Wambrook",
   "location": {
-   "lat": 50.855,
-   "lon": -3.02,
-   "radius_m": 2000,
-   "confidence": "low",
-   "method": "Worked out from the places and miles on the arms. Both places are on one arm, so the pin is rough."
+   "lat": 50.867882,
+   "lon": -3.025874,
+   "radius_m": 10,
+   "confidence": "exact",
+   "method": "Jack gave the position. The arm and its miles fit the junction there."
   },
   "condition": {
    "grade": "damaged",
