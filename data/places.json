@@ -2972,5 +2972,100 @@
   "lat": 51.02872,
   "lon": -2.99299,
   "source": "OpenStreetMap"
+ },
+ "Capland": {
+  "lat": 50.96428,
+  "lon": -2.98976,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Cross": {
+  "lat": 51.28899,
+  "lon": -2.8448,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Draycott (near Cheddar)": {
+  "lat": 51.25555,
+  "lon": -2.75031,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Dundry": {
+  "lat": 51.399,
+  "lon": -2.63786,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Dunkerton": {
+  "lat": 51.33272,
+  "lon": -2.41688,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Edithmead": {
+  "lat": 51.2373,
+  "lon": -2.96177,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Felton": {
+  "lat": 51.38883,
+  "lon": -2.6846,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Hutton": {
+  "lat": 51.3244,
+  "lon": -2.93279,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Langaller": {
+  "lat": 51.03572,
+  "lon": -3.04706,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Lower Godney": {
+  "lat": 51.18182,
+  "lon": -2.75675,
+  "source": "Ordnance Survey Open Names"
+ },
+ "North Cheriton": {
+  "lat": 51.02998,
+  "lon": -2.44361,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Nyland": {
+  "lat": 51.25213,
+  "lon": -2.77302,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Rodney Stoke": {
+  "lat": 51.24606,
+  "lon": -2.74013,
+  "source": "Ordnance Survey Open Names"
+ },
+ "South Brewham": {
+  "lat": 51.12399,
+  "lon": -2.39985,
+  "source": "Ordnance Survey Open Names"
+ },
+ "South Stoke": {
+  "lat": 51.35251,
+  "lon": -2.35717,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stourton": {
+  "lat": 51.10533,
+  "lon": -2.31371,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Tytherington": {
+  "lat": 51.20684,
+  "lon": -2.33312,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Sharpham": {
+  "lat": 51.1498,
+  "lon": -2.7555,
+  "source": "OpenStreetMap"
+ },
+ "Southwick (near Mark)": {
+  "lat": 51.2171,
+  "lon": -2.9217,
+  "source": "OpenStreetMap"
  }
 }
