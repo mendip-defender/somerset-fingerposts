@@ -2062,14 +2062,14 @@
  },
  {
   "id": "SOM-0033",
-  "name": "The Cottage Beyond",
+  "name": "The Cottage Beyond, Bullock Field Hill",
   "area": "Kittisford",
   "location": {
-   "lat": 50.9929,
-   "lon": -3.3158,
-   "radius_m": 1500,
-   "confidence": "low",
-   "method": "The Cottage Beyond is a holiday let near Kittisford. The pin is the village, not the house."
+   "lat": 51.000715,
+   "lon": -3.316187,
+   "radius_m": 10,
+   "confidence": "exact",
+   "method": "Jack gave the position. It stands by the drive to The Cottage Beyond, a holiday let."
   },
   "condition": {
    "grade": "good",
