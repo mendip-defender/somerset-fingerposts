@@ -1116,14 +1116,14 @@
  },
  {
   "id": "SOM-0018",
-  "name": "Beetham turn",
-  "area": "Whitestaunton",
+  "name": "Beetham turn, Street Ash",
+  "area": "Street Ash",
   "location": {
-   "lat": 50.90886,
-   "lon": -3.02719,
-   "radius_m": 1300,
-   "confidence": "low",
-   "method": "Worked out from the places and miles on the arms."
+   "lat": 50.912793,
+   "lon": -3.019382,
+   "radius_m": 10,
+   "confidence": "exact",
+   "method": "Jack gave the position. The road south from the junction there leads to Beetham."
   },
   "condition": {
    "grade": "good",
