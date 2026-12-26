@@ -2856,11 +2856,11 @@
   "name": "Ashwick, north of Oakhill",
   "area": "Ashwick",
   "location": {
-   "lat": 51.2288,
-   "lon": -2.52565,
-   "radius_m": 350,
-   "confidence": "medium",
-   "method": "Worked out from the places and miles on the arms."
+   "lat": 51.228833,
+   "lon": -2.525972,
+   "radius_m": 10,
+   "confidence": "exact",
+   "method": "Position given by the site's owner. The arms and miles fit the junction on Pound Lane there."
   },
   "condition": {
    "grade": "fair",
@@ -2932,11 +2932,11 @@
   "name": "Pound Lane, Oakhill",
   "area": "Ashwick",
   "location": {
-   "lat": 51.22749,
-   "lon": -2.53634,
-   "radius_m": 80,
-   "confidence": "high",
-   "method": "The distances fit the junction at Galley Batch, and a Pound Lane street sign is across the road."
+   "lat": 51.227462,
+   "lon": -2.536273,
+   "radius_m": 10,
+   "confidence": "exact",
+   "method": "Position given by the site's owner. The arms and miles fit the junction at Galley Batch, and a Pound Lane street sign is across the road."
   },
   "condition": {
    "grade": "fair",
