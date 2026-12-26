@@ -2607,5 +2607,85 @@
   "lat": 51.19651,
   "lon": -2.58885,
   "source": "Ordnance Survey Open Names"
+ },
+ "High Littleton": {
+  "lat": 51.32377,
+  "lon": -2.51051,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Limpley Stoke": {
+  "lat": 51.3475,
+  "lon": -2.31783,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Hallatrow": {
+  "lat": 51.31287,
+  "lon": -2.52279,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Oborne": {
+  "lat": 50.96478,
+  "lon": -2.49273,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Milborne Port": {
+  "lat": 50.96631,
+  "lon": -2.4606,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Milborne Wick": {
+  "lat": 50.98489,
+  "lon": -2.47349,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Sandford Orcas": {
+  "lat": 50.98505,
+  "lon": -2.53756,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Rimpton": {
+  "lat": 50.99248,
+  "lon": -2.56043,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Chilthorne Domer": {
+  "lat": 50.96592,
+  "lon": -2.67917,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Holcombe Rogus": {
+  "lat": 50.96043,
+  "lon": -3.34348,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Burlescombe": {
+  "lat": 50.94163,
+  "lon": -3.31805,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Culmstock": {
+  "lat": 50.91747,
+  "lon": -3.27989,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Uffculme": {
+  "lat": 50.90612,
+  "lon": -3.3277,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Cullompton": {
+  "lat": 50.8552,
+  "lon": -3.39276,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stowell": {
+  "lat": 50.99826,
+  "lon": -2.45593,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Charlton Horethorne": {
+  "lat": 51.01006,
+  "lon": -2.4781,
+  "source": "Ordnance Survey Open Names"
  }
 }
