@@ -2042,22 +2042,6 @@
     "destinations": [
      {
       "text": "VENN CROSS",
-      "miles": 0.75,
-      "place": "Venn Cross",
-      "legible": true
-     },
-     {
-      "text": "BAMPTON",
-      "miles": 7,
-      "place": "Bampton",
-      "legible": true
-     }
-    ]
-   },
-   {
-    "destinations": [
-     {
-      "text": "VENN CROSS",
       "miles": 1.75,
       "place": "Venn Cross",
       "legible": true
