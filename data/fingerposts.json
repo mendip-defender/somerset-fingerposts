@@ -23973,5 +23973,1076 @@
   "era": "current",
   "reference": null,
   "added": "2026-12-25"
+ },
+ {
+  "id": "SOM-0370",
+  "name": "B3124 and Holly Lane, Clevedon",
+  "area": "Clevedon",
+  "location": {
+   "lat": 51.44773,
+   "lon": -2.83786,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The caption gives the bottom of Holly Lane, which meets the B3124 here."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "E"
+   ],
+   "notes": "The post is very rusty and a hedge has nearly buried it. The photos shared in the group are not shown because we can't be sure who took them."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CLEVEDON",
+      "miles": 1,
+      "place": "Clevedon",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0371",
+  "name": "A368 and Fry's Lane, Burrington",
+  "area": "Burrington",
+  "location": {
+   "lat": 51.33283,
+   "lon": -2.74987,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The Burrington name plate and the quarter of a mile to Burrington Combe fit the turn into the village from the A368."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "B",
+    "C"
+   ],
+   "notes": "Sound paint and clear lettering, with the cap in place. There is a little dirt on the arms, and a bush has grown round the post and hides part of the Burrington arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BURRINGTON COMBE",
+      "miles": 0.25,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BURRINGTON",
+      "miles": null,
+      "place": "Burrington",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0372",
+  "name": "Timsbury Road and The Mead, Farmborough",
+  "area": "Farmborough",
+  "location": {
+   "lat": 51.34372,
+   "lon": -2.48302,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The arms, the miles and the signs for the village hall and shop fit the junction of Timsbury Road and The Mead."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "D",
+    "E"
+   ],
+   "notes": "The cap and two arms are covered in rust, and paint is flaking off the column. The Timsbury arm is newer and clean. The miles to Farmborough are hidden by rust."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FARMBOROUGH",
+      "miles": null,
+      "place": "Farmborough",
+      "legible": false
+     },
+     {
+      "text": "HIGH LITTLETON",
+      "miles": 2.5,
+      "place": "High Littleton",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PRISTON",
+      "miles": 2.25,
+      "place": "Priston",
+      "legible": false
+     },
+     {
+      "text": "BATH",
+      "miles": 7.5,
+      "place": "Bath",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TIMSBURY",
+      "miles": 1.5,
+      "place": "Timsbury",
+      "legible": true
+     },
+     {
+      "text": "CAMERTON",
+      "miles": 3,
+      "place": "Camerton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0373",
+  "name": "B3116 and Gypsy Lane, Burnett",
+  "area": "Burnett",
+  "location": {
+   "lat": 51.39082,
+   "lon": -2.48447,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The arms and miles fit the junction of the B3116 and Gypsy Lane, north of Burnett."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "The lettering is clear, but there is rust on the cap, collars and arms. The Keynsham and Marksbury arms have an unusual curved end."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CORSTON",
+      "miles": 2,
+      "place": "Corston",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KEYNSHAM",
+      "miles": 1.75,
+      "place": "Keynsham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MARKSBURY",
+      "miles": null,
+      "place": "Marksbury",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": null,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0374",
+  "name": "Nailsea Wall Lane and Nailsea Moor Lane, Nailsea",
+  "area": "Nailsea",
+  "location": {
+   "lat": 51.41812,
+   "lon": -2.80037,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The arms and miles fit the junction of Nailsea Wall Lane and Nailsea Moor Lane."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Sound paint and clear lettering, with the cap in place. Undergrowth is climbing the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NAILSEA",
+      "miles": 2.25,
+      "place": "Nailsea",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KENN",
+      "miles": 2,
+      "place": "Kenn",
+      "legible": true
+     },
+     {
+      "text": "CLEVEDON",
+      "miles": 3.75,
+      "place": "Clevedon",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHELVEY",
+      "miles": 1.5,
+      "place": "Chelvey",
+      "legible": true
+     },
+     {
+      "text": "WEST TOWN",
+      "miles": 2.5,
+      "place": "West Town",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0375",
+  "name": "Brassknocker Hill and Church Lane, Monkton Combe",
+  "area": "Monkton Combe",
+  "location": {
+   "lat": 51.35957,
+   "lon": -2.31765,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The three arms fit the junction where Church Lane leaves Brassknocker Hill for Monkton Combe."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "MONKTON COMBE",
+      "miles": null,
+      "place": "Monkton Combe",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BATH",
+      "miles": null,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LIMPLEY STOKE",
+      "miles": null,
+      "place": "Limpley Stoke",
+      "legible": true
+     },
+     {
+      "text": "WARMINSTER",
+      "miles": null,
+      "place": "Warminster",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0376",
+  "name": "Bath Road and Britten's Hill, Paulton",
+  "area": "Paulton",
+  "location": {
+   "lat": 51.31109,
+   "lon": -2.49468,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The Britten's Hill name plate and the miles fit the crossroads with Bath Road."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "The arms are clean and clear, but paint is flaking off the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "HALLATROW",
+      "miles": 1,
+      "place": "Hallatrow",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": 10,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "RADFORD",
+      "miles": 1,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "TIMSBURY",
+      "miles": 2,
+      "place": "Timsbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MIDSOMER NORTON",
+      "miles": 2.25,
+      "place": "Midsomer Norton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0377",
+  "name": "A39 and B3115, Crossways, near Farmborough",
+  "area": "Farmborough",
+  "location": {
+   "lat": 51.33456,
+   "lon": -2.50961,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The arms and the mile and a half to Timsbury fit the junction of the A39 and the B3115."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "The lettering is clear, but there is rust on the cap and collars. The Timsbury arm is a different colour from the others."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BRISTOL",
+      "miles": null,
+      "place": "Bristol",
+      "legible": true
+     },
+     {
+      "text": "BATH",
+      "miles": null,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FROME",
+      "miles": null,
+      "place": "Frome",
+      "legible": true
+     },
+     {
+      "text": "PAULTON",
+      "miles": null,
+      "place": "Paulton",
+      "legible": true
+     },
+     {
+      "text": "M. S. NORTON",
+      "miles": null,
+      "place": "Midsomer Norton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TIMSBURY",
+      "miles": 1.5,
+      "place": "Timsbury",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0378",
+  "name": "Furlong Lane railway bridge, near Milborne Wick",
+  "area": "Milborne Wick",
+  "location": {
+   "lat": 50.97601,
+   "lon": -2.47938,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The caption gives Furlong Lane and the bridge over the railway."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Fresh paint and clear lettering, with the cap in place. Tim Beer says he had reported it as needing repair."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "OBORNE",
+      "miles": 1,
+      "place": "Oborne",
+      "legible": true
+     },
+     {
+      "text": "SHERBORNE",
+      "miles": 3,
+      "place": "Sherborne",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MILBORNE PORT",
+      "miles": 1,
+      "place": "Milborne Port",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MILBORNE WICK",
+      "miles": 1,
+      "place": "Milborne Wick",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0379",
+  "name": "B3148 and Great Pit Lane, Rimpton",
+  "area": "Rimpton",
+  "location": {
+   "lat": 50.97881,
+   "lon": -2.56304,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The caption gives Rimpton parish. The mile to Sandford Orcas fits Crossways Farm, where Great Pit Lane meets the B3148."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Fresh paint and clear lettering, with the cap in place. Trevor Tuck says Rimpton Parish Council had it refurbished, with thanks to Somerset Forge Ltd, Tim Beer and a heritage grant."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SANDFORD ORCAS",
+      "miles": 1,
+      "place": "Sandford Orcas",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0380",
+  "name": "B3148 and Rowbarrow Hill, Rimpton",
+  "area": "Rimpton",
+  "location": {
+   "lat": 50.97911,
+   "lon": -2.56334,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives Rimpton parish. The B3148 plates and the miles fit the crossroads at Crossways Farm, on the Dorset border."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "C"
+   ],
+   "notes": "Refurbished, with all five arms in place, but a hedge has grown up on both sides. Trevor Tuck says Rimpton Parish Council had it done, with thanks to Somerset Forge Ltd, Tim Beer and a heritage grant. The last photo shows it before the work, with two of the arms broken off short."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ADBER",
+      "miles": 1,
+      "place": "Adber",
+      "legible": true
+     },
+     {
+      "text": "TRENT",
+      "miles": 1.5,
+      "place": "Trent",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "RIMPTON",
+      "miles": 1,
+      "place": "Rimpton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MUDFORD",
+      "miles": 2.75,
+      "place": "Mudford",
+      "legible": false
+     },
+     {
+      "text": "YEOVIL",
+      "miles": 5.5,
+      "place": "Yeovil",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MARSTON MAGNA",
+      "miles": 1.75,
+      "place": "Marston Magna",
+      "legible": false
+     },
+     {
+      "text": "SPARKFORD",
+      "miles": 4.5,
+      "place": "Sparkford",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SHERBORNE",
+      "miles": 3.5,
+      "place": "Sherborne",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0381",
+  "name": "Halfway House, A37, Chilthorne Domer",
+  "area": "Chilthorne Domer",
+  "location": {
+   "lat": 50.97258,
+   "lon": -2.67095,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The caption gives Ilchester Road, Chilthorne Domer, and the Halfway House inn stands behind the post."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHILTHORNE DOMER",
+      "miles": null,
+      "place": "Chilthorne Domer",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ILCHESTER",
+      "miles": 2,
+      "place": "Ilchester",
+      "legible": true
+     },
+     {
+      "text": "SHEPTON MALLET",
+      "miles": 17,
+      "place": "Shepton Mallet",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "YEOVIL",
+      "miles": null,
+      "place": "Yeovil",
+      "legible": false
+     },
+     {
+      "text": "DORCHESTER",
+      "miles": 23.75,
+      "place": "Dorchester",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0382",
+  "name": "Wellington arm, near Wellington",
+  "area": "Wellington",
+  "location": {
+   "lat": 50.96631,
+   "lon": -3.27273,
+   "radius_m": 3000,
+   "confidence": "low",
+   "method": "The caption gives the Wellington area. The only arm reads Wellington 2½, which fits several lanes. The pin is at Beam Bridge, south-west of the town, as a guess."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "D",
+    "E"
+   ],
+   "notes": "The one arm is rusting through its paint, and ivy covers the column. An empty collar shows where another arm may have been."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WELLINGTON",
+      "miles": 2.5,
+      "place": "Wellington",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0383",
+  "name": "Lanes near Thorne St Margaret",
+  "area": "Thorne St Margaret",
+  "location": {
+   "lat": 50.984556,
+   "lon": -3.299881,
+   "radius_m": 2500,
+   "confidence": "low",
+   "method": "The caption gives the Wellington area. The arms put it about a mile from Thorne St Margaret, but we cannot tell which junction. The pin is at a likely one, east of Cothay."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "C",
+    "D",
+    "E"
+   ],
+   "notes": "Two of the arms and the cap are badly rusted, and a hedge has nearly buried the post. The other distances cannot be read for certain."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "THORNE ST MARGARET",
+      "miles": 1,
+      "place": "Thorne St Margaret",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HOLCOMBE ROGUS",
+      "miles": null,
+      "place": "Holcombe Rogus",
+      "legible": false
+     },
+     {
+      "text": "BURLESCOMBE",
+      "miles": null,
+      "place": "Burlescombe",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WELLINGTON",
+      "miles": null,
+      "place": "Wellington",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0384",
+  "name": "Peacehay Lane, Sampford Moor",
+  "area": "Sampford Arundel",
+  "location": {
+   "lat": 50.95088,
+   "lon": -3.27318,
+   "radius_m": 700,
+   "confidence": "medium",
+   "method": "The caption gives the Wellington area. The arms and miles fit the end of Peacehay Lane best, close to the Devon border."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "D",
+    "E",
+    "F"
+   ],
+   "notes": "Two arms have been repainted and are clear. The cap and the Peacehay arm are covered in rust, and a fourth arm has broken off, leaving only the first letters."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PEACEHAY",
+      "miles": null,
+      "place": null,
+      "legible": false
+     },
+     {
+      "text": "MARLANDS",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "W…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     },
+     {
+      "text": "TA…",
+      "miles": null,
+      "place": null,
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CULMSTOCK",
+      "miles": 2.75,
+      "place": "Culmstock",
+      "legible": true
+     },
+     {
+      "text": "UFFCULME",
+      "miles": 4,
+      "place": "Uffculme",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CULLOMPTON",
+      "miles": 10,
+      "place": "Cullompton",
+      "legible": true
+     },
+     {
+      "text": "EXETER",
+      "miles": 22.5,
+      "place": "Exeter",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0385",
+  "name": "Mark Causeway and Harp Road, Mark",
+  "area": "Mark",
+  "location": {
+   "lat": 51.22444,
+   "lon": -2.91139,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "The caption gives Godney, but the seven distances fit the crossroads on Mark Causeway, about 8 miles north-west of there."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "B",
+    "D"
+   ],
+   "notes": "The lettering is clear and the cap is in place, with some dirt and a little rust on the arms and column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "HIGHBRIDGE",
+      "miles": 3.5,
+      "place": "Highbridge",
+      "legible": true
+     },
+     {
+      "text": "BURNHAM-ON-SEA",
+      "miles": 5.5,
+      "place": "Burnham-on-Sea",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MARK",
+      "miles": 1.75,
+      "place": "Mark",
+      "legible": true
+     },
+     {
+      "text": "WELLS",
+      "miles": 13.5,
+      "place": "Wells",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BRENT KNOLL",
+      "miles": 4,
+      "place": "Brent Knoll",
+      "legible": true
+     },
+     {
+      "text": "WESTON-S-MARE",
+      "miles": 12,
+      "place": "Weston-super-Mare",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "GLASTONBURY",
+      "miles": 10.5,
+      "place": "Glastonbury",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0386",
+  "name": "Milborne Wick crossroads",
+  "area": "Milborne Wick",
+  "location": {
+   "lat": 50.98493,
+   "lon": -2.47348,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The caption gives the middle of Milborne Wick, and the mission church stands behind the post."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Fresh paint and clear lettering, with the cap in place. It has been restored: the second photo shows it a year earlier, when it was rusty."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "STOWELL",
+      "miles": 1.25,
+      "place": "Stowell",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHARLTON HORETHORNE",
+      "miles": 1.75,
+      "place": "Charlton Horethorne",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MILBORNE PORT",
+      "miles": 2,
+      "place": "Milborne Port",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
  }
 ]
