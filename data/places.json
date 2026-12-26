@@ -2687,5 +2687,70 @@
   "lat": 51.01006,
   "lon": -2.4781,
   "source": "Ordnance Survey Open Names"
+ },
+ "Dundon": {
+  "lat": 51.08583,
+  "lon": -2.74286,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Temple Cloud": {
+  "lat": 51.32044,
+  "lon": -2.54408,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Rolstone": {
+  "lat": 51.35665,
+  "lon": -2.8778,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Hewish (near Puxton)": {
+  "lat": 51.37024,
+  "lon": -2.87017,
+  "source": "Ordnance Survey Open Names"
+ },
+ "White Ox Mead": {
+  "lat": 51.32337,
+  "lon": -2.40599,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Bagley (near Wedmore)": {
+  "lat": 51.21061,
+  "lon": -2.78098,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Panborough": {
+  "lat": 51.2073,
+  "lon": -2.75829,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Theale (near Wedmore)": {
+  "lat": 51.21334,
+  "lon": -2.77189,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Portbury": {
+  "lat": 51.47406,
+  "lon": -2.72292,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Lyng": {
+  "lat": 51.05254,
+  "lon": -2.9612,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Durston": {
+  "lat": 51.04699,
+  "lon": -3.01329,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Hambridge": {
+  "lat": 50.98909,
+  "lon": -2.86412,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Lufton": {
+  "lat": 50.94866,
+  "lon": -2.67811,
+  "source": "Ordnance Survey Open Names"
  }
 }

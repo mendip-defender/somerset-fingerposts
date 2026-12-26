@@ -25044,5 +25044,884 @@
   "era": "current",
   "reference": null,
   "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0387",
+  "name": "Station Road and Bucklands Batch, Nailsea",
+  "area": "Nailsea",
+  "location": {
+   "lat": 51.42501,
+   "lon": -2.75156,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption says it is close to Nailsea and Backwell station. The miles fit the junction of Station Road and Bucklands Batch, a short way north."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "D"
+   ],
+   "notes": "The lettering is clear, but there is rust on all three arms, the cap and the collars, and the arms are dirty."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NAILSEA",
+      "miles": 0.75,
+      "place": "Nailsea",
+      "legible": true
+     },
+     {
+      "text": "CLEVEDON",
+      "miles": 5,
+      "place": "Clevedon",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BACKWELL",
+      "miles": 1.5,
+      "place": "Backwell",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 8,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "OLD CHURCH",
+      "miles": 0.75,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "WEST END",
+      "miles": 2.5,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0388",
+  "name": "B3151 and Ham Lane, Compton Dundon",
+  "area": "Compton Dundon",
+  "location": {
+   "lat": 51.09277,
+   "lon": -2.73048,
+   "radius_m": 200,
+   "confidence": "medium",
+   "method": "The caption gives Compton Dundon. The two arms fit the crossroads where Ham Lane, the way to Dundon, meets the B3151."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BUTLEIGH",
+      "miles": null,
+      "place": "Butleigh",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "DUNDON",
+      "miles": null,
+      "place": "Dundon",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0389",
+  "name": "Hillhead Cross, north of Exford",
+  "area": "Exford",
+  "location": {
+   "lat": 51.15106,
+   "lon": -3.64441,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The name plate on the post reads Hillhead Cross, which is on the map, and the miles agree."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "B",
+    "D"
+   ],
+   "notes": "The lettering is clear and the cap is in place, with some dirt and a little rust on the Exford arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "EXFORD",
+      "miles": 1.5,
+      "place": "Exford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PORLOCK",
+      "miles": 6.25,
+      "place": "Porlock",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STOKE PERO",
+      "miles": 2.5,
+      "place": "Stoke Pero",
+      "legible": true
+     },
+     {
+      "text": "CLOUTSHAM",
+      "miles": 3,
+      "place": "Cloutsham",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0390",
+  "name": "Church Lane and Venus Lane, Clutton",
+  "area": "Clutton",
+  "location": {
+   "lat": 51.32834,
+   "lon": -2.54228,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The caption gives Church Lane, Clutton, and the miles fit its junction with Venus Lane by the church."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FARMBOROUGH",
+      "miles": 2.5,
+      "place": "Farmborough",
+      "legible": true
+     },
+     {
+      "text": "TIMSBURY",
+      "miles": 3.25,
+      "place": "Timsbury",
+      "legible": true
+     },
+     {
+      "text": "BATH",
+      "miles": 10.5,
+      "place": "Bath",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PENSFORD",
+      "miles": 3.5,
+      "place": "Pensford",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 9.75,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "TEMPLE CLOUD",
+      "miles": 0.75,
+      "place": "Temple Cloud",
+      "legible": true
+     },
+     {
+      "text": "HALLATROW",
+      "miles": 1.5,
+      "place": "Hallatrow",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0391",
+  "name": "Maysgreen Lane and Puxton Road, near Puxton",
+  "area": "Puxton",
+  "location": {
+   "lat": 51.36191,
+   "lon": -2.86404,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The caption gives near Puxton. The two arms fit the junction of Maysgreen Lane and Puxton Road."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "B",
+    "E",
+    "F"
+   ],
+   "notes": "The column is covered in rust and the arms are green with algae. An empty collar shows that a third arm is missing. The photos were posted in August 2026 but show bare trees, so they are from an earlier winter."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ROLSTONE",
+      "miles": null,
+      "place": "Rolstone",
+      "legible": false
+     },
+     {
+      "text": "BANWELL",
+      "miles": 2.5,
+      "place": "Banwell",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HEWISH",
+      "miles": 1.25,
+      "place": "Hewish (near Puxton)",
+      "legible": true
+     },
+     {
+      "text": "WESTON",
+      "miles": 5.5,
+      "place": "Weston-super-Mare",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0392",
+  "name": "A367 Dunkerton Hill, White Ox Mead turn",
+  "area": "Peasedown St John",
+  "location": {
+   "lat": 51.32854,
+   "lon": -2.41095,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The caption gives Dunkerton Hill, and the half mile fits the lane to White Ox Mead."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. Group members say some older residents call the place Whittocks Mead."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WHITE OX MEAD",
+      "miles": 0.5,
+      "place": "White Ox Mead",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0393",
+  "name": "B3151 Mudgley Hill, near Wedmore",
+  "area": "Wedmore",
+  "location": {
+   "lat": 51.21153,
+   "lon": -2.79775,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The B3151 plates and the nine distances fit the crossroads on Mudgley Hill, where lanes leave for Sand and Bagley."
+  },
+  "condition": {
+   "grade": "unknown",
+   "codes": [],
+   "notes": "All five arms and the cap are in place. The photo was taken against a sunset, so the paint cannot be judged."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "GLASTONBURY",
+      "miles": 7.5,
+      "place": "Glastonbury",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEDMORE",
+      "miles": 1.25,
+      "place": "Wedmore",
+      "legible": true
+     },
+     {
+      "text": "CHEDDAR",
+      "miles": 5.25,
+      "place": "Cheddar",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "BAGLEY",
+      "miles": 0.75,
+      "place": "Bagley (near Wedmore)",
+      "legible": false
+     },
+     {
+      "text": "PANBOROUGH",
+      "miles": 2,
+      "place": "Panborough",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SAND",
+      "miles": 1,
+      "place": "Sand (near Wedmore)",
+      "legible": true
+     },
+     {
+      "text": "BLACKFORD",
+      "miles": 2.5,
+      "place": "Blackford",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MUDGLEY",
+      "miles": 0.5,
+      "place": "Mudgley",
+      "legible": false
+     },
+     {
+      "text": "THEALE",
+      "miles": 1.5,
+      "place": "Theale (near Wedmore)",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0394",
+  "name": "Clapton Lane and Naish Hill, Clapton-in-Gordano",
+  "area": "Clapton-in-Gordano",
+  "location": {
+   "lat": 51.46335,
+   "lon": -2.75416,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The Naish Hill name plate stands beside it, at the bottom of the hill where it meets Clapton Lane."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "D"
+   ],
+   "notes": "The lettering can be read, but there is rust on the cap, collars and all three arms, and the paint is stained."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PORTISHEAD",
+      "miles": 2,
+      "place": "Portishead",
+      "legible": true
+     },
+     {
+      "text": "CLEVEDON",
+      "miles": 5.5,
+      "place": "Clevedon",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WRAXALL",
+      "miles": 2.5,
+      "place": "Wraxall (near Nailsea)",
+      "legible": false
+     },
+     {
+      "text": "FAILAND",
+      "miles": 3,
+      "place": "Failand",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PORTBURY",
+      "miles": 1.5,
+      "place": "Portbury",
+      "legible": false
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 9.5,
+      "place": "Bristol",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0395",
+  "name": "Queen Square, North Curry",
+  "area": "North Curry",
+  "location": {
+   "lat": 51.02314,
+   "lon": -2.9722,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The name plate reads Queen Square, and the war memorial stands behind the post."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering on all five arms, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "KNAPP",
+      "miles": 1,
+      "place": "Knapp",
+      "legible": true
+     },
+     {
+      "text": "CREECH ST MICHAEL",
+      "miles": 3.75,
+      "place": "Creech St Michael",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WRANTAGE",
+      "miles": 2.5,
+      "place": "Wrantage",
+      "legible": true
+     },
+     {
+      "text": "HATCH BEAUCHAMP",
+      "miles": 3.25,
+      "place": "Hatch Beauchamp",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PARISH CHURCH",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STOKE ST. GREGORY",
+      "miles": 2.5,
+      "place": "Stoke St Gregory",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LYNG",
+      "miles": 3,
+      "place": "Lyng",
+      "legible": true
+     },
+     {
+      "text": "DURSTON",
+      "miles": 3.25,
+      "place": "Durston",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0396",
+  "name": "Burrow Way and New Road, Burrow",
+  "area": "Kingsbury Episcopi",
+  "location": {
+   "lat": 50.97601,
+   "lon": -2.83765,
+   "radius_m": 200,
+   "confidence": "high",
+   "method": "A group member places it on Burrow Way at the Burrow Farm Way junction. The arms fit the junction with New Road in Burrow."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Clean paint and clear lettering, with the cap in place. A brown sign for a cider mill is fixed to the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "STEMBRIDGE",
+      "miles": 1,
+      "place": "Stembridge",
+      "legible": true
+     },
+     {
+      "text": "KINGSBURY",
+      "miles": 1.5,
+      "place": "Kingsbury Episcopi",
+      "legible": true
+     },
+     {
+      "text": "MARTOCK",
+      "miles": 5,
+      "place": "Martock",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HAMBRIDGE",
+      "miles": 2,
+      "place": "Hambridge",
+      "legible": true
+     },
+     {
+      "text": "CURRY RIVEL",
+      "miles": 4.25,
+      "place": "Curry Rivel",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0397",
+  "name": "Lower Town and Thorn Lane, Montacute",
+  "area": "Montacute",
+  "location": {
+   "lat": 50.95694,
+   "lon": -2.71106,
+   "radius_m": 150,
+   "confidence": "high",
+   "method": "The caption gives no place. The mile and a quarter to Tintinhull and a second arm ending in ½ fit the junction of Lower Town and Thorn Lane."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "B",
+    "C",
+    "D",
+    "F"
+   ],
+   "notes": "Brambles are growing over the post, and rust is showing on the cap and collars. One collar has no arm, and most of another arm is broken off or hidden."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "TINTINHULL",
+      "miles": 1.25,
+      "place": "Tintinhull",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "…",
+      "miles": 0.5,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0398",
+  "name": "Thorne Cross, near Lufton",
+  "area": "Yeovil",
+  "location": {
+   "lat": 50.95353,
+   "lon": -2.67546,
+   "radius_m": 200,
+   "confidence": "medium",
+   "method": "A group member places it on the outskirts of Yeovil. The half mile to Lufton fits Thorne Cross, on Thorne Lane."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "The cap is clean, but part of the L is missing from the arm. The column is painted in black and white bands, and undergrowth is climbing it. A traffic mirror stands beside it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LUFTON",
+      "miles": 0.5,
+      "place": "Lufton",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0399",
+  "name": "Ham Hill and Marsh Lane, near Coleford",
+  "area": "Coleford",
+  "location": {
+   "lat": 51.23405,
+   "lon": -2.4683,
+   "radius_m": 500,
+   "confidence": "medium",
+   "method": "The caption gives no place. The arms and the missing cap fit the junction of Ham Hill and Marsh Lane best, although Coleford is nearer than the arm says."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "B",
+    "F"
+   ],
+   "notes": "The cap is missing and the arms are dirty, although the lettering is clear."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "LEIGH ON MENDIP",
+      "miles": null,
+      "place": "Leigh upon Mendip",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COLEFORD",
+      "miles": 1.5,
+      "place": "Coleford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "HOLCOMBE",
+      "miles": 1,
+      "place": "Holcombe",
+      "legible": true
+     },
+     {
+      "text": "STOKE ST MICHAEL",
+      "miles": 1.5,
+      "place": "Stoke St Michael",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0400",
+  "name": "A39 opposite the New Inn, near Farmborough",
+  "area": "Farmborough",
+  "location": {
+   "lat": 51.35004,
+   "lon": -2.48435,
+   "radius_m": 50,
+   "confidence": "exact",
+   "method": "The caption says it is opposite the New Inn, where the lane to Priston leaves the A39."
+  },
+  "condition": {
+   "grade": "damaged",
+   "codes": [
+    "D",
+    "F"
+   ],
+   "notes": "One arm has broken off, leaving only the figures 3 and 5. The Priston arm and the cap are sound, with a little rust."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PRISTON",
+      "miles": 2,
+      "place": "Priston",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "…",
+      "miles": 3,
+      "place": null,
+      "legible": false
+     },
+     {
+      "text": "…",
+      "miles": 5,
+      "place": null,
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-26"
  }
 ]
