@@ -2772,5 +2772,205 @@
   "lat": 51.09913,
   "lon": -3.23564,
   "source": "Ordnance Survey Open Names"
+ },
+ "Fulford": {
+  "lat": 51.05848,
+  "lon": -3.12863,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Yarford": {
+  "lat": 51.06114,
+  "lon": -3.13966,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Hele (near Taunton)": {
+  "lat": 51.01254,
+  "lon": -3.16045,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Oare": {
+  "lat": 51.21261,
+  "lon": -3.71674,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Coombe (near West Monkton)": {
+  "lat": 51.05683,
+  "lon": -3.04187,
+  "source": "Ordnance Survey Open Names"
+ },
+ "North Bradley": {
+  "lat": 51.29669,
+  "lon": -2.20569,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Berkley": {
+  "lat": 51.2395,
+  "lon": -2.27687,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Nailsbourne": {
+  "lat": 51.04941,
+  "lon": -3.11278,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Aisholt": {
+  "lat": 51.11453,
+  "lon": -3.15752,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Countisbury": {
+  "lat": 51.23268,
+  "lon": -3.79567,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Westbury": {
+  "lat": 51.26082,
+  "lon": -2.18358,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Parbrook": {
+  "lat": 51.12641,
+  "lon": -2.61784,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Monkton Heathfield": {
+  "lat": 51.03679,
+  "lon": -3.06383,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Adsborough": {
+  "lat": 51.05711,
+  "lon": -3.03231,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Fitzroy": {
+  "lat": 51.04488,
+  "lon": -3.15648,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Willand (near Churchstanton)": {
+  "lat": 50.91348,
+  "lon": -3.14862,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Over Stratton": {
+  "lat": 50.9367,
+  "lon": -2.80585,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Thurloxton": {
+  "lat": 51.06249,
+  "lon": -3.0352,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Lower Foddington": {
+  "lat": 51.06419,
+  "lon": -2.60168,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Beckington": {
+  "lat": 51.26519,
+  "lon": -2.28706,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Buckland St Mary": {
+  "lat": 50.91512,
+  "lon": -3.039,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Chaffcombe": {
+  "lat": 50.88737,
+  "lon": -2.9225,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Charlton Mackrell": {
+  "lat": 51.05855,
+  "lon": -2.67352,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Cheddon Fitzpaine": {
+  "lat": 51.04451,
+  "lon": -3.08014,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Clutton": {
+  "lat": 51.33096,
+  "lon": -2.54018,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Ruishton": {
+  "lat": 51.01994,
+  "lon": -3.05141,
+  "source": "Ordnance Survey Open Names"
+ },
+ "West Compton": {
+  "lat": 51.17783,
+  "lon": -2.58212,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Brokerswood": {
+  "lat": 51.26804,
+  "lon": -2.23866,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Maesbury": {
+  "lat": 51.2222,
+  "lon": -2.5598,
+  "source": "OpenStreetMap"
+ },
+ "Woolminstone": {
+  "lat": 50.8676,
+  "lon": -2.8382,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stoke Bottom": {
+  "lat": 51.23022,
+  "lon": -2.48933,
+  "source": "OpenStreetMap"
+ },
+ "Worle": {
+  "lat": 51.3625,
+  "lon": -2.92403,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Wick St Lawrence": {
+  "lat": 51.38414,
+  "lon": -2.91311,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Bourton (near Wick St Lawrence)": {
+  "lat": 51.37663,
+  "lon": -2.88794,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Kewstoke": {
+  "lat": 51.36615,
+  "lon": -2.95533,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Merriott": {
+  "lat": 50.90956,
+  "lon": -2.79452,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Holton (near Wincanton)": {
+  "lat": 51.04061,
+  "lon": -2.44998,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Templecombe": {
+  "lat": 51.00172,
+  "lon": -2.41566,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Blandford Forum": {
+  "lat": 50.85699,
+  "lon": -2.16516,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Haymoor End": {
+  "lat": 51.02872,
+  "lon": -2.99299,
+  "source": "OpenStreetMap"
  }
 }
