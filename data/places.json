@@ -3067,5 +3067,60 @@
   "lat": 51.2171,
   "lon": -2.9217,
   "source": "OpenStreetMap"
+ },
+ "Batheaston": {
+  "lat": 51.40522,
+  "lon": -2.31678,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Elborough": {
+  "lat": 51.32886,
+  "lon": -2.90246,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Heddon Oak": {
+  "lat": 51.12617,
+  "lon": -3.26031,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Kilmington (Wiltshire)": {
+  "lat": 51.12478,
+  "lon": -2.32853,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Knowle St Giles": {
+  "lat": 50.89856,
+  "lon": -2.93361,
+  "source": "Ordnance Survey Open Names"
+ },
+ "North Molton": {
+  "lat": 51.05364,
+  "lon": -3.80032,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Otterford": {
+  "lat": 50.92122,
+  "lon": -3.10472,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Raddington": {
+  "lat": 51.02407,
+  "lon": -3.3988,
+  "source": "Ordnance Survey Open Names"
+ },
+ "South Widcombe": {
+  "lat": 51.307,
+  "lon": -2.60316,
+  "source": "Ordnance Survey Open Names"
+ },
+ "South Cheriton": {
+  "lat": 51.02106,
+  "lon": -2.43478,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Corewell": {
+  "lat": 51.15967,
+  "lon": -3.19515,
+  "source": "OpenStreetMap"
  }
 }
