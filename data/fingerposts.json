@@ -3718,14 +3718,14 @@
  },
  {
   "id": "SOM-0059",
-  "name": "Dodington turn",
+  "name": "Sandy Lane, east of Dodington",
   "area": "Holford",
   "location": {
-   "lat": 51.1587,
-   "lon": -3.193,
-   "radius_m": 1500,
-   "confidence": "low",
-   "method": "Worked out from the places and miles on the arms. Only two places are named."
+   "lat": 51.15835,
+   "lon": -3.17963,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The arms read Dodington a quarter of a mile and Stringston one and a quarter, which fits the T junction on Sandy Lane just east of Dodington."
   },
   "condition": {
    "grade": "good",
@@ -3739,9 +3739,9 @@
     "destinations": [
      {
       "text": "DODINGTON",
-      "miles": 0.5,
+      "miles": 0.25,
       "place": "Dodington",
-      "legible": false
+      "legible": true
      }
     ]
    },
@@ -3749,9 +3749,9 @@
     "destinations": [
      {
       "text": "STRINGSTON",
-      "miles": 1.5,
+      "miles": 1.25,
       "place": "Stringston",
-      "legible": false
+      "legible": true
      }
     ]
    }
