@@ -2552,5 +2552,60 @@
   "lat": 51.42237,
   "lon": -2.70574,
   "source": "Ordnance Survey Open Names"
+ },
+ "Lowton": {
+  "lat": 50.95868,
+  "lon": -3.1438,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Trull": {
+  "lat": 50.99371,
+  "lon": -3.11878,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Barrington": {
+  "lat": 50.96006,
+  "lon": -2.87177,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stocklinch": {
+  "lat": 50.95345,
+  "lon": -2.88051,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Berkley Marsh": {
+  "lat": 51.24186,
+  "lon": -2.28132,
+  "source": "Ordnance Survey Open Names"
+ },
+ "West Bagborough": {
+  "lat": 51.09434,
+  "lon": -3.19824,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Cothelstone": {
+  "lat": 51.07849,
+  "lon": -3.16895,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Enmore": {
+  "lat": 51.1075,
+  "lon": -3.09046,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Portishead": {
+  "lat": 51.48532,
+  "lon": -2.76825,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Clapton in Gordano": {
+  "lat": 51.46451,
+  "lon": -2.7585,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Croscombe": {
+  "lat": 51.19651,
+  "lon": -2.58885,
+  "source": "Ordnance Survey Open Names"
  }
 }
