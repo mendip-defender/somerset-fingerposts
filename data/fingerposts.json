@@ -2097,14 +2097,14 @@
  },
  {
   "id": "SOM-0034",
-  "name": "West of Ashbrittle",
+  "name": "Burrow Lane turn, west of Ashbrittle",
   "area": "Ashbrittle",
   "location": {
-   "lat": 50.97886,
-   "lon": -3.36198,
-   "radius_m": 1500,
-   "confidence": "low",
-   "method": "Worked out from the places and miles on the arms."
+   "lat": 50.982689,
+   "lon": -3.367603,
+   "radius_m": 10,
+   "confidence": "exact",
+   "method": "Jack gave the position. The arms and miles fit the junction with Burrow Lane."
   },
   "condition": {
    "grade": "good",
