@@ -3912,11 +3912,11 @@
   "name": "Holcombe turn, Stratton-on-the-Fosse",
   "area": "Stratton-on-the-Fosse",
   "location": {
-   "lat": 51.2558,
-   "lon": -2.492,
-   "radius_m": 400,
-   "confidence": "medium",
-   "method": "Worked out from the places and miles on the arms."
+   "lat": 51.25503,
+   "lon": -2.4918,
+   "radius_m": 80,
+   "confidence": "high",
+   "method": "The caption gives Stratton-on-the-Fosse. The kerb and wall in the photos, and the single arm and its miles, fit the A367 at the turn into Church Lane."
   },
   "condition": {
    "grade": "good",
@@ -20258,22 +20258,22 @@
    "codes": [
     "D"
    ],
-   "notes": "The lettering is clear, but rust is spreading on the column and arms. The Lorna Doone Valley arm is newer. Several fractions are too small to read."
+   "notes": "The lettering is clear, but rust is spreading on the column and arms. The Lorna Doone Valley arm is newer."
   },
   "arms": [
    {
     "destinations": [
      {
       "text": "LORNA DOONE VALLEY",
-      "miles": null,
+      "miles": 0.75,
       "place": null,
-      "legible": false
+      "legible": true
      },
      {
       "text": "CLOUD FARM",
       "miles": null,
       "place": null,
-      "legible": false
+      "legible": true
      }
     ]
    },
@@ -20281,9 +20281,9 @@
     "destinations": [
      {
       "text": "LYNMOUTH",
-      "miles": null,
+      "miles": 6.25,
       "place": "Lynmouth",
-      "legible": false
+      "legible": true
      },
      {
       "text": "PORLOCK",
@@ -20297,15 +20297,15 @@
     "destinations": [
      {
       "text": "OAREFORD",
-      "miles": null,
+      "miles": 1.25,
       "place": "Oareford",
-      "legible": false
+      "legible": true
      },
      {
       "text": "ROBBERS BRIDGE",
-      "miles": null,
+      "miles": 1.5,
       "place": null,
-      "legible": false
+      "legible": true
      }
     ]
    },
@@ -20313,9 +20313,9 @@
     "destinations": [
      {
       "text": "MALMSMEAD",
-      "miles": null,
+      "miles": 0.75,
       "place": "Malmsmead",
-      "legible": false
+      "legible": true
      },
      {
       "text": "BRENDON",
@@ -41583,6 +41583,266 @@
       "text": "LANGPORT",
       "miles": 11,
       "place": "Langport",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0653",
+  "name": "A39 and Bossington Lane, Allerford",
+  "area": "Allerford",
+  "location": {
+   "lat": 51.21041,
+   "lon": -3.56927,
+   "radius_m": 30,
+   "confidence": "exact",
+   "method": "The photographer gives the grid reference SS 9048 4686, on the bend of the A39 at the turn for Allerford."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Sound paint and clear lettering on every arm, with the cap in place. The column is grey."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ALLERFORD",
+      "miles": null,
+      "place": "Allerford (near Porlock)",
+      "legible": false
+     },
+     {
+      "text": "BOSSINGTON",
+      "miles": 1,
+      "place": "Bossington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MINEHEAD",
+      "miles": 4.5,
+      "place": "Minehead",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PORLOCK",
+      "miles": 1.5,
+      "place": "Porlock",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0654",
+  "name": "Claverton Hill, Claverton",
+  "area": "Claverton",
+  "location": {
+   "lat": 51.37368,
+   "lon": -2.30525,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The caption gives Claverton, near Bath. The arms fit the junction of Claverton Hill and the lane to the church."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "Both arms are in place, but the paint has gone from the lettering and the cap is rusty. A defibrillator sign is fixed to the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CLAVERTON DOWN",
+      "miles": null,
+      "place": "Claverton Down",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PARISH CHURCH",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0655",
+  "name": "The Square, Burrington",
+  "area": "Burrington",
+  "location": {
+   "lat": 51.33087,
+   "lon": -2.74901,
+   "radius_m": 40,
+   "confidence": "high",
+   "method": "The caption gives The Square, Burrington. The pin is where Rickford Lane meets the main street."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "The lettering can still be read, but there is rust on the arm and cap, the paint is flaking off the column, and the hedge is growing over the end of the arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NO THROUGH ROAD",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0656",
+  "name": "A372 and Beer Road, north of Aller",
+  "area": "Aller",
+  "location": {
+   "lat": 51.0754,
+   "lon": -2.8519,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "No place was given. The A372 plates, the arms and the miles fit the turn for Beer Aller, between Aller and Othery."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Sound paint and clear lettering on both arms, with the cap in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "ALLER",
+      "miles": 0.75,
+      "place": "Aller",
+      "legible": true
+     },
+     {
+      "text": "LANGPORT",
+      "miles": 3.25,
+      "place": "Langport",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "OTHERY",
+      "miles": 1.5,
+      "place": "Othery",
+      "legible": true
+     },
+     {
+      "text": "BRIDGWATER",
+      "miles": 8,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0657",
+  "name": "Kewstoke Road and Crookes Lane, Kewstoke",
+  "area": "Kewstoke",
+  "location": {
+   "lat": 51.3657,
+   "lon": -2.9551,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "The photo is tagged in Kewstoke. The arms and miles fit the junction of Kewstoke Road and Crookes Lane."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Sound paint and clear lettering on every arm, with the cap in place. The hedge is close behind."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WESTON-S-MARE VIA TOLL ROAD",
+      "miles": 1.5,
+      "place": "Weston-super-Mare",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SAND BAY",
+      "miles": 1,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WORLE",
+      "miles": 1.5,
+      "place": "Worle",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 19.5,
+      "place": "Bristol",
       "legible": true
      }
     ]

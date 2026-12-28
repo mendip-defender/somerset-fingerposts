@@ -3347,5 +3347,20 @@
   "lat": 51.20041,
   "lon": -2.29882,
   "source": "Ordnance Survey Open Names"
+ },
+ "Aller": {
+  "lat": 51.05918,
+  "lon": -2.85802,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Allerford (near Porlock)": {
+  "lat": 51.21087,
+  "lon": -3.56884,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Claverton Down": {
+  "lat": 51.36547,
+  "lon": -2.32165,
+  "source": "Ordnance Survey Open Names"
  }
 }
