@@ -3122,5 +3122,20 @@
   "lat": 51.15967,
   "lon": -3.19515,
   "source": "OpenStreetMap"
+ },
+ "Nimmer": {
+  "lat": 50.8925064,
+  "lon": -2.9651499,
+  "source": "OpenStreetMap"
+ },
+ "Cuttifords Door": {
+  "lat": 50.886367,
+  "lon": -2.9638381,
+  "source": "OpenStreetMap"
+ },
+ "Sand Point": {
+  "lat": 51.3883476,
+  "lon": -2.9803201,
+  "source": "OpenStreetMap"
  }
 }
