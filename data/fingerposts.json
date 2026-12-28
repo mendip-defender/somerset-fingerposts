@@ -2000,7 +2000,7 @@
   },
   "condition": {
    "grade": "poor",
-   "notes": "The arms and the cap are heavily rusted. A third arm, for Venn Cross and Bampton, is hidden in the photo; Jack read it on the spot.",
+   "notes": "The arms and the cap are heavily rusted. In June 2026 long growth hid most of the column.",
    "codes": [
     "E"
    ]
@@ -9717,7 +9717,7 @@
    "codes": [
     "D"
    ],
-   "notes": "Lettering is clear and the column is red. The name plate is white in one photo and red in the other, so it was repainted between them. We do not know which photo is newer. Paint is chipped at the foot in one."
+   "notes": "Lettering is clear and the column is red. The name plate is red in the photos posted in June and on 17 October 2026 but white in the one posted on 24 October, which may be an older picture. Paint is chipped at the foot in that one."
   },
   "arms": [
    {
@@ -18353,14 +18353,14 @@
  },
  {
   "id": "SOM-0283",
-  "name": "Old Wells Road and Hollybush Lane, Leigh upon Mendip",
+  "name": "Hollybush Lane and Knap Hill, Leigh upon Mendip",
   "area": "Leigh upon Mendip",
   "location": {
-   "lat": 51.21723,
-   "lon": -2.44128,
-   "radius_m": 200,
-   "confidence": "high",
-   "method": "No place was given. Frome and Mells are about half a mile further than on the post at Leigh Road, which fits the next crossroads west on Old Wells Road."
+   "lat": 51.22087,
+   "lon": -2.43841,
+   "radius_m": 300,
+   "confidence": "medium",
+   "method": "No place was given. The arms and miles fit the Knap Hill turn on the south-east side of the village, a quarter of a mile north of the crossroads on Old Wells Road."
   },
   "condition": {
    "grade": "good",
@@ -30515,9 +30515,9 @@
   "location": {
    "lat": 50.915362,
    "lon": -2.758866,
-   "radius_m": 600,
-   "confidence": "medium",
-   "method": "No place was given. The arms and miles fit the green at Duckpool Lane and Higher Street in West Chinnock best, but that is not confirmed."
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "Joss Mullinger puts it in West Chinnock. The arms and miles fit the green at Duckpool Lane and Higher Street."
   },
   "condition": {
    "grade": "fair",
@@ -35691,7 +35691,7 @@
     "destinations": [
      {
       "text": "CHARD",
-      "miles": null,
+      "miles": 1,
       "place": "Chard",
       "legible": true
      }
@@ -37129,7 +37129,7 @@
    "lon": -2.91135,
    "radius_m": 50,
    "confidence": "high",
-   "method": "No place was given. The B3139 plates, the arms and the miles fit the crossroads of Mark Causeway and Harp Road."
+   "method": "The Yardwall Road name plate stands beside it. The B3139 plates, the arms and the miles fit the crossroads with Mark Causeway and Harp Road."
   },
   "condition": {
    "grade": "good",
@@ -37145,13 +37145,13 @@
       "text": "HIGHBRIDGE",
       "miles": 3.25,
       "place": "Highbridge",
-      "legible": false
+      "legible": true
      },
      {
       "text": "BURNHAM",
       "miles": 5.25,
       "place": "Burnham-on-Sea",
-      "legible": false
+      "legible": true
      }
     ]
    },
@@ -37177,7 +37177,7 @@
       "text": "WEDMORE",
       "miles": 4.5,
       "place": "Wedmore",
-      "legible": false
+      "legible": true
      }
     ]
    },
@@ -37207,15 +37207,15 @@
      },
      {
       "text": "EDINGTON",
-      "miles": 5.5,
+      "miles": 5.75,
       "place": "Edington",
-      "legible": false
+      "legible": true
      },
      {
       "text": "GLASTONBURY",
-      "miles": 11.25,
+      "miles": 11.5,
       "place": "Glastonbury",
-      "legible": false
+      "legible": true
      }
     ]
    }
@@ -43788,6 +43788,615 @@
       "miles": 4.25,
       "place": "Frome",
       "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0687",
+  "name": "Bossington Green",
+  "area": "Bossington",
+  "location": {
+   "lat": 51.21848,
+   "lon": -3.57802,
+   "radius_m": 40,
+   "confidence": "exact",
+   "method": "The photographer gives Bossington and a grid reference, and the arms and miles agree."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "Sound paint and clear lettering on all four arms, with the cap in place. It also carries a small brown tourist sign."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BOSSINGTON",
+      "miles": 0.25,
+      "place": "Bossington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "PORLOCK",
+      "miles": 1,
+      "place": "Porlock",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ALLERFORD",
+      "miles": 0.75,
+      "place": "Allerford (near Porlock)",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "MINEHEAD",
+      "miles": 5,
+      "place": "Minehead",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0688",
+  "name": "Royston Water, near Churchinford",
+  "area": "Otterford",
+  "location": {
+   "lat": 50.91131,
+   "lon": -3.10113,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The photographer was at Churchinford. The arms and miles fit the junction at Royston Water, a mile east of the village."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "The white paint is clean, but the lettering on both arms has faded to grey. Tall growth stands round the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "CHURCHINFORD",
+      "miles": null,
+      "place": "Churchinford",
+      "legible": true
+     },
+     {
+      "text": "HEMYOCK",
+      "miles": 6,
+      "place": "Hemyock",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "ILMINSTER",
+      "miles": 9,
+      "place": "Ilminster",
+      "legible": true
+     },
+     {
+      "text": "BISHOPSWOOD",
+      "miles": 2.25,
+      "place": "Bishopswood",
+      "legible": true
+     },
+     {
+      "text": "CHARD",
+      "miles": 7.25,
+      "place": "Chard",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0689",
+  "name": "Folly Lane crossroads, South Cadbury",
+  "area": "South Cadbury",
+  "location": {
+   "lat": 51.02864,
+   "lon": -2.52576,
+   "radius_m": 40,
+   "confidence": "exact",
+   "method": "The caption puts it outside the Camelot inn in South Cadbury, which is at this crossroads."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "All three arms and the cap are in place and the lettering is clear, but paint is peeling off the lower column and rust shows there."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SUTTON MONTIS",
+      "miles": 1,
+      "place": "Sutton Montis",
+      "legible": true
+     },
+     {
+      "text": "CORTON DENHAM",
+      "miles": 2.5,
+      "place": "Corton Denham",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NORTH CADBURY",
+      "miles": 1,
+      "place": "North Cadbury",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "COMPTON PAUNCEFOOT",
+      "miles": 1,
+      "place": "Compton Pauncefoot",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0690",
+  "name": "Old Wells Road and Hollybush Lane, Leigh upon Mendip",
+  "area": "Leigh upon Mendip",
+  "location": {
+   "lat": 51.21736,
+   "lon": -2.44111,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "No place was given. The four arms and their miles fit the crossroads half a mile south of the village."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "C",
+    "D"
+   ],
+   "notes": "All four arms and the cap are in place, but the paint is cracking and peeling, one arm is stained and bushes cover part of the Leigh-on-Mendip arm."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "DOWNHEAD",
+      "miles": null,
+      "place": "Downhead",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WELLS",
+      "miles": 9.5,
+      "place": "Wells",
+      "legible": true
+     },
+     {
+      "text": "SHEPTON MALLET",
+      "miles": 6,
+      "place": "Shepton Mallet",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "LEIGH-ON-MENDIP",
+      "miles": 0.5,
+      "place": "Leigh-on-Mendip",
+      "legible": true
+     },
+     {
+      "text": "COLEFORD",
+      "miles": 2,
+      "place": "Coleford",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WHATLEY",
+      "miles": null,
+      "place": "Whatley (near Frome)",
+      "legible": false
+     },
+     {
+      "text": "FROME",
+      "miles": null,
+      "place": "Frome",
+      "legible": false
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0691",
+  "name": "Blue Gate, near Simonsbath",
+  "area": "Exmoor",
+  "location": {
+   "lat": 51.12485,
+   "lon": -3.77594,
+   "radius_m": 40,
+   "confidence": "exact",
+   "method": "The name plate reads Blue Gate, and the photographer gives a grid reference beside the road from South Molton to Simonsbath."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "D"
+   ],
+   "notes": "The lettering is clear, but rust is showing at the collars and on the cap, name plate and arms, and the paint is stained."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "SIMONSBATH",
+      "miles": 1.5,
+      "place": "Simonsbath",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SOUTH MOLTON",
+      "miles": 9.5,
+      "place": "South Molton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WINTERSHEAD",
+      "miles": null,
+      "place": null,
+      "legible": true
+     },
+     {
+      "text": "HORSEN",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0692",
+  "name": "Church Road and Bonson Hill, near Fiddington",
+  "area": "Fiddington",
+  "location": {
+   "lat": 51.15139,
+   "lon": -3.11722,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "No place was given. The arms and miles fit the Bonson turn, half a mile south of Fiddington."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "D"
+   ],
+   "notes": "All the arms and the cap are in place and the lettering is clear, but rust is showing at the collars and along the edges of the arms."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BONSON",
+      "miles": 0.75,
+      "place": "Bonson",
+      "legible": true
+     },
+     {
+      "text": "COULTINGS",
+      "miles": 1.25,
+      "place": "Coultings",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "OTTERHAMPTON",
+      "miles": 3.25,
+      "place": "Otterhampton",
+      "legible": true
+     },
+     {
+      "text": "STOCKLAND",
+      "miles": 3.5,
+      "place": "Stockland Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "NETHER STOWEY",
+      "miles": 2,
+      "place": "Nether Stowey",
+      "legible": true
+     },
+     {
+      "text": "BRIDGWATER",
+      "miles": 6.25,
+      "place": "Bridgwater",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FIDDINGTON",
+      "miles": 0.5,
+      "place": "Fiddington",
+      "legible": true
+     },
+     {
+      "text": "STOGURSEY",
+      "miles": 2.5,
+      "place": "Stogursey",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0693",
+  "name": "Church Road and Whitnell Lane, Fiddington",
+  "area": "Fiddington",
+  "location": {
+   "lat": 51.15619,
+   "lon": -3.11815,
+   "radius_m": 200,
+   "confidence": "medium",
+   "method": "No place was given, but the same photographer posted others from around Fiddington. The two arms fit this turn at the south end of the village."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "C"
+   ],
+   "notes": "The lettering is clear, but leaves are growing over the cap and across the Stogursey arm, and there is some green on the paint."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "FIDDINGTON",
+      "miles": null,
+      "place": "Fiddington",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STOGURSEY",
+      "miles": 2,
+      "place": "Stogursey",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0694",
+  "name": "Moore's Lane and Perry Green Road, near Wembdon",
+  "area": "Wembdon",
+  "location": {
+   "lat": 51.14499,
+   "lon": -3.02265,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "No place was given. The arms and miles fit the junction north of Wembdon where Perry Green Road leaves Moore's Lane."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "C",
+    "D"
+   ],
+   "notes": "Clear lettering on all three arms, with the cap in place, but paint is peeling off the lower column and brambles are climbing it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "PERRY GREEN",
+      "miles": 0.5,
+      "place": "Perry Green",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHILTON TRINITY",
+      "miles": 0.75,
+      "place": "Chilton Trinity",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WEMBDON",
+      "miles": 0.75,
+      "place": "Wembdon",
+      "legible": true
+     },
+     {
+      "text": "CANNINGTON",
+      "miles": 2.25,
+      "place": "Cannington",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0695",
+  "name": "Bonson Hill and Knaplock Lane, Coultings",
+  "area": "Coultings",
+  "location": {
+   "lat": 51.16767,
+   "lon": -3.10557,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "A Coultings village sign stands beside it, and the arms and miles fit the junction there."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "B",
+    "D",
+    "E"
+   ],
+   "notes": "All three arms and the cap are in place and the lettering can be read, but rust has spread over most of the Otterhampton arm and is showing on the others and the column."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "OTTERHAMPTON",
+      "miles": 2,
+      "place": "Otterhampton",
+      "legible": true
+     },
+     {
+      "text": "STOCKLAND",
+      "miles": 2.5,
+      "place": "Stockland Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "FIDDINGTON",
+      "miles": 1.5,
+      "place": "Fiddington",
+      "legible": true
+     },
+     {
+      "text": "NETHER STOWEY",
+      "miles": 3.25,
+      "place": "Nether Stowey",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "STOGURSEY",
+      "miles": 2.25,
+      "place": "Stogursey",
+      "legible": true
+     },
+     {
+      "text": "STOLFORD",
+      "miles": 3,
+      "place": "Stolford (near Stogursey)",
+      "legible": true
      }
     ]
    }
