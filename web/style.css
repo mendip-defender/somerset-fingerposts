@@ -48,6 +48,7 @@ input,select{font:16px Cabin,sans-serif;min-height:46px;padding:0 12px;border:1.
 .post h2,.text h2{font-size:22px;margin:28px 0 4px}.post p,.text p{margin:4px 0 0}
 .text{max-width:70ch;margin-inline:auto}.text ul{margin:6px 0 0;padding-left:20px}
 figure{margin:0 0 28px}figure img{width:100%;height:auto;max-height:640px;object-fit:contain;object-position:left;display:block}figcaption{color:var(--soft);font-size:15px;margin-top:4px}
+.more{margin-top:44px;padding-top:24px;border-top:1px solid var(--line)}.more h2{font-size:26px;margin:0}.more p{margin:2px 0 0;color:var(--soft)}.more>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:28px;margin-top:20px}.more figure{margin:0}.more img{height:360px;object-position:left bottom}figure>a{display:block}figcaption b{color:var(--ink)}
 .links{display:flex;flex-wrap:wrap;gap:0 22px}.links a{min-height:44px;display:inline-flex;align-items:center}
 footer{border-top:1px solid var(--line);padding-block:20px 40px;color:var(--soft);font-size:15px}footer p{margin:0 0 6px;max-width:80ch}
 .pin{background:none;border:0}.pin svg{display:block;overflow:visible}
