@@ -1446,14 +1446,14 @@
  },
  {
   "id": "SOM-0024",
-  "name": "A367 at Radstock",
+  "name": "A367 and Welton Road, Radstock",
   "area": "Radstock",
   "location": {
-   "lat": 51.29212,
-   "lon": -2.44803,
-   "radius_m": 900,
-   "confidence": "medium",
-   "method": "The five distances and the A367 number fit Radstock."
+   "lat": 51.290669,
+   "lon": -2.453971,
+   "radius_m": 10,
+   "confidence": "exact",
+   "method": "Position given by the site's owner. The arms and miles fit the Welton Road junction, by the college."
   },
   "condition": {
    "grade": "fair",
