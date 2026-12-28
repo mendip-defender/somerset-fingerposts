@@ -43,10 +43,10 @@ const draw = posts => {
   });
 };
 const show = () => {
-  const q = $('q').value.trim().toLowerCase(), c = $('c').value, l = $('l').value, k = $('p').value;
+  const q = $('q').value.trim().toLowerCase(), c = $('c').value, l = $('l').value, k = $('p').value, d = $('d').value, h = $('h').value;
   const on = new Set();
   items.forEach(li => {
-    const ok = (!c || li.dataset.grade === c) && (!l || li.dataset.sure === l) && li.dataset.codes.includes(k) && li.dataset.text.includes(q);
+    const ok = (!c || li.dataset.grade === c) && (!l || li.dataset.sure === l) && li.dataset.codes.includes(k) && (!d || li.dataset.district === d) && (!h || li.dataset.parish === h) && li.dataset.text.includes(q);
     li.hidden = !ok;
     if (ok) on.add(li.id);
   });
@@ -58,8 +58,18 @@ const show = () => {
 };
 if ($('f')) {
   $('f').hidden = false;
+  // Choosing a district leaves only its own parishes to pick from.
+  const groups = [...$('h').querySelectorAll('optgroup')];
+  $('d').addEventListener('input', () => {
+    const was = $('h').value, d = $('d').value;
+    groups.forEach(g => g.remove());
+    $('h').append(...groups.filter(g => !d || g.label === d));
+    $('h').value = was;
+    if ($('h').selectedIndex < 0) $('h').value = '';
+    $('h').disabled = d === 'none';
+  });
   $('f').addEventListener('submit', e => e.preventDefault());
-  ['q', 'c', 'p', 'l'].forEach(i => $(i).addEventListener('input', show));
+  ['q', 'd', 'h', 'c', 'p', 'l'].forEach(i => $(i).addEventListener('input', show));
   show();
 } else draw(D.posts);
 })();

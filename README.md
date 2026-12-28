@@ -15,6 +15,7 @@ Then open http://localhost:8000. It needs Python 3.10 or later and no packages. 
 
 - `data/fingerposts.json`: the records, one per post. Edit this one.
 - `data/places.json`: positions of the places named on the arms, mostly from OpenStreetMap.
+- `data/parishes.json`: outlines of the parishes that have a post, and the old district each is in. `build.py` uses them to work out each post's parish from its position. If it says a post has no parish, run `python3 tools/parishes.py`.
 - `data/lost-arms.json`: arms that are no longer on a post. They show on the "Lost and unknown" page and are not counted as posts. Posts with no position appear there too, automatically.
 - `data/photos.csv`: which post each photo shows and who took it.
 - `web/`: styles, map script, fonts and Leaflet.
