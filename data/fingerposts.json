@@ -13263,9 +13263,10 @@
    "grade": "damaged",
    "codes": [
     "C",
+    "D",
     "F"
    ],
-   "notes": "The paint is sound and the lettering is clear, but brambles hide the lower post. The historic record noted a missing arm in 2017."
+   "notes": "The lettering is clear, but brambles hide the lower post and rust is showing at a collar in December 2026. The historic record noted a missing arm in 2017."
   },
   "arms": [
    {
@@ -35423,5 +35424,277 @@
   "era": "current",
   "reference": null,
   "added": "2026-12-26"
+ },
+ {
+  "id": "SOM-0556",
+  "name": "Beach Road and Sand Road, Sand Bay",
+  "area": "Kewstoke",
+  "location": {
+   "lat": 51.376404,
+   "lon": -2.961552,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The photographer saw it on a walk around Sand Bay. The arms and miles fit the junction of Beach Road and Sand Road."
+  },
+  "condition": {
+   "grade": "poor",
+   "codes": [
+    "B",
+    "D"
+   ],
+   "notes": "Rust is spreading over the Kewstoke arm and running from the bolts and collars. The lettering is still clear and the cap is in place."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "BRISTOL",
+      "miles": null,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "KEWSTOKE",
+      "miles": 1.25,
+      "place": "Kewstoke",
+      "legible": false
+     },
+     {
+      "text": "WESTON-S-MARE",
+      "miles": 5.75,
+      "place": "Weston-super-Mare",
+      "legible": false
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SAND POINT (ONLY)",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0557",
+  "name": "Beach Road and Crookes Lane, Sand Bay",
+  "area": "Kewstoke",
+  "location": {
+   "lat": 51.367232,
+   "lon": -2.963758,
+   "radius_m": 60,
+   "confidence": "high",
+   "method": "The photographer saw it on a walk around Sand Bay. The arms and miles fit the junction of Beach Road and Crookes Lane."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "D"
+   ],
+   "notes": "Algae and rust spots are spreading over the arms and there is rust at the collars, but the lettering is clear and the cap is in place. The photographer says the toll on the road to Weston is no longer there."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WESTON-S-MARE",
+      "miles": 5,
+      "place": "Weston-super-Mare",
+      "legible": true
+     },
+     {
+      "text": "BRISTOL",
+      "miles": 20.5,
+      "place": "Bristol",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "WESTON-S-MARE VIA TOLL ROAD",
+      "miles": 2.5,
+      "place": "Weston-super-Mare",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "SAND POINT",
+      "miles": 1.5,
+      "place": "Sand Point",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0558",
+  "name": "Vespasian Farm and Green Acres, near Green Ore",
+  "area": "Chewton Mendip",
+  "location": {
+   "lat": 51.25518,
+   "lon": -2.5993,
+   "radius_m": 200,
+   "confidence": "medium",
+   "method": "No place was given. OpenStreetMap has a Vespasian Farm beside the A39 at Nedge Hill, and the pin is where its lane meets the road."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "A"
+   ],
+   "notes": "A new sign in the traditional style, with clean paint and lettering. A group member says Somerset Forge supplied it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "VESPASIAN FARM",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "GREEN ACRES",
+      "miles": null,
+      "place": null,
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "private",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0559",
+  "name": "Crimchard and Cuttifords Door crossroads, north of Chard",
+  "area": "Combe St Nicholas",
+  "location": {
+   "lat": 50.884661,
+   "lon": -2.969032,
+   "radius_m": 50,
+   "confidence": "high",
+   "method": "The caption gives the road between Combe St Nicholas and Chard. The arms and miles fit the crossroads for Cuttifords Door."
+  },
+  "condition": {
+   "grade": "fair",
+   "codes": [
+    "B",
+    "C"
+   ],
+   "notes": "Ivy and brambles are growing over the arms, which are a little dirty. The lettering is clear, the cap is in place and the column is banded black and white. A brown tourist sign has been fixed to it."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "WADEFORD",
+      "miles": 0.75,
+      "place": "Wadeford",
+      "legible": true
+     },
+     {
+      "text": "COMBE ST. NICHOLAS",
+      "miles": 1.5,
+      "place": "Combe St Nicholas",
+      "legible": true
+     },
+     {
+      "text": "TAUNTON",
+      "miles": 12,
+      "place": "Taunton",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CHARD",
+      "miles": null,
+      "place": "Chard",
+      "legible": true
+     }
+    ]
+   },
+   {
+    "destinations": [
+     {
+      "text": "CUTTIFORDS DOOR",
+      "miles": null,
+      "place": "Cuttifords Door",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "SOM-0560",
+  "name": "Nimmer turn, Crimchard",
+  "area": "Combe St Nicholas",
+  "location": {
+   "lat": 50.88617,
+   "lon": -2.9694,
+   "radius_m": 100,
+   "confidence": "high",
+   "method": "The caption gives the road between Combe St Nicholas and Chard. The single arm fits the lane that leaves it for Nimmer."
+  },
+  "condition": {
+   "grade": "good",
+   "codes": [
+    "B"
+   ],
+   "notes": "The arm and the banded column look sound, with a little dirt and the cap in place. The photo was taken from some way off."
+  },
+  "arms": [
+   {
+    "destinations": [
+     {
+      "text": "NIMMER",
+      "miles": null,
+      "place": "Nimmer",
+      "legible": true
+     }
+    ]
+   }
+  ],
+  "kind": "council",
+  "era": "current",
+  "reference": null,
+  "added": "2026-12-28"
  }
 ]
