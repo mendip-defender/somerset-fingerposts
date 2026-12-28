@@ -3137,5 +3137,110 @@
   "lat": 51.3883476,
   "lon": -2.9803201,
   "source": "OpenStreetMap"
+ },
+ "Blackford (near Wincanton)": {
+  "lat": 51.03441,
+  "lon": -2.490112,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Bratton Seymour": {
+  "lat": 51.067023,
+  "lon": -2.461999,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Payton": {
+  "lat": 50.979212,
+  "lon": -3.264061,
+  "source": "Ordnance Survey Open Names"
+ },
+ "White Ball": {
+  "lat": 50.961761,
+  "lon": -3.287596,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Shepton Montague": {
+  "lat": 51.083285,
+  "lon": -2.465559,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Kingston Seymour": {
+  "lat": 51.398292,
+  "lon": -2.860785,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Wyke Champflower": {
+  "lat": 51.110838,
+  "lon": -2.482892,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Cannington": {
+  "lat": 51.151182,
+  "lon": -3.060964,
+  "source": "Ordnance Survey Open Names"
+ },
+ "West Lydford": {
+  "lat": 51.08208,
+  "lon": -2.622042,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Uphill": {
+  "lat": 51.323129,
+  "lon": -2.980715,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stewley": {
+  "lat": 50.96158,
+  "lon": -2.977011,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Bossington": {
+  "lat": 51.218456,
+  "lon": -3.578149,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stratton-on-the-Fosse": {
+  "lat": 51.254897,
+  "lon": -2.489932,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Runnington": {
+  "lat": 50.990241,
+  "lon": -3.2604,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Bason Bridge": {
+  "lat": 51.208568,
+  "lon": -2.937093,
+  "source": "Ordnance Survey Open Names"
+ },
+ "West Huntspill": {
+  "lat": 51.195542,
+  "lon": -2.995377,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Woolavington": {
+  "lat": 51.170121,
+  "lon": -2.934382,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Staplehay": {
+  "lat": 50.990505,
+  "lon": -3.12251,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Sweethay": {
+  "lat": 50.985833,
+  "lon": -3.132328,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Landacre": {
+  "lat": 51.11407,
+  "lon": -3.683987,
+  "source": "OpenStreetMap"
+ },
+ "Chelmsine": {
+  "lat": 50.960138,
+  "lon": -3.155402,
+  "source": "OpenStreetMap"
  }
 }
