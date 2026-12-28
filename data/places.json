@@ -3517,5 +3517,15 @@
   "lat": 51.16642,
   "lon": -3.27465,
   "source": "Ordnance Survey Open Names"
+ },
+ "West Cranmore": {
+  "lat": 51.185,
+  "lon": -2.476,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Bodden": {
+  "lat": 51.195,
+  "lon": -2.517,
+  "source": "Ordnance Survey Open Names"
  }
 }
