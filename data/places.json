@@ -3432,5 +3432,55 @@
   "lat": 51.11655,
   "lon": -3.19625,
   "source": "OpenStreetMap"
+ },
+ "Bonson": {
+  "lat": 51.1617,
+  "lon": -3.10986,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Coultings": {
+  "lat": 51.16764,
+  "lon": -3.10547,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Otterhampton": {
+  "lat": 51.18338,
+  "lon": -3.0784,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stockland Bristol": {
+  "lat": 51.18573,
+  "lon": -3.09027,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Fiddington": {
+  "lat": 51.15887,
+  "lon": -3.1213,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Perry Green": {
+  "lat": 51.14665,
+  "lon": -3.03467,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Wembdon": {
+  "lat": 51.134,
+  "lon": -3.02345,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Chilton Trinity": {
+  "lat": 51.14874,
+  "lon": -3.00576,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Compton Pauncefoot": {
+  "lat": 51.03268,
+  "lon": -2.50686,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Whatley (near Frome)": {
+  "lat": 51.22662,
+  "lon": -2.37809,
+  "source": "Ordnance Survey Open Names"
  }
 }
