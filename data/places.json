@@ -3362,5 +3362,75 @@
   "lat": 51.36547,
   "lon": -2.32165,
   "source": "Ordnance Survey Open Names"
+ },
+ "Cameley": {
+  "lat": 51.3156,
+  "lon": -2.55896,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Plainsfield": {
+  "lat": 51.12271,
+  "lon": -3.15078,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stogursey": {
+  "lat": 51.17968,
+  "lon": -3.14119,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Lilstock": {
+  "lat": 51.19802,
+  "lon": -3.19436,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stolford (near Stogursey)": {
+  "lat": 51.2041,
+  "lon": -3.10531,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Tivington": {
+  "lat": 51.19622,
+  "lon": -3.52881,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Wootton Courtenay": {
+  "lat": 51.17977,
+  "lon": -3.52037,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Puxton": {
+  "lat": 51.36592,
+  "lon": -2.85397,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Heale (near Curry Rivel)": {
+  "lat": 51.02847,
+  "lon": -2.8827,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Upper Vobster": {
+  "lat": 51.24365,
+  "lon": -2.41984,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Oath": {
+  "lat": 51.04311,
+  "lon": -2.88301,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Clapton Wick": {
+  "lat": 51.45172,
+  "lon": -2.80053,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Wick (near Langport)": {
+  "lat": 51.03799,
+  "lon": -2.85624,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Triscombe Stone": {
+  "lat": 51.11655,
+  "lon": -3.19625,
+  "source": "OpenStreetMap"
  }
 }
