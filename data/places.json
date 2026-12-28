@@ -3242,5 +3242,110 @@
   "lat": 50.960138,
   "lon": -3.155402,
   "source": "OpenStreetMap"
+ },
+ "Alford": {
+  "lat": 51.0879,
+  "lon": -2.56539,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Ashill": {
+  "lat": 50.952,
+  "lon": -2.96693,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Athelney": {
+  "lat": 51.05693,
+  "lon": -2.93279,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Brushford": {
+  "lat": 51.02063,
+  "lon": -3.53592,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Challacombe": {
+  "lat": 51.15281,
+  "lon": -3.86933,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Chedzoy": {
+  "lat": 51.13296,
+  "lon": -2.94489,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Fordgate": {
+  "lat": 51.09043,
+  "lon": -2.96636,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Henlade": {
+  "lat": 51.00679,
+  "lon": -3.0427,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Ilfracombe": {
+  "lat": 51.20634,
+  "lon": -4.12582,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Kibbear": {
+  "lat": 50.99128,
+  "lon": -3.10292,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Kingweston": {
+  "lat": 51.07582,
+  "lon": -2.67601,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Lovington": {
+  "lat": 51.08014,
+  "lon": -2.57922,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Lullington": {
+  "lat": 51.26588,
+  "lon": -2.30755,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Luxborough": {
+  "lat": 51.12643,
+  "lon": -3.45184,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Moorland": {
+  "lat": 51.08442,
+  "lon": -2.94853,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Porlock Weir": {
+  "lat": 51.21773,
+  "lon": -3.62688,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Shoreditch": {
+  "lat": 50.99409,
+  "lon": -3.07889,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Thorne Coffin": {
+  "lat": 50.95605,
+  "lon": -2.67597,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Thurlbear": {
+  "lat": 50.98489,
+  "lon": -3.04774,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Timberscombe": {
+  "lat": 51.16929,
+  "lon": -3.49562,
+  "source": "Ordnance Survey Open Names"
+ },
+ "East Woodlands": {
+  "lat": 51.20041,
+  "lon": -2.29882,
+  "source": "Ordnance Survey Open Names"
  }
 }
