@@ -2,7 +2,7 @@
 
   python3 build.py            check the records and build the site
   python3 build.py --check    check the records only"""
-import collections, csv, html, io, json, pathlib, shutil, sys, urllib.parse
+import collections, csv, html, io, json, pathlib, re, shutil, sys, urllib.parse
 
 HERE = pathlib.Path(__file__).parent
 OUT = HERE / "_site"
@@ -73,6 +73,8 @@ def check(posts, places, lost, photos):
     for p in photos:
         if p["post"] not in ids:
             bad.append(f"{p['photo']}: no such post {p['post']}")
+        if None in p:
+            bad.append(f"{p['photo']}: put quotes round any text with a comma in data/photos.csv")
     for f in (HERE / "photos").iterdir():
         if f.name not in {p["photo"] for p in photos}:
             bad.append(f"photos/{f.name}: add a row for it to data/photos.csv")
@@ -199,10 +201,27 @@ def credit(p):
     return f'{who} the <a href="{GROUP}">Facebook group</a>{", " + esc(p["date"]) if p["date"] else ""}'
 
 
+MONTHS = "January February March April May June July August September October November December".split()
+
+
+def when(p):
+    """Sort key for a photo's date, as year, month, day. Parts that are not known count as 0."""
+    year = re.search(r"\b(1[89]|20)\d\ds?\b", p["date"])
+    month = next((i for i, m in enumerate(MONTHS, 1) if m in p["date"]), 0)
+    day = re.search(r"\b(\d{1,2}) (?=[A-Z])", p["date"])
+    return int(year[0][:4]) if year else 0, month, int(day[1]) if day else 0
+
+
+def dated(p):
+    d = p["date"].strip()
+    return f"<b>{esc(d[0].upper() + d[1:]) if d else 'Date not known'}</b><br>{credit({**p, 'date': ''})}"
+
+
 def post(r, places, photos):
     l, c = r["location"], r["condition"]
-    mine = [p for p in photos if p["post"] == r["id"]]
-    figs = "".join(f'<figure><img src="../photos/{esc(p["photo"])}" alt="Fingerpost: {esc(r["name"])}" loading="lazy"><figcaption>{credit(p)}</figcaption></figure>' for p in mine)
+    mine = sorted((p for p in photos if p["post"] == r["id"]), key=when, reverse=True)
+    figs = [f'<figure><a href="../photos/{esc(p["photo"])}"><img src="../photos/{esc(p["photo"])}" alt="Fingerpost: {esc(r["name"])}" loading="lazy"></a><figcaption>{dated(p)}</figcaption></figure>' for p in mine]
+    more = f'<section class="more"><h2>{"Other photos" if len(figs) > 2 else "Another photo"} of this post</h2>{"<p>Newest first.</p>" if len(figs) > 2 else ""}<div>{"".join(figs[1:])}</div></section>' if figs[1:] else ""
     grey = any(not d["legible"] for a in r["arms"] for d in a["destinations"])
     drawing = (f'<div class="draw">{cap(r)}{"".join(map(arm, r["arms"]))}</div><p class="note">Drawn from the record, so the arms do not show true directions.'
                + (" Grey lettering was hard to read in the photo." if grey else "") + "</p>")
@@ -217,12 +236,12 @@ def post(r, places, photos):
     home = f'<p>The pin is in {esc(r["parish"].replace(" (no parish)", "") if "(" in r["parish"] else r["parish"] + " parish")}, {esc(r["district"])}.</p>' if r["parish"] else ""
     status = f'<p class="away">{esc(r["status"])}. The post is not standing at the moment.</p>' if r.get("status") else ""
     kind = "<p>This is a private sign, not one put up by the council.</p>" if r["kind"] == "private" else ""
-    body = f"""<main class="wrap small"><div class="post"><div>{figs or drawing}</div><div>
+    body = f"""<main class="wrap small"><div class="post"><div>{figs[0] if figs else drawing}</div><div>
 <h1>{esc(r["name"])}</h1><p class="note">Record {r["id"]}, added {r["added"]}</p>{kind}
 {status}<h2>Condition</h2><p><span class="g {c["grade"]}">{c["grade"].capitalize()}</span></p><p>{esc(c["notes"])}</p>{f'<p>{needs(r)}. <a href="../handbook.html#codes">What this means</a></p>' if needs(r) else ""}
 <h2>Location</h2><p><b>{where(l)}.</b> {esc(l["method"])}</p>{home}{ref}{maps}
 <h2>Know this post?</h2><p>A correction to the wording, place, condition or photo credit helps. <a href="{esc(issue)}">Send a correction on GitHub</a> or comment in the <a href="{GROUP}">Facebook group</a>.</p>
-</div></div></main>"""
+</div></div>{more}</main>"""
     data = None
     if l["lat"] is not None:
         used = dict.fromkeys(d["place"] for a in r["arms"] for d in a["destinations"] if d["place"])
@@ -239,7 +258,7 @@ def about(posts):
 <h2>Parishes and districts</h2><p>These come from where the pin is, so a post with a large circle may really be in the parish next door. Mendip, Sedgemoor, South Somerset, Taunton Deane and West Somerset are the old districts, which Somerset Council has since replaced. They are kept here because people still use the names. Parish outlines are from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. District names come from the Office for National Statistics under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, and contain OS data © Crown copyright and database right.</p>
 <h2>How condition is judged</h2><p>Each grade comes from the photos alone, so it describes the post on the day the photo was taken.</p>{li(GRADES)}
 <p>Each post is also marked with the <a href="handbook.html#codes">problems it has</a>, using the council's own codes.</p>
-<h2 id="photos">Photos and credits</h2><p>Photos belong to the people who took them and were shared in the group. The photographer is named where we know who it was, and the group is credited otherwise. Number plates are blurred.</p>
+<h2 id="photos">Photos and credits</h2><p>Photos belong to the people who took them and were shared in the group. The photographer is named where we know who it was, and the group is credited otherwise. Number plates are blurred.</p><p>The date is usually the day the photo was posted in the group, which can be later than the day it was taken. A date that starts with "about" is worked out from the order of the posts in the group.</p>
 <p>If a photo is yours, you can ask for your name to be added or for the photo to be taken down. Comment in the <a href="{GROUP}">group</a> or <a href="{REPO}/issues/new?title=Photo">tell us on GitHub</a>, and give the record number.</p>
 <h2>Use the data</h2><p>Download the records as a <a href="fingerposts.csv">spreadsheet (CSV)</a> or as <a href="fingerposts.json">JSON</a>.</p></div></main>"""
     return page("About, Somerset fingerposts", body, "How these fingerpost records are made, and how photos are credited.")
