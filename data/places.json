@@ -3482,5 +3482,40 @@
   "lat": 51.22662,
   "lon": -2.37809,
   "source": "Ordnance Survey Open Names"
+ },
+ "Cushuish": {
+  "lat": 51.06726,
+  "lon": -3.14745,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Staple Plain": {
+  "lat": 51.16203,
+  "lon": -3.26416,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Sand Bay": {
+  "lat": 51.372,
+  "lon": -2.964,
+  "source": "Ordnance Survey Open Names"
+ },
+ "East Huntspill": {
+  "lat": 51.20233,
+  "lon": -2.93967,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Stoney Stratton": {
+  "lat": 51.1497,
+  "lon": -2.49272,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Kilve": {
+  "lat": 51.18027,
+  "lon": -3.21819,
+  "source": "Ordnance Survey Open Names"
+ },
+ "West Quantoxhead": {
+  "lat": 51.16642,
+  "lon": -3.27465,
+  "source": "Ordnance Survey Open Names"
  }
 }
