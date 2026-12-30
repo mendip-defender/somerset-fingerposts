@@ -46,7 +46,8 @@ const show = () => {
   const q = $('q').value.trim().toLowerCase(), c = $('c').value, l = $('l').value, k = $('p').value, d = $('d').value, h = $('h').value;
   const on = new Set();
   items.forEach(li => {
-    const ok = (!c || li.dataset.grade === c) && (!l || li.dataset.sure === l) && li.dataset.codes.includes(k) && (!d || li.dataset.district === d) && (!h || li.dataset.parish === h) && li.dataset.text.includes(q);
+    const homes = li.dataset.homes; // each parish the post is in or next to, as district/parish
+    const ok = (!c || li.dataset.grade === c) && (!l || li.dataset.sure === l) && li.dataset.codes.includes(k) && (!d || (d === 'none' ? !homes : homes.split('|').some(x => x.startsWith(d + '/')))) && (!h || homes.split('|').includes(h)) && li.dataset.text.includes(q);
     li.hidden = !ok;
     if (ok) on.add(li.id);
   });

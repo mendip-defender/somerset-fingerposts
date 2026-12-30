@@ -2,7 +2,7 @@
 
   python3 build.py            check the records and build the site
   python3 build.py --check    check the records only"""
-import collections, csv, html, io, json, pathlib, re, shutil, sys, urllib.parse
+import collections, csv, html, io, json, math, pathlib, re, shutil, sys, urllib.parse
 
 HERE = pathlib.Path(__file__).parent
 OUT = HERE / "_site"
@@ -27,12 +27,16 @@ CODES = {"A": ("No defects", "Intact, clean and well painted."),
          "F": ("Broken or missing parts", "Something needs repairing or replacing."),
          "G": ("Leaning", "The post needs setting upright. The handbook keeps this code for a dangerous lean, which a photo cannot settle.")}
 HANDBOOK = "https://comptondando-pc.gov.uk/wp-content/uploads/2022/01/2017.09.18-Fingerpost-Handbook-pdf-Somerset-Edition-Version-4-PART-1.pdf"
+# A pin this many metres or less from a parish border is listed under the parish on the other side too.
+BORDER = 100
+DISTRICTS = {"Mendip", "Sedgemoor", "South Somerset", "Taunton Deane", "West Somerset", "Bath and North East Somerset", "North Somerset"}
 KINDS = {"council", "private", "other"}
 esc = lambda s: html.escape(str(s))
 
 
 def load():
-    """Read the data. Each post also gets the parish and old district that its pin is in, or None."""
+    """Read the data. Each post also gets the parish and old district that its pin is in, or None,
+    and a list of the Somerset parishes just over the border from it."""
     read = lambda n: json.loads((HERE / "data" / n).read_text(encoding="utf-8"))
     with open(HERE / "data/photos.csv", newline="", encoding="utf-8-sig") as f:
         photos = list(csv.DictReader(f))
@@ -42,6 +46,7 @@ def load():
         lat, lon = r["location"]["lat"], r["location"]["lon"]
         home = lat is not None and next((p for p in parishes if inside(lat, lon, p)), None)
         r["parish"], r["district"] = (home["name"], home["district"]) if home else (None, None)
+        r["near"] = sorted((p["name"], p["district"]) for p in parishes if lat is not None and p is not home and p["district"] in DISTRICTS and close(lat, lon, p))
     return posts, read("places.json"), read("lost-arms.json"), [p for p in photos if (HERE / "photos" / p["photo"]).exists()]
 
 
@@ -95,6 +100,33 @@ def inside(lat, lon, parish):
             if (y1 > lat) != (y2 > lat) and lon < x1 + (lat - y1) / (y2 - y1) * (x2 - x1):
                 odd = not odd
     return odd
+
+
+def close(lat, lon, parish):
+    """Is the point within BORDER metres of the parish? Works in metres on a flat map, which is fine this close."""
+    up, across = 111320, 111320 * math.cos(math.radians(lat))
+    if inside(lat, lon, parish):
+        return True
+    s, n, w, e = parish["box"]
+    if not (s - BORDER / up <= lat <= n + BORDER / up and w - BORDER / across <= lon <= e + BORDER / across):
+        return False
+    for ring in parish["outline"]:
+        line = [((x - lon) * across, (y - lat) * up) for x, y in ring]
+        for (x1, y1), (x2, y2) in zip(line, line[1:]):
+            dx, dy = x2 - x1, y2 - y1
+            along = max(0, min(1, -(x1 * dx + y1 * dy) / (dx * dx + dy * dy or 1)))
+            if math.hypot(x1 + along * dx, y1 + along * dy) <= BORDER:
+                return True
+    return False
+
+
+def homes(r):
+    """Every (district, parish) a post is listed under: the one its pin is in, then any just over the border."""
+    return ([(r["district"], r["parish"])] if r["parish"] else []) + [(d, p) for p, d in r["near"]]
+
+
+def parish_name(p):
+    return p.replace(" (no parish)", "") if "(" in p else p + " parish"
 
 
 def miles(m):
@@ -170,16 +202,16 @@ def index(posts, places, photos):
         words = [r["id"], r["name"], r["area"], r["condition"]["notes"], needs(r)] + [w for a in r["arms"] for d in a["destinations"] for w in (d["text"], d["place"] or "")]
         pic = next((f'<img src="photos/{esc(p["photo"])}" alt="" loading="lazy">' for p in photos if p["post"] == r["id"]), "")
         tag = {"historic": "Old photo. ", "current": ""}[r["era"]] + ("Private sign. " if r["kind"] == "private" else "") + (f'<b>{esc(r["status"])}.</b> ' if r.get("status") else "")
-        rows += (f'<li id="{r["id"].lower()}" data-grade="{g}" data-codes="{"".join(r["condition"]["codes"])}" data-sure="{l["confidence"]}" data-district="{esc(r["district"] or "none")}" data-parish="{esc(r["parish"] or "")}" data-text="{esc(" ".join(words).lower())}">'
+        rows += (f'<li id="{r["id"].lower()}" data-grade="{g}" data-codes="{"".join(r["condition"]["codes"])}" data-sure="{l["confidence"]}" data-homes="{esc("|".join(f"{d}/{p}" for d, p in homes(r)))}" data-text="{esc(" ".join(words).lower())}">'
                  f'<div class="pic">{pic}</div><div><h2><a href="{link(r)}">{esc(r["name"])}</a></h2><p><span class="g {g}">{g.capitalize()}</span></p>{f"<p>{needs(r)}</p>" if needs(r) else ""}<p>{tag}{where(l)}</p></div>'
                  f'<div class="arms">{"".join(map(arm, r["arms"]))}</div></li>\n')
     count = lambda key, k: sum(key(r) == k for r in posts)
     opts = lambda names, key: "".join(f'<option value="{k}">{k.capitalize()} ({count(key, k)})</option>' for k in names)
-    homes = collections.Counter((r["district"], r["parish"]) for r in posts if r["district"])
-    districts = collections.Counter(r["district"] or "none" for r in posts)
+    by_parish = collections.Counter(h for r in posts for h in homes(r))
+    districts = collections.Counter(d for r in posts for d in {d for d, _ in homes(r)} or {"none"})
     choose = "".join(f'<option value="{esc(d)}">{esc(d)} ({n})</option>' for d, n in sorted(districts.items()) if d != "none")
     choose += f'<option value="none">Not known ({districts["none"]})</option>' if districts["none"] else ""
-    parishes = "".join(f'<optgroup label="{esc(d)}">' + "".join(f'<option value="{esc(p)}">{esc(p)} ({n})</option>' for (e, p), n in sorted(homes.items()) if e == d) + "</optgroup>" for d in sorted({d for d, _ in homes}))
+    parishes = "".join(f'<optgroup label="{esc(d)}">' + "".join(f'<option value="{esc(d)}/{esc(p)}">{esc(p)} ({n})</option>' for (e, p), n in sorted(by_parish.items()) if e == d) + "</optgroup>" for d in sorted({d for d, _ in by_parish}))
     codes = "".join(f'<option value="{k}">{v[0]} ({sum(k in r["condition"]["codes"] for r in posts)})</option>' for k, v in CODES.items())
     body = f"""<div id="map" role="region" aria-label="Map of fingerposts"></div>
 <main class="wrap"><p class="lead">{len(posts)} of Somerset's old cast iron road signs: where they stand, what their arms say and what state they are in. Each shaded circle shows the area a post should be in. The council estimated in 2017 that about 2,000 survive in the historic county, so there are plenty left to find.</p>
@@ -233,7 +265,8 @@ def post(r, places, photos):
                 f'<a href="https://www.openstreetmap.org/?mlat={l["lat"]}&amp;mlon={l["lon"]}#map=15/{l["lat"]}/{l["lon"]}">OpenStreetMap</a>'
                 f'<a href="https://www.google.com/maps/search/?api=1&amp;query={at}">Google Maps</a></div>')
     ref = f'<p><a href="{esc(r["reference"])}">Historic environment record</a></p>' if r.get("reference") else ""
-    home = f'<p>The pin is in {esc(r["parish"].replace(" (no parish)", "") if "(" in r["parish"] else r["parish"] + " parish")}, {esc(r["district"])}.</p>' if r["parish"] else ""
+    near = " and ".join(f'{esc(parish_name(p))}{", " + esc(d) if d != r["district"] else ""}' for p, d in r["near"])
+    home = f'<p>The pin is in {esc(parish_name(r["parish"]))}, {esc(r["district"])}.{f" It is within {BORDER} metres of {near}, so it is listed there too." if near else ""}</p>' if r["parish"] else ""
     status = f'<p class="away">{esc(r["status"])}. The post is not standing at the moment.</p>' if r.get("status") else ""
     kind = "<p>This is a private sign, not one put up by the council.</p>" if r["kind"] == "private" else ""
     body = f"""<main class="wrap small"><div class="post"><div>{figs[0] if figs else drawing}</div><div>
@@ -255,7 +288,7 @@ def about(posts):
 <p>People share photos of Somerset's fingerposts in a <a href="{GROUP}">Facebook group</a>. This site keeps a lasting record of each one.</p>
 <h2>How the locations are worked out</h2><p>Most photos do not say where they were taken, but the arms do. The places and miles on them narrow a post down to a small area, and road numbers, street signs and name plates often settle the junction. Few posts have been checked on the ground, so treat each pin as an estimate.</p>
 <p>The post at <a href="posts/som-0088.html">Sminhays Corner</a> carries its own grid reference, which gave us a test. Its arms alone put it 3.7 km away, inside the 4 km circle we would have drawn for it. A large circle means just that: the post could be anywhere in it.</p>{li(SURE)}
-<h2>Parishes and districts</h2><p>These come from where the pin is, so a post with a large circle may really be in the parish next door. Mendip, Sedgemoor, South Somerset, Taunton Deane and West Somerset are the old districts, which Somerset Council has since replaced. They are kept here because people still use the names. Parish outlines are from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. District names come from the Office for National Statistics under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, and contain OS data © Crown copyright and database right.</p>
+<h2>Parishes and districts</h2><p>These come from where the pin is, so a post with a large circle may really be in the parish next door. A post within {BORDER} metres of a border is listed under the parishes and districts on both sides, so the numbers beside them add up to more than the total. Mendip, Sedgemoor, South Somerset, Taunton Deane and West Somerset are the old districts, which Somerset Council has since replaced. They are kept here because people still use the names. Parish outlines are from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. District names come from the Office for National Statistics under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, and contain OS data © Crown copyright and database right.</p>
 <h2>How condition is judged</h2><p>Each grade comes from the photos alone, so it describes the post on the day the photo was taken.</p>{li(GRADES)}
 <p>Each post is also marked with the <a href="handbook.html#codes">problems it has</a>, using the council's own codes.</p>
 <h2 id="photos">Photos and credits</h2><p>Photos belong to the people who took them and were shared in the group. The photographer is named where we know who it was, and the group is credited otherwise. Number plates are blurred.</p><p>The date is usually the day the photo was posted in the group, which can be later than the day it was taken. A date that starts with "about" is worked out from the order of the posts in the group.</p>
@@ -301,10 +334,10 @@ def lost_and_unknown(posts, lost, photos):
 def table(posts):
     f = io.StringIO()
     w = csv.writer(f)
-    w.writerow("id name area parish district lat lon accuracy_m confidence condition condition_codes condition_notes arms kind era status added".split())
+    w.writerow("id name area parish district near_parishes lat lon accuracy_m confidence condition condition_codes condition_notes arms kind era status added".split())
     for r in posts:
         l, c = r["location"], r["condition"]
-        w.writerow([r["id"], r["name"], r["area"], r["parish"], r["district"], l["lat"], l["lon"], l["radius_m"], l["confidence"], c["grade"], "".join(c["codes"]), c["notes"], arms_text(r), r["kind"], r["era"], r.get("status", ""), r["added"]])
+        w.writerow([r["id"], r["name"], r["area"], r["parish"], r["district"], "; ".join(f"{p}, {d}" for p, d in r["near"]), l["lat"], l["lon"], l["radius_m"], l["confidence"], c["grade"], "".join(c["codes"]), c["notes"], arms_text(r), r["kind"], r["era"], r.get("status", ""), r["added"]])
     return f.getvalue()
 
 

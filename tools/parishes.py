@@ -1,15 +1,15 @@
-"""Fetch the outline of any parish that has a fingerpost but is not in data/parishes.json yet.
+"""Fetch the outline of any parish that has a fingerpost in it or just over its border, but is not in data/parishes.json yet.
 
   python3 tools/parishes.py
 
-Run it when build.py says a post has no parish. Outlines come from OpenStreetMap, and the
+Run it when build.py says a post has no parish, and after adding or moving posts. Outlines come from OpenStreetMap, and the
 district comes from the Office for National Statistics by way of postcodes.io. It asks for one
 parish at a time and pauses in between, because OpenStreetMap's server is shared."""
 import json, math, pathlib, sys, time, urllib.error, urllib.parse, urllib.request
 
 HERE = pathlib.Path(__file__).parent.parent
 sys.path.insert(0, str(HERE))
-from build import inside
+from build import BORDER, inside
 
 FILE = HERE / "data/parishes.json"
 
@@ -77,14 +77,24 @@ def main():
     posts = json.loads((HERE / "data/fingerposts.json").read_text(encoding="utf-8"))
     parishes = json.loads(FILE.read_text(encoding="utf-8")) if FILE.exists() else []
     for r in posts:
-        lat, lon = r["location"]["lat"], r["location"]["lon"]
-        if lat is None or any(inside(lat, lon, p) for p in parishes):
+        if r["location"]["lat"] is None:
             continue
-        p = find(lat, lon)
-        print(r["id"], r["name"], "-", f"{p['name']}, {p['district']}" if p else "no parish found", flush=True)
-        if p:
-            parishes.append(p)
-            save(parishes)
+        for n, (lat, lon) in enumerate(around(r["location"]["lat"], r["location"]["lon"])):
+            if any(inside(lat, lon, p) for p in parishes):
+                continue
+            p = find(lat, lon)
+            print(r["id"], r["name"], "-", "next to" if n else "in", f"{p['name']}, {p['district']}" if p else "no parish found", flush=True)
+            if p:
+                parishes.append(p)
+                save(parishes)
+
+
+def around(lat, lon, points=16):
+    """The pin, then a ring of points BORDER metres from it, to find the parishes just over a border."""
+    yield lat, lon
+    for n in range(points):
+        turn = 2 * math.pi * n / points
+        yield lat + BORDER * math.sin(turn) / 111320, lon + BORDER * math.cos(turn) / (111320 * math.cos(math.radians(lat)))
 
 
 def save(parishes):
