@@ -3527,5 +3527,70 @@
   "lat": 51.195,
   "lon": -2.517,
   "source": "Ordnance Survey Open Names"
+ },
+ "East Brent": {
+  "lat": 51.26315,
+  "lon": -2.93474,
+  "source": "OpenStreetMap"
+ },
+ "Merridge": {
+  "lat": 51.10293,
+  "lon": -3.13107,
+  "source": "OpenStreetMap"
+ },
+ "Christon": {
+  "lat": 51.31122,
+  "lon": -2.89144,
+  "source": "OpenStreetMap"
+ },
+ "Webbington": {
+  "lat": 51.2956,
+  "lon": -2.88813,
+  "source": "OpenStreetMap"
+ },
+ "Pill": {
+  "lat": 51.48035,
+  "lon": -2.68583,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Westham": {
+  "lat": 51.21612,
+  "lon": -2.85828,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Westport": {
+  "lat": 50.97526,
+  "lon": -2.87708,
+  "source": "Ordnance Survey Open Names"
+ },
+ "South Horrington": {
+  "lat": 51.21384,
+  "lon": -2.61375,
+  "source": "Ordnance Survey Open Names"
+ },
+ "East Horrington": {
+  "lat": 51.21836,
+  "lon": -2.60087,
+  "source": "Ordnance Survey Open Names"
+ },
+ "West Horrington": {
+  "lat": 51.2233,
+  "lon": -2.60984,
+  "source": "Ordnance Survey Open Names"
+ },
+ "Longleat": {
+  "lat": 51.18577,
+  "lon": -2.27446,
+  "source": "OpenStreetMap"
+ },
+ "Gold Corner": {
+  "lat": 51.1853,
+  "lon": -2.9143,
+  "source": "OpenStreetMap"
+ },
+ "Upton (near Long Sutton)": {
+  "lat": 51.03891,
+  "lon": -2.77628,
+  "source": "OpenStreetMap"
  }
 }
